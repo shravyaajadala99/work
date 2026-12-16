@@ -1,0 +1,1855 @@
+{
+  "seed": 557,
+  "threshold": 0.5,
+  "note": "Independent group splits; test sets can overlap across experiments.",
+  "experiments": {
+    "78_22": {
+      "train_fraction_requested": 0.78,
+      "test_fraction_requested": 0.22,
+      "development_rows": 606,
+      "test_rows": 170,
+      "tuning_rows": 375,
+      "inner_curve_rows": 231,
+      "development_groups": 599,
+      "test_groups": 169,
+      "tuning_groups": 371,
+      "inner_curve_groups": 228,
+      "test_source_excel_rows": [
+        3,
+        14,
+        17,
+        18,
+        19,
+        25,
+        32,
+        35,
+        40,
+        44,
+        46,
+        48,
+        57,
+        58,
+        59,
+        60,
+        74,
+        77,
+        80,
+        83,
+        85,
+        88,
+        92,
+        107,
+        108,
+        109,
+        113,
+        123,
+        124,
+        129,
+        132,
+        138,
+        143,
+        146,
+        147,
+        155,
+        168,
+        169,
+        174,
+        175,
+        176,
+        181,
+        190,
+        197,
+        198,
+        199,
+        200,
+        201,
+        211,
+        217,
+        219,
+        223,
+        231,
+        235,
+        238,
+        248,
+        256,
+        262,
+        263,
+        266,
+        273,
+        277,
+        279,
+        300,
+        305,
+        306,
+        309,
+        335,
+        339,
+        340,
+        348,
+        358,
+        359,
+        365,
+        368,
+        369,
+        370,
+        372,
+        380,
+        391,
+        401,
+        404,
+        405,
+        406,
+        409,
+        411,
+        413,
+        414,
+        429,
+        430,
+        431,
+        434,
+        438,
+        440,
+        444,
+        446,
+        448,
+        451,
+        452,
+        454,
+        455,
+        461,
+        464,
+        466,
+        467,
+        468,
+        475,
+        478,
+        484,
+        486,
+        488,
+        499,
+        507,
+        508,
+        511,
+        519,
+        522,
+        530,
+        538,
+        545,
+        547,
+        552,
+        558,
+        561,
+        564,
+        571,
+        572,
+        573,
+        577,
+        578,
+        582,
+        597,
+        598,
+        603,
+        613,
+        619,
+        625,
+        628,
+        630,
+        635,
+        636,
+        645,
+        646,
+        649,
+        653,
+        661,
+        670,
+        672,
+        674,
+        676,
+        678,
+        682,
+        685,
+        692,
+        698,
+        704,
+        706,
+        709,
+        712,
+        714,
+        717,
+        722,
+        734,
+        736,
+        739,
+        743,
+        750,
+        754,
+        768,
+        778
+      ],
+      "preset_class_weights": {
+        "0": 1.0,
+        "1": 2.0
+      },
+      "models": {
+        "forest_plain": {
+          "roc_auc": 0.7734284890426759,
+          "average_precision": 0.6506069931167765,
+          "accuracy": 0.7058823529411765,
+          "balanced_accuracy": 0.6764705882352942,
+          "precision": 0.6666666666666666,
+          "recall_sensitivity": 0.5294117647058824,
+          "specificity": 0.8235294117647058,
+          "f1": 0.5901639344262295,
+          "mcc": 0.3713906763541037,
+          "log_loss": 0.5768514048424491,
+          "confusion_counts": {
+            "tn": 84,
+            "fp": 18,
+            "fn": 32,
+            "tp": 36
+          },
+          "cleaned_mistake_summary": {
+            "false_positive": {
+              "count": 18,
+              "features": {
+                "Pregnancies": {
+                  "present": 18,
+                  "missing": 0,
+                  "median": 4.0,
+                  "mean": 4.611111111111111
+                },
+                "glucose_level (mg/dL)": {
+                  "present": 15,
+                  "missing": 3,
+                  "median": 135.0,
+                  "mean": 142.2
+                },
+                "Blood Pressure": {
+                  "present": 14,
+                  "missing": 4,
+                  "median": 75.0,
+                  "mean": 81.85714285714286
+                },
+                "SKIN_THICKNESS": {
+                  "present": 10,
+                  "missing": 8,
+                  "median": 33.0,
+                  "mean": 34.3
+                },
+                "Insulin (mu U/ml)": {
+                  "present": 9,
+                  "missing": 9,
+                  "median": 230.0,
+                  "mean": 260.1111111111111
+                },
+                "BMI": {
+                  "present": 18,
+                  "missing": 0,
+                  "median": 34.400000000000006,
+                  "mean": 36.733333333333334
+                },
+                "Diabetes_Pedigree_Func": {
+                  "present": 18,
+                  "missing": 0,
+                  "median": 0.3375,
+                  "mean": 0.6134444444444446
+                },
+                "Age": {
+                  "present": 18,
+                  "missing": 0,
+                  "median": 37.5,
+                  "mean": 37.388888888888886
+                }
+              }
+            },
+            "false_negative": {
+              "count": 32,
+              "features": {
+                "Pregnancies": {
+                  "present": 30,
+                  "missing": 2,
+                  "median": 5.0,
+                  "mean": 4.666666666666667
+                },
+                "glucose_level (mg/dL)": {
+                  "present": 29,
+                  "missing": 3,
+                  "median": 115.0,
+                  "mean": 123.93103448275862
+                },
+                "Blood Pressure": {
+                  "present": 30,
+                  "missing": 2,
+                  "median": 73.0,
+                  "mean": 73.1
+                },
+                "SKIN_THICKNESS": {
+                  "present": 21,
+                  "missing": 11,
+                  "median": 31.0,
+                  "mean": 31.38095238095238
+                },
+                "Insulin (mu U/ml)": {
+                  "present": 12,
+                  "missing": 20,
+                  "median": 131.0,
+                  "mean": 119.16666666666667
+                },
+                "BMI": {
+                  "present": 32,
+                  "missing": 0,
+                  "median": 31.6,
+                  "mean": 32.925000000000004
+                },
+                "Diabetes_Pedigree_Func": {
+                  "present": 32,
+                  "missing": 0,
+                  "median": 0.512,
+                  "mean": 0.5611875000000001
+                },
+                "Age": {
+                  "present": 32,
+                  "missing": 0,
+                  "median": 30.5,
+                  "mean": 35.25
+                }
+              }
+            }
+          },
+          "feature_importance": [
+            {
+              "feature": "Pregnancies",
+              "mean_auc_decrease": 0.0007497116493656141,
+              "std_auc_decrease": 0.00254566418158515
+            },
+            {
+              "feature": "glucose_level (mg/dL)",
+              "mean_auc_decrease": 0.11235582468281433,
+              "std_auc_decrease": 0.016923050371544745
+            },
+            {
+              "feature": "Blood Pressure",
+              "mean_auc_decrease": -0.0004325259515570723,
+              "std_auc_decrease": 0.008446016013088673
+            },
+            {
+              "feature": "SKIN_THICKNESS",
+              "mean_auc_decrease": -0.00023068050749710522,
+              "std_auc_decrease": 0.011843929911795814
+            },
+            {
+              "feature": "Insulin (mu U/ml)",
+              "mean_auc_decrease": 0.011678200692041507,
+              "std_auc_decrease": 0.005807420432849726
+            },
+            {
+              "feature": "BMI",
+              "mean_auc_decrease": 0.012139561707035762,
+              "std_auc_decrease": 0.012228293931136634
+            },
+            {
+              "feature": "Diabetes_Pedigree_Func",
+              "mean_auc_decrease": 0.022102076124567473,
+              "std_auc_decrease": 0.0027603455464300665
+            },
+            {
+              "feature": "Age",
+              "mean_auc_decrease": 0.01797866205305656,
+              "std_auc_decrease": 0.0025325657453917063
+            }
+          ]
+        },
+        "forest_tuned": {
+          "roc_auc": 0.7631199538638985,
+          "average_precision": 0.6365315304550048,
+          "accuracy": 0.6882352941176471,
+          "balanced_accuracy": 0.696078431372549,
+          "precision": 0.5882352941176471,
+          "recall_sensitivity": 0.7352941176470589,
+          "specificity": 0.6568627450980392,
+          "f1": 0.6535947712418301,
+          "mcc": 0.3842336851424593,
+          "log_loss": 0.5769751172677495,
+          "confusion_counts": {
+            "tn": 67,
+            "fp": 35,
+            "fn": 18,
+            "tp": 50
+          },
+          "cleaned_mistake_summary": {
+            "false_positive": {
+              "count": 35,
+              "features": {
+                "Pregnancies": {
+                  "present": 35,
+                  "missing": 0,
+                  "median": 4.0,
+                  "mean": 4.4
+                },
+                "glucose_level (mg/dL)": {
+                  "present": 29,
+                  "missing": 6,
+                  "median": 129.0,
+                  "mean": 134.41379310344828
+                },
+                "Blood Pressure": {
+                  "present": 29,
+                  "missing": 6,
+                  "median": 78.0,
+                  "mean": 79.82758620689656
+                },
+                "SKIN_THICKNESS": {
+                  "present": 24,
+                  "missing": 11,
+                  "median": 31.0,
+                  "mean": 31.833333333333332
+                },
+                "Insulin (mu U/ml)": {
+                  "present": 16,
+                  "missing": 19,
+                  "median": 180.0,
+                  "mean": 226.5
+                },
+                "BMI": {
+                  "present": 35,
+                  "missing": 0,
+                  "median": 33.8,
+                  "mean": 35.14857142857143
+                },
+                "Diabetes_Pedigree_Func": {
+                  "present": 35,
+                  "missing": 0,
+                  "median": 0.337,
+                  "mean": 0.4784857142857143
+                },
+                "Age": {
+                  "present": 35,
+                  "missing": 0,
+                  "median": 37.0,
+                  "mean": 37.542857142857144
+                }
+              }
+            },
+            "false_negative": {
+              "count": 18,
+              "features": {
+                "Pregnancies": {
+                  "present": 17,
+                  "missing": 1,
+                  "median": 5.0,
+                  "mean": 5.529411764705882
+                },
+                "glucose_level (mg/dL)": {
+                  "present": 15,
+                  "missing": 3,
+                  "median": 107.0,
+                  "mean": 107.66666666666667
+                },
+                "Blood Pressure": {
+                  "present": 16,
+                  "missing": 2,
+                  "median": 70.0,
+                  "mean": 70.8125
+                },
+                "SKIN_THICKNESS": {
+                  "present": 11,
+                  "missing": 7,
+                  "median": 32.0,
+                  "mean": 30.636363636363637
+                },
+                "Insulin (mu U/ml)": {
+                  "present": 5,
+                  "missing": 13,
+                  "median": 99.0,
+                  "mean": 100.6
+                },
+                "BMI": {
+                  "present": 18,
+                  "missing": 0,
+                  "median": 30.25,
+                  "mean": 30.788888888888884
+                },
+                "Diabetes_Pedigree_Func": {
+                  "present": 18,
+                  "missing": 0,
+                  "median": 0.512,
+                  "mean": 0.5312777777777778
+                },
+                "Age": {
+                  "present": 18,
+                  "missing": 0,
+                  "median": 29.0,
+                  "mean": 34.05555555555556
+                }
+              }
+            }
+          },
+          "feature_importance": [
+            {
+              "feature": "Pregnancies",
+              "mean_auc_decrease": -0.00011534025374853041,
+              "std_auc_decrease": 0.0026276322375766354
+            },
+            {
+              "feature": "glucose_level (mg/dL)",
+              "mean_auc_decrease": 0.09613610149942331,
+              "std_auc_decrease": 0.015921655692226276
+            },
+            {
+              "feature": "Blood Pressure",
+              "mean_auc_decrease": -0.0013264129181083995,
+              "std_auc_decrease": 0.0023254723360618358
+            },
+            {
+              "feature": "SKIN_THICKNESS",
+              "mean_auc_decrease": -0.0055363321799308364,
+              "std_auc_decrease": 0.00852835694834509
+            },
+            {
+              "feature": "Insulin (mu U/ml)",
+              "mean_auc_decrease": 0.022404844290657432,
+              "std_auc_decrease": 0.00902385466854376
+            },
+            {
+              "feature": "BMI",
+              "mean_auc_decrease": 0.01813725490196083,
+              "std_auc_decrease": 0.008221482898909383
+            },
+            {
+              "feature": "Diabetes_Pedigree_Func",
+              "mean_auc_decrease": 0.007871972318339072,
+              "std_auc_decrease": 0.003105095876810129
+            },
+            {
+              "feature": "Age",
+              "mean_auc_decrease": 0.006978085351787766,
+              "std_auc_decrease": 0.004135193408837776
+            }
+          ]
+        },
+        "xgboost_plain": {
+          "roc_auc": 0.7599480968858132,
+          "average_precision": 0.6519092920377937,
+          "accuracy": 0.6823529411764706,
+          "balanced_accuracy": 0.6715686274509804,
+          "precision": 0.6,
+          "recall_sensitivity": 0.6176470588235294,
+          "specificity": 0.7254901960784313,
+          "f1": 0.6086956521739131,
+          "mcc": 0.34156502553198664,
+          "log_loss": 0.9047892257788546,
+          "confusion_counts": {
+            "tn": 74,
+            "fp": 28,
+            "fn": 26,
+            "tp": 42
+          },
+          "cleaned_mistake_summary": {
+            "false_positive": {
+              "count": 28,
+              "features": {
+                "Pregnancies": {
+                  "present": 28,
+                  "missing": 0,
+                  "median": 4.0,
+                  "mean": 4.821428571428571
+                },
+                "glucose_level (mg/dL)": {
+                  "present": 24,
+                  "missing": 4,
+                  "median": 128.5,
+                  "mean": 132.625
+                },
+                "Blood Pressure": {
+                  "present": 24,
+                  "missing": 4,
+                  "median": 72.0,
+                  "mean": 76.25
+                },
+                "SKIN_THICKNESS": {
+                  "present": 16,
+                  "missing": 12,
+                  "median": 31.0,
+                  "mean": 31.8125
+                },
+                "Insulin (mu U/ml)": {
+                  "present": 14,
+                  "missing": 14,
+                  "median": 135.0,
+                  "mean": 202.64285714285714
+                },
+                "BMI": {
+                  "present": 28,
+                  "missing": 0,
+                  "median": 33.8,
+                  "mean": 35.03928571428571
+                },
+                "Diabetes_Pedigree_Func": {
+                  "present": 28,
+                  "missing": 0,
+                  "median": 0.3435,
+                  "mean": 0.5722500000000001
+                },
+                "Age": {
+                  "present": 28,
+                  "missing": 0,
+                  "median": 37.0,
+                  "mean": 37.82142857142857
+                }
+              }
+            },
+            "false_negative": {
+              "count": 26,
+              "features": {
+                "Pregnancies": {
+                  "present": 25,
+                  "missing": 1,
+                  "median": 5.0,
+                  "mean": 4.92
+                },
+                "glucose_level (mg/dL)": {
+                  "present": 23,
+                  "missing": 3,
+                  "median": 120.0,
+                  "mean": 121.56521739130434
+                },
+                "Blood Pressure": {
+                  "present": 23,
+                  "missing": 3,
+                  "median": 72.0,
+                  "mean": 73.43478260869566
+                },
+                "SKIN_THICKNESS": {
+                  "present": 16,
+                  "missing": 10,
+                  "median": 29.0,
+                  "mean": 29.6875
+                },
+                "Insulin (mu U/ml)": {
+                  "present": 8,
+                  "missing": 18,
+                  "median": 146.0,
+                  "mean": 149.5
+                },
+                "BMI": {
+                  "present": 26,
+                  "missing": 0,
+                  "median": 32.2,
+                  "mean": 32.28076923076923
+                },
+                "Diabetes_Pedigree_Func": {
+                  "present": 26,
+                  "missing": 0,
+                  "median": 0.42100000000000004,
+                  "mean": 0.44426923076923086
+                },
+                "Age": {
+                  "present": 26,
+                  "missing": 0,
+                  "median": 29.0,
+                  "mean": 35.30769230769231
+                }
+              }
+            }
+          },
+          "feature_importance": [
+            {
+              "feature": "Pregnancies",
+              "mean_auc_decrease": 0.008391003460207668,
+              "std_auc_decrease": 0.010499448069678223
+            },
+            {
+              "feature": "glucose_level (mg/dL)",
+              "mean_auc_decrease": 0.1145328719723184,
+              "std_auc_decrease": 0.022336028027321403
+            },
+            {
+              "feature": "Blood Pressure",
+              "mean_auc_decrease": 0.007641291810842032,
+              "std_auc_decrease": 0.011000113743260782
+            },
+            {
+              "feature": "SKIN_THICKNESS",
+              "mean_auc_decrease": 0.0018454440599769751,
+              "std_auc_decrease": 0.008754849517698459
+            },
+            {
+              "feature": "Insulin (mu U/ml)",
+              "mean_auc_decrease": 0.023731257208765944,
+              "std_auc_decrease": 0.009634795368389544
+            },
+            {
+              "feature": "BMI",
+              "mean_auc_decrease": 0.020415224913494835,
+              "std_auc_decrease": 0.02506571544392282
+            },
+            {
+              "feature": "Diabetes_Pedigree_Func",
+              "mean_auc_decrease": 0.020991926182237663,
+              "std_auc_decrease": 0.008303597125270899
+            },
+            {
+              "feature": "Age",
+              "mean_auc_decrease": 0.009602076124567472,
+              "std_auc_decrease": 0.012236603476956754
+            }
+          ]
+        },
+        "xgboost_tuned": {
+          "roc_auc": 0.7916666666666665,
+          "average_precision": 0.711349809177939,
+          "accuracy": 0.7294117647058823,
+          "balanced_accuracy": 0.7377450980392157,
+          "precision": 0.6309523809523809,
+          "recall_sensitivity": 0.7794117647058824,
+          "specificity": 0.696078431372549,
+          "f1": 0.6973684210526315,
+          "mcc": 0.4659155876442566,
+          "log_loss": 0.5612725705361044,
+          "confusion_counts": {
+            "tn": 71,
+            "fp": 31,
+            "fn": 15,
+            "tp": 53
+          },
+          "cleaned_mistake_summary": {
+            "false_positive": {
+              "count": 31,
+              "features": {
+                "Pregnancies": {
+                  "present": 31,
+                  "missing": 0,
+                  "median": 4.0,
+                  "mean": 4.483870967741935
+                },
+                "glucose_level (mg/dL)": {
+                  "present": 27,
+                  "missing": 4,
+                  "median": 132.0,
+                  "mean": 135.11111111111111
+                },
+                "Blood Pressure": {
+                  "present": 26,
+                  "missing": 5,
+                  "median": 76.5,
+                  "mean": 78.96153846153847
+                },
+                "SKIN_THICKNESS": {
+                  "present": 20,
+                  "missing": 11,
+                  "median": 31.0,
+                  "mean": 33.75
+                },
+                "Insulin (mu U/ml)": {
+                  "present": 16,
+                  "missing": 15,
+                  "median": 142.5,
+                  "mean": 219.9375
+                },
+                "BMI": {
+                  "present": 31,
+                  "missing": 0,
+                  "median": 33.8,
+                  "mean": 36.045161290322575
+                },
+                "Diabetes_Pedigree_Func": {
+                  "present": 31,
+                  "missing": 0,
+                  "median": 0.393,
+                  "mean": 0.5359677419354839
+                },
+                "Age": {
+                  "present": 31,
+                  "missing": 0,
+                  "median": 37.0,
+                  "mean": 35.225806451612904
+                }
+              }
+            },
+            "false_negative": {
+              "count": 15,
+              "features": {
+                "Pregnancies": {
+                  "present": 14,
+                  "missing": 1,
+                  "median": 4.5,
+                  "mean": 4.785714285714286
+                },
+                "glucose_level (mg/dL)": {
+                  "present": 12,
+                  "missing": 3,
+                  "median": 108.0,
+                  "mean": 109.58333333333333
+                },
+                "Blood Pressure": {
+                  "present": 13,
+                  "missing": 2,
+                  "median": 68.0,
+                  "mean": 69.38461538461539
+                },
+                "SKIN_THICKNESS": {
+                  "present": 9,
+                  "missing": 6,
+                  "median": 27.0,
+                  "mean": 29.77777777777778
+                },
+                "Insulin (mu U/ml)": {
+                  "present": 5,
+                  "missing": 10,
+                  "median": 99.0,
+                  "mean": 100.6
+                },
+                "BMI": {
+                  "present": 15,
+                  "missing": 0,
+                  "median": 28.9,
+                  "mean": 30.39333333333333
+                },
+                "Diabetes_Pedigree_Func": {
+                  "present": 15,
+                  "missing": 0,
+                  "median": 0.484,
+                  "mean": 0.47453333333333336
+                },
+                "Age": {
+                  "present": 15,
+                  "missing": 0,
+                  "median": 26.0,
+                  "mean": 31.866666666666667
+                }
+              }
+            }
+          },
+          "feature_importance": [
+            {
+              "feature": "Pregnancies",
+              "mean_auc_decrease": -0.007468281430219314,
+              "std_auc_decrease": 0.0031513439659318194
+            },
+            {
+              "feature": "glucose_level (mg/dL)",
+              "mean_auc_decrease": 0.11632064590542082,
+              "std_auc_decrease": 0.013550148269343447
+            },
+            {
+              "feature": "Blood Pressure",
+              "mean_auc_decrease": -0.00034602076124587986,
+              "std_auc_decrease": 0.0012752793764415243
+            },
+            {
+              "feature": "SKIN_THICKNESS",
+              "mean_auc_decrease": -0.007122260668973634,
+              "std_auc_decrease": 0.006638705866866269
+            },
+            {
+              "feature": "Insulin (mu U/ml)",
+              "mean_auc_decrease": 0.020328719723183175,
+              "std_auc_decrease": 0.0067888052533700395
+            },
+            {
+              "feature": "BMI",
+              "mean_auc_decrease": 0.018656286043829164,
+              "std_auc_decrease": 0.0088953249761836
+            },
+            {
+              "feature": "Diabetes_Pedigree_Func",
+              "mean_auc_decrease": 0.016983852364475017,
+              "std_auc_decrease": 0.007264147128576877
+            },
+            {
+              "feature": "Age",
+              "mean_auc_decrease": 0.01381199538638973,
+              "std_auc_decrease": 0.005714437394493765
+            }
+          ]
+        }
+      }
+    },
+    "62_38": {
+      "train_fraction_requested": 0.62,
+      "test_fraction_requested": 0.38,
+      "development_rows": 482,
+      "test_rows": 294,
+      "tuning_rows": 300,
+      "inner_curve_rows": 182,
+      "development_groups": 476,
+      "test_groups": 292,
+      "tuning_groups": 295,
+      "inner_curve_groups": 181,
+      "test_source_excel_rows": [
+        3,
+        4,
+        7,
+        12,
+        13,
+        14,
+        17,
+        18,
+        19,
+        20,
+        22,
+        25,
+        32,
+        35,
+        37,
+        40,
+        43,
+        44,
+        46,
+        48,
+        52,
+        53,
+        57,
+        58,
+        59,
+        60,
+        65,
+        67,
+        69,
+        71,
+        73,
+        74,
+        77,
+        79,
+        80,
+        81,
+        83,
+        85,
+        88,
+        92,
+        96,
+        97,
+        98,
+        100,
+        102,
+        107,
+        108,
+        109,
+        113,
+        118,
+        123,
+        124,
+        128,
+        129,
+        132,
+        138,
+        139,
+        143,
+        146,
+        147,
+        155,
+        159,
+        164,
+        165,
+        168,
+        169,
+        170,
+        171,
+        174,
+        175,
+        176,
+        181,
+        182,
+        189,
+        190,
+        193,
+        195,
+        196,
+        197,
+        198,
+        199,
+        200,
+        201,
+        205,
+        209,
+        211,
+        215,
+        217,
+        218,
+        219,
+        223,
+        228,
+        230,
+        231,
+        232,
+        234,
+        235,
+        236,
+        238,
+        243,
+        246,
+        248,
+        249,
+        256,
+        262,
+        263,
+        266,
+        270,
+        272,
+        273,
+        274,
+        276,
+        277,
+        279,
+        284,
+        289,
+        292,
+        298,
+        300,
+        302,
+        305,
+        306,
+        309,
+        312,
+        316,
+        326,
+        328,
+        332,
+        335,
+        336,
+        337,
+        339,
+        340,
+        344,
+        348,
+        358,
+        359,
+        365,
+        366,
+        367,
+        368,
+        369,
+        370,
+        372,
+        374,
+        377,
+        380,
+        382,
+        385,
+        391,
+        401,
+        404,
+        405,
+        406,
+        409,
+        411,
+        413,
+        414,
+        415,
+        420,
+        428,
+        429,
+        430,
+        431,
+        434,
+        437,
+        438,
+        440,
+        444,
+        446,
+        448,
+        449,
+        451,
+        452,
+        453,
+        454,
+        455,
+        458,
+        461,
+        464,
+        466,
+        467,
+        468,
+        470,
+        475,
+        478,
+        481,
+        484,
+        485,
+        486,
+        487,
+        488,
+        492,
+        496,
+        497,
+        498,
+        499,
+        500,
+        502,
+        505,
+        507,
+        508,
+        511,
+        512,
+        519,
+        521,
+        522,
+        526,
+        527,
+        529,
+        530,
+        536,
+        538,
+        545,
+        547,
+        550,
+        552,
+        555,
+        556,
+        558,
+        560,
+        561,
+        562,
+        564,
+        569,
+        571,
+        572,
+        573,
+        575,
+        577,
+        578,
+        581,
+        582,
+        596,
+        597,
+        598,
+        599,
+        603,
+        606,
+        609,
+        613,
+        619,
+        620,
+        625,
+        628,
+        630,
+        635,
+        636,
+        639,
+        645,
+        646,
+        649,
+        653,
+        657,
+        661,
+        664,
+        670,
+        672,
+        674,
+        676,
+        678,
+        682,
+        684,
+        685,
+        692,
+        698,
+        699,
+        704,
+        706,
+        708,
+        709,
+        710,
+        711,
+        712,
+        714,
+        716,
+        717,
+        722,
+        734,
+        735,
+        736,
+        739,
+        743,
+        747,
+        750,
+        754,
+        759,
+        760,
+        766,
+        767,
+        768,
+        770,
+        772,
+        778
+      ],
+      "preset_class_weights": {
+        "0": 1.0,
+        "1": 2.0
+      },
+      "models": {
+        "forest_plain": {
+          "roc_auc": 0.7959727200318598,
+          "average_precision": 0.6520105979091744,
+          "accuracy": 0.7312925170068028,
+          "balanced_accuracy": 0.7022102747909199,
+          "precision": 0.6464646464646465,
+          "recall_sensitivity": 0.5925925925925926,
+          "specificity": 0.8118279569892473,
+          "f1": 0.6183574879227053,
+          "mcc": 0.4125405677148715,
+          "log_loss": 0.6359910152651983,
+          "confusion_counts": {
+            "tn": 151,
+            "fp": 35,
+            "fn": 44,
+            "tp": 64
+          },
+          "cleaned_mistake_summary": {
+            "false_positive": {
+              "count": 35,
+              "features": {
+                "Pregnancies": {
+                  "present": 33,
+                  "missing": 2,
+                  "median": 5.0,
+                  "mean": 5.848484848484849
+                },
+                "glucose_level (mg/dL)": {
+                  "present": 31,
+                  "missing": 4,
+                  "median": 143.0,
+                  "mean": 142.29032258064515
+                },
+                "Blood Pressure": {
+                  "present": 31,
+                  "missing": 4,
+                  "median": 75.0,
+                  "mean": 77.87096774193549
+                },
+                "SKIN_THICKNESS": {
+                  "present": 22,
+                  "missing": 13,
+                  "median": 31.0,
+                  "mean": 32.63636363636363
+                },
+                "Insulin (mu U/ml)": {
+                  "present": 14,
+                  "missing": 21,
+                  "median": 210.5,
+                  "mean": 240.71428571428572
+                },
+                "BMI": {
+                  "present": 35,
+                  "missing": 0,
+                  "median": 32.8,
+                  "mean": 33.67999999999999
+                },
+                "Diabetes_Pedigree_Func": {
+                  "present": 35,
+                  "missing": 0,
+                  "median": 0.391,
+                  "mean": 0.5591428571428572
+                },
+                "Age": {
+                  "present": 35,
+                  "missing": 0,
+                  "median": 39.0,
+                  "mean": 38.82857142857143
+                }
+              }
+            },
+            "false_negative": {
+              "count": 44,
+              "features": {
+                "Pregnancies": {
+                  "present": 41,
+                  "missing": 3,
+                  "median": 4.0,
+                  "mean": 4.024390243902439
+                },
+                "glucose_level (mg/dL)": {
+                  "present": 41,
+                  "missing": 3,
+                  "median": 120.0,
+                  "mean": 124.60975609756098
+                },
+                "Blood Pressure": {
+                  "present": 39,
+                  "missing": 5,
+                  "median": 72.0,
+                  "mean": 72.17948717948718
+                },
+                "SKIN_THICKNESS": {
+                  "present": 28,
+                  "missing": 16,
+                  "median": 30.5,
+                  "mean": 31.178571428571427
+                },
+                "Insulin (mu U/ml)": {
+                  "present": 18,
+                  "missing": 26,
+                  "median": 111.0,
+                  "mean": 120.11111111111111
+                },
+                "BMI": {
+                  "present": 44,
+                  "missing": 0,
+                  "median": 32.2,
+                  "mean": 33.44318181818181
+                },
+                "Diabetes_Pedigree_Func": {
+                  "present": 44,
+                  "missing": 0,
+                  "median": 0.512,
+                  "mean": 0.5719772727272727
+                },
+                "Age": {
+                  "present": 44,
+                  "missing": 0,
+                  "median": 32.0,
+                  "mean": 35.90909090909091
+                }
+              }
+            }
+          },
+          "feature_importance": [
+            {
+              "feature": "Pregnancies",
+              "mean_auc_decrease": 0.002727996814018341,
+              "std_auc_decrease": 0.003933471131336915
+            },
+            {
+              "feature": "glucose_level (mg/dL)",
+              "mean_auc_decrease": 0.12077359617682196,
+              "std_auc_decrease": 0.019387965660119025
+            },
+            {
+              "feature": "Blood Pressure",
+              "mean_auc_decrease": 0.004838709677419284,
+              "std_auc_decrease": 0.0045423758728495335
+            },
+            {
+              "feature": "SKIN_THICKNESS",
+              "mean_auc_decrease": -0.004390681003584284,
+              "std_auc_decrease": 0.007630783625057716
+            },
+            {
+              "feature": "Insulin (mu U/ml)",
+              "mean_auc_decrease": 0.027966945440063683,
+              "std_auc_decrease": 0.013189293254979991
+            },
+            {
+              "feature": "BMI",
+              "mean_auc_decrease": 0.022192353643966545,
+              "std_auc_decrease": 0.008720079003371527
+            },
+            {
+              "feature": "Diabetes_Pedigree_Func",
+              "mean_auc_decrease": 0.009104938271605013,
+              "std_auc_decrease": 0.0008851217745037194
+            },
+            {
+              "feature": "Age",
+              "mean_auc_decrease": 0.028385105535643152,
+              "std_auc_decrease": 0.011803533653940806
+            }
+          ]
+        },
+        "forest_tuned": {
+          "roc_auc": 0.8009259259259259,
+          "average_precision": 0.6493852078955865,
+          "accuracy": 0.7312925170068028,
+          "balanced_accuracy": 0.7235663082437276,
+          "precision": 0.6198347107438017,
+          "recall_sensitivity": 0.6944444444444444,
+          "specificity": 0.7526881720430108,
+          "f1": 0.6550218340611353,
+          "mcc": 0.43801498063906374,
+          "log_loss": 0.5345121788944766,
+          "confusion_counts": {
+            "tn": 140,
+            "fp": 46,
+            "fn": 33,
+            "tp": 75
+          },
+          "cleaned_mistake_summary": {
+            "false_positive": {
+              "count": 46,
+              "features": {
+                "Pregnancies": {
+                  "present": 43,
+                  "missing": 3,
+                  "median": 5.0,
+                  "mean": 5.255813953488372
+                },
+                "glucose_level (mg/dL)": {
+                  "present": 41,
+                  "missing": 5,
+                  "median": 135.0,
+                  "mean": 140.609756097561
+                },
+                "Blood Pressure": {
+                  "present": 40,
+                  "missing": 6,
+                  "median": 74.0,
+                  "mean": 77.05
+                },
+                "SKIN_THICKNESS": {
+                  "present": 31,
+                  "missing": 15,
+                  "median": 31.0,
+                  "mean": 32.32258064516129
+                },
+                "Insulin (mu U/ml)": {
+                  "present": 22,
+                  "missing": 24,
+                  "median": 162.0,
+                  "mean": 214.5
+                },
+                "BMI": {
+                  "present": 46,
+                  "missing": 0,
+                  "median": 34.05,
+                  "mean": 35.24347826086956
+                },
+                "Diabetes_Pedigree_Func": {
+                  "present": 46,
+                  "missing": 0,
+                  "median": 0.388,
+                  "mean": 0.5351086956521738
+                },
+                "Age": {
+                  "present": 46,
+                  "missing": 0,
+                  "median": 37.0,
+                  "mean": 35.95652173913044
+                }
+              }
+            },
+            "false_negative": {
+              "count": 33,
+              "features": {
+                "Pregnancies": {
+                  "present": 30,
+                  "missing": 3,
+                  "median": 4.0,
+                  "mean": 4.233333333333333
+                },
+                "glucose_level (mg/dL)": {
+                  "present": 30,
+                  "missing": 3,
+                  "median": 112.0,
+                  "mean": 118.73333333333333
+                },
+                "Blood Pressure": {
+                  "present": 28,
+                  "missing": 5,
+                  "median": 72.0,
+                  "mean": 71.75
+                },
+                "SKIN_THICKNESS": {
+                  "present": 21,
+                  "missing": 12,
+                  "median": 30.0,
+                  "mean": 27.857142857142858
+                },
+                "Insulin (mu U/ml)": {
+                  "present": 13,
+                  "missing": 20,
+                  "median": 99.0,
+                  "mean": 112.0
+                },
+                "BMI": {
+                  "present": 33,
+                  "missing": 0,
+                  "median": 30.0,
+                  "mean": 32.31212121212122
+                },
+                "Diabetes_Pedigree_Func": {
+                  "present": 33,
+                  "missing": 0,
+                  "median": 0.514,
+                  "mean": 0.5538787878787879
+                },
+                "Age": {
+                  "present": 33,
+                  "missing": 0,
+                  "median": 29.0,
+                  "mean": 34.303030303030305
+                }
+              }
+            }
+          },
+          "feature_importance": [
+            {
+              "feature": "Pregnancies",
+              "mean_auc_decrease": 0.00363401035444042,
+              "std_auc_decrease": 0.0043514371615629086
+            },
+            {
+              "feature": "glucose_level (mg/dL)",
+              "mean_auc_decrease": 0.12070888092393468,
+              "std_auc_decrease": 0.023604774549516833
+            },
+            {
+              "feature": "Blood Pressure",
+              "mean_auc_decrease": -0.000378335324571899,
+              "std_auc_decrease": 0.0036185795911112535
+            },
+            {
+              "feature": "SKIN_THICKNESS",
+              "mean_auc_decrease": -0.0015929908403026882,
+              "std_auc_decrease": 0.006062740988923623
+            },
+            {
+              "feature": "Insulin (mu U/ml)",
+              "mean_auc_decrease": 0.021156909597769814,
+              "std_auc_decrease": 0.01287840363611141
+            },
+            {
+              "feature": "BMI",
+              "mean_auc_decrease": 0.024322978892871404,
+              "std_auc_decrease": 0.008451781474684835
+            },
+            {
+              "feature": "Diabetes_Pedigree_Func",
+              "mean_auc_decrease": 0.007487056949422599,
+              "std_auc_decrease": 0.002435220433979948
+            },
+            {
+              "feature": "Age",
+              "mean_auc_decrease": 0.026717443249701333,
+              "std_auc_decrease": 0.009622308756903203
+            }
+          ]
+        },
+        "xgboost_plain": {
+          "roc_auc": 0.7844484269215451,
+          "average_precision": 0.6151807092290826,
+          "accuracy": 0.7142857142857143,
+          "balanced_accuracy": 0.708183990442055,
+          "precision": 0.5967741935483871,
+          "recall_sensitivity": 0.6851851851851852,
+          "specificity": 0.7311827956989247,
+          "f1": 0.6379310344827587,
+          "mcc": 0.4064530352139875,
+          "log_loss": 0.821794378635071,
+          "confusion_counts": {
+            "tn": 136,
+            "fp": 50,
+            "fn": 34,
+            "tp": 74
+          },
+          "cleaned_mistake_summary": {
+            "false_positive": {
+              "count": 50,
+              "features": {
+                "Pregnancies": {
+                  "present": 46,
+                  "missing": 4,
+                  "median": 4.5,
+                  "mean": 5.1521739130434785
+                },
+                "glucose_level (mg/dL)": {
+                  "present": 45,
+                  "missing": 5,
+                  "median": 129.0,
+                  "mean": 135.75555555555556
+                },
+                "Blood Pressure": {
+                  "present": 45,
+                  "missing": 5,
+                  "median": 72.0,
+                  "mean": 75.5111111111111
+                },
+                "SKIN_THICKNESS": {
+                  "present": 35,
+                  "missing": 15,
+                  "median": 31.0,
+                  "mean": 31.228571428571428
+                },
+                "Insulin (mu U/ml)": {
+                  "present": 25,
+                  "missing": 25,
+                  "median": 166.0,
+                  "mean": 208.8
+                },
+                "BMI": {
+                  "present": 49,
+                  "missing": 1,
+                  "median": 33.9,
+                  "mean": 34.64489795918367
+                },
+                "Diabetes_Pedigree_Func": {
+                  "present": 50,
+                  "missing": 0,
+                  "median": 0.367,
+                  "mean": 0.5370999999999999
+                },
+                "Age": {
+                  "present": 50,
+                  "missing": 0,
+                  "median": 35.5,
+                  "mean": 35.64
+                }
+              }
+            },
+            "false_negative": {
+              "count": 34,
+              "features": {
+                "Pregnancies": {
+                  "present": 33,
+                  "missing": 1,
+                  "median": 4.0,
+                  "mean": 3.696969696969697
+                },
+                "glucose_level (mg/dL)": {
+                  "present": 31,
+                  "missing": 3,
+                  "median": 120.0,
+                  "mean": 123.61290322580645
+                },
+                "Blood Pressure": {
+                  "present": 29,
+                  "missing": 5,
+                  "median": 76.0,
+                  "mean": 74.65517241379311
+                },
+                "SKIN_THICKNESS": {
+                  "present": 20,
+                  "missing": 14,
+                  "median": 31.5,
+                  "mean": 33.65
+                },
+                "Insulin (mu U/ml)": {
+                  "present": 11,
+                  "missing": 23,
+                  "median": 99.0,
+                  "mean": 118.9090909090909
+                },
+                "BMI": {
+                  "present": 34,
+                  "missing": 0,
+                  "median": 32.9,
+                  "mean": 34.911764705882355
+                },
+                "Diabetes_Pedigree_Func": {
+                  "present": 34,
+                  "missing": 0,
+                  "median": 0.49,
+                  "mean": 0.5296764705882353
+                },
+                "Age": {
+                  "present": 34,
+                  "missing": 0,
+                  "median": 31.5,
+                  "mean": 37.05882352941177
+                }
+              }
+            }
+          },
+          "feature_importance": [
+            {
+              "feature": "Pregnancies",
+              "mean_auc_decrease": 0.01792114695340492,
+              "std_auc_decrease": 0.008093472311019168
+            },
+            {
+              "feature": "glucose_level (mg/dL)",
+              "mean_auc_decrease": 0.11615890083632015,
+              "std_auc_decrease": 0.018720041238621792
+            },
+            {
+              "feature": "Blood Pressure",
+              "mean_auc_decrease": -0.0015432098765432167,
+              "std_auc_decrease": 0.005628992245079303
+            },
+            {
+              "feature": "SKIN_THICKNESS",
+              "mean_auc_decrease": 0.003773397052966865,
+              "std_auc_decrease": 0.006310011584061682
+            },
+            {
+              "feature": "Insulin (mu U/ml)",
+              "mean_auc_decrease": 0.02473118279569886,
+              "std_auc_decrease": 0.008695775455333407
+            },
+            {
+              "feature": "BMI",
+              "mean_auc_decrease": 0.03874950219036237,
+              "std_auc_decrease": 0.010368293279139887
+            },
+            {
+              "feature": "Diabetes_Pedigree_Func",
+              "mean_auc_decrease": 0.008532457188371123,
+              "std_auc_decrease": 0.00740211963816883
+            },
+            {
+              "feature": "Age",
+              "mean_auc_decrease": 0.020101553166069253,
+              "std_auc_decrease": 0.011054082424695875
+            }
+          ]
+        },
+        "xgboost_tuned": {
+          "roc_auc": 0.8116786140979689,
+          "average_precision": 0.6723852053002876,
+          "accuracy": 0.717687074829932,
+          "balanced_accuracy": 0.7302867383512545,
+          "precision": 0.5874125874125874,
+          "recall_sensitivity": 0.7777777777777778,
+          "specificity": 0.6827956989247311,
+          "f1": 0.6693227091633466,
+          "mcc": 0.4442329639355983,
+          "log_loss": 0.5384098405869431,
+          "confusion_counts": {
+            "tn": 127,
+            "fp": 59,
+            "fn": 24,
+            "tp": 84
+          },
+          "cleaned_mistake_summary": {
+            "false_positive": {
+              "count": 59,
+              "features": {
+                "Pregnancies": {
+                  "present": 55,
+                  "missing": 4,
+                  "median": 5.0,
+                  "mean": 5.1454545454545455
+                },
+                "glucose_level (mg/dL)": {
+                  "present": 52,
+                  "missing": 7,
+                  "median": 130.0,
+                  "mean": 136.69230769230768
+                },
+                "Blood Pressure": {
+                  "present": 52,
+                  "missing": 7,
+                  "median": 74.5,
+                  "mean": 77.26923076923077
+                },
+                "SKIN_THICKNESS": {
+                  "present": 37,
+                  "missing": 22,
+                  "median": 31.0,
+                  "mean": 31.864864864864863
+                },
+                "Insulin (mu U/ml)": {
+                  "present": 26,
+                  "missing": 33,
+                  "median": 162.0,
+                  "mean": 202.80769230769232
+                },
+                "BMI": {
+                  "present": 59,
+                  "missing": 0,
+                  "median": 33.6,
+                  "mean": 34.2406779661017
+                },
+                "Diabetes_Pedigree_Func": {
+                  "present": 59,
+                  "missing": 0,
+                  "median": 0.337,
+                  "mean": 0.47842372881355927
+                },
+                "Age": {
+                  "present": 59,
+                  "missing": 0,
+                  "median": 37.0,
+                  "mean": 38.23728813559322
+                }
+              }
+            },
+            "false_negative": {
+              "count": 24,
+              "features": {
+                "Pregnancies": {
+                  "present": 22,
+                  "missing": 2,
+                  "median": 4.0,
+                  "mean": 4.5
+                },
+                "glucose_level (mg/dL)": {
+                  "present": 21,
+                  "missing": 3,
+                  "median": 109.0,
+                  "mean": 112.47619047619048
+                },
+                "Blood Pressure": {
+                  "present": 21,
+                  "missing": 3,
+                  "median": 70.0,
+                  "mean": 70.33333333333333
+                },
+                "SKIN_THICKNESS": {
+                  "present": 15,
+                  "missing": 9,
+                  "median": 31.0,
+                  "mean": 30.866666666666667
+                },
+                "Insulin (mu U/ml)": {
+                  "present": 8,
+                  "missing": 16,
+                  "median": 97.5,
+                  "mean": 98.5
+                },
+                "BMI": {
+                  "present": 24,
+                  "missing": 0,
+                  "median": 32.9,
+                  "mean": 33.362500000000004
+                },
+                "Diabetes_Pedigree_Func": {
+                  "present": 24,
+                  "missing": 0,
+                  "median": 0.503,
+                  "mean": 0.4925833333333334
+                },
+                "Age": {
+                  "present": 24,
+                  "missing": 0,
+                  "median": 28.0,
+                  "mean": 33.458333333333336
+                }
+              }
+            }
+          },
+          "feature_importance": [
+            {
+              "feature": "Pregnancies",
+              "mean_auc_decrease": 0.005709876543209891,
+              "std_auc_decrease": 0.0035001221831286664
+            },
+            {
+              "feature": "glucose_level (mg/dL)",
+              "mean_auc_decrease": 0.14725209080047785,
+              "std_auc_decrease": 0.021979499117552734
+            },
+            {
+              "feature": "Blood Pressure",
+              "mean_auc_decrease": -0.0015730784547988597,
+              "std_auc_decrease": 0.0024431450251628027
+            },
+            {
+              "feature": "SKIN_THICKNESS",
+              "mean_auc_decrease": 0.003285543608124253,
+              "std_auc_decrease": 0.005177124497475929
+            },
+            {
+              "feature": "Insulin (mu U/ml)",
+              "mean_auc_decrease": 0.019534050179211414,
+              "std_auc_decrease": 0.011088740685720444
+            },
+            {
+              "feature": "BMI",
+              "mean_auc_decrease": 0.04855137395459978,
+              "std_auc_decrease": 0.01104686135314681
+            },
+            {
+              "feature": "Diabetes_Pedigree_Func",
+              "mean_auc_decrease": 0.00883114297092793,
+              "std_auc_decrease": 0.00410873631254893
+            },
+            {
+              "feature": "Age",
+              "mean_auc_decrease": 0.028992433293508556,
+              "std_auc_decrease": 0.010926829693834142
+            }
+          ]
+        }
+      }
+    }
+  }
+}

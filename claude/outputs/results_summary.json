@@ -1,0 +1,2246 @@
+{
+  "seed": 557,
+  "primary_search_metric": "roc_auc",
+  "decision_threshold": 0.5,
+  "folds": 5,
+  "random_settings_per_search": 25,
+  "versions": {
+    "python": "3.12.16",
+    "pandas": "2.2.3",
+    "numpy": "2.2.5",
+    "scikit-learn": "1.8.0",
+    "xgboost": "3.1.2"
+  },
+  "splits": {
+    "78/22": {
+      "rows": {
+        "fit": 484,
+        "validation": 122,
+        "test": 170
+      },
+      "models": {
+        "Random forest": {
+          "default": {
+            "cv_roc_auc": 0.8122,
+            "cv_roc_auc_sd": 0.0299,
+            "test": {
+              "roc_auc": 0.763,
+              "pr_auc": 0.6528,
+              "log_loss": 0.5806,
+              "accuracy": 0.7059,
+              "balanced_accuracy": 0.674,
+              "precision": 0.6731,
+              "recall": 0.5147,
+              "specificity": 0.8333,
+              "f1": 0.5833,
+              "mcc": 0.37,
+              "confusion": {
+                "tn": 85,
+                "fp": 17,
+                "fn": 33,
+                "tp": 35
+              }
+            },
+            "feature_importance": [
+              {
+                "feature": "Glucose",
+                "built_in_importance": 0.1829,
+                "permutation_auc_drop": 0.1061,
+                "permutation_sd": 0.0293
+              },
+              {
+                "feature": "Age",
+                "built_in_importance": 0.137,
+                "permutation_auc_drop": 0.036,
+                "permutation_sd": 0.0181
+              },
+              {
+                "feature": "BMI",
+                "built_in_importance": 0.142,
+                "permutation_auc_drop": 0.0251,
+                "permutation_sd": 0.0191
+              },
+              {
+                "feature": "Pedigree func.",
+                "built_in_importance": 0.111,
+                "permutation_auc_drop": 0.0232,
+                "permutation_sd": 0.0066
+              },
+              {
+                "feature": "Insulin",
+                "built_in_importance": 0.1715,
+                "permutation_auc_drop": 0.014,
+                "permutation_sd": 0.0157
+              },
+              {
+                "feature": "Blood pressure",
+                "built_in_importance": 0.0767,
+                "permutation_auc_drop": 0.0108,
+                "permutation_sd": 0.0062
+              },
+              {
+                "feature": "Skin thickness",
+                "built_in_importance": 0.1128,
+                "permutation_auc_drop": 0.0028,
+                "permutation_sd": 0.0104
+              },
+              {
+                "feature": "Pregnancies",
+                "built_in_importance": 0.0661,
+                "permutation_auc_drop": 0.0019,
+                "permutation_sd": 0.0047
+              }
+            ],
+            "mistakes": {
+              "n_test": 170,
+              "n_wrong": 50,
+              "error_rate": 0.2941,
+              "false_positives": 17,
+              "false_negatives": 33,
+              "share_with_a_blank_value": {
+                "correct": 0.5833,
+                "wrong": 0.7
+              },
+              "median_feature_values": {
+                "correct": {
+                  "Pregnancies": 3.0,
+                  "Glucose": 117.0,
+                  "Blood pressure": 74.0,
+                  "Skin thickness": 29.0,
+                  "Insulin": 135.0,
+                  "BMI": 32.1,
+                  "Pedigree func.": 0.3755,
+                  "Age": 28.0
+                },
+                "false positive": {
+                  "Pregnancies": 5.0,
+                  "Glucose": 133.0,
+                  "Blood pressure": 72.0,
+                  "Skin thickness": 39.0,
+                  "Insulin": 180.0,
+                  "BMI": 34.7,
+                  "Pedigree func.": 0.304,
+                  "Age": 41.0
+                },
+                "false negative": {
+                  "Pregnancies": 5.0,
+                  "Glucose": 115.0,
+                  "Blood pressure": 72.0,
+                  "Skin thickness": 32.0,
+                  "Insulin": 156.0,
+                  "BMI": 32.4,
+                  "Pedigree func.": 0.447,
+                  "Age": 32.0
+                }
+              },
+              "most_confident_mistakes": {
+                "false positive": [
+                  {
+                    "row_id": 54,
+                    "record_group": 54,
+                    "predicted_probability": 0.83,
+                    "values": {
+                      "Pregnancies": 7.0,
+                      "Glucose": 150.0,
+                      "Blood pressure": 66.0,
+                      "Skin thickness": 42.0,
+                      "Insulin": 342.0,
+                      "BMI": 34.7,
+                      "Pedigree func.": 0.718,
+                      "Age": 42.0
+                    }
+                  },
+                  {
+                    "row_id": 41,
+                    "record_group": 41,
+                    "predicted_probability": 0.81,
+                    "values": {
+                      "Pregnancies": 7.0,
+                      "Glucose": 133.0,
+                      "Blood pressure": 84.0,
+                      "Skin thickness": null,
+                      "Insulin": null,
+                      "BMI": 40.2,
+                      "Pedigree func.": 0.696,
+                      "Age": 37.0
+                    }
+                  },
+                  {
+                    "row_id": 228,
+                    "record_group": 228,
+                    "predicted_probability": 0.8,
+                    "values": {
+                      "Pregnancies": 4.0,
+                      "Glucose": null,
+                      "Blood pressure": 70.0,
+                      "Skin thickness": 39.0,
+                      "Insulin": 744.0,
+                      "BMI": 36.7,
+                      "Pedigree func.": 2.329,
+                      "Age": 31.0
+                    }
+                  },
+                  {
+                    "row_id": 570,
+                    "record_group": 570,
+                    "predicted_probability": 0.79,
+                    "values": {
+                      "Pregnancies": 3.0,
+                      "Glucose": null,
+                      "Blood pressure": 70.0,
+                      "Skin thickness": null,
+                      "Insulin": null,
+                      "BMI": 32.5,
+                      "Pedigree func.": 0.27,
+                      "Age": 39.0
+                    }
+                  },
+                  {
+                    "row_id": 260,
+                    "record_group": 260,
+                    "predicted_probability": 0.78,
+                    "values": {
+                      "Pregnancies": 3.0,
+                      "Glucose": 191.0,
+                      "Blood pressure": 68.0,
+                      "Skin thickness": 15.0,
+                      "Insulin": 130.0,
+                      "BMI": 30.9,
+                      "Pedigree func.": 0.299,
+                      "Age": 34.0
+                    }
+                  }
+                ],
+                "false negative": [
+                  {
+                    "row_id": 197,
+                    "record_group": 197,
+                    "predicted_probability": 0.01,
+                    "values": {
+                      "Pregnancies": 3.0,
+                      "Glucose": 107.0,
+                      "Blood pressure": 62.0,
+                      "Skin thickness": 13.0,
+                      "Insulin": 48.0,
+                      "BMI": 22.9,
+                      "Pedigree func.": 0.678,
+                      "Age": 23.0
+                    }
+                  },
+                  {
+                    "row_id": 448,
+                    "record_group": 448,
+                    "predicted_probability": 0.08,
+                    "values": {
+                      "Pregnancies": 0.0,
+                      "Glucose": null,
+                      "Blood pressure": 64.0,
+                      "Skin thickness": 37.0,
+                      "Insulin": 64.0,
+                      "BMI": 33.6,
+                      "Pedigree func.": 0.51,
+                      "Age": 22.0
+                    }
+                  },
+                  {
+                    "row_id": 306,
+                    "record_group": 306,
+                    "predicted_probability": 0.12,
+                    "values": {
+                      "Pregnancies": 10.0,
+                      "Glucose": null,
+                      "Blood pressure": 68.0,
+                      "Skin thickness": 23.0,
+                      "Insulin": 132.0,
+                      "BMI": 25.5,
+                      "Pedigree func.": 0.326,
+                      "Age": 47.0
+                    }
+                  },
+                  {
+                    "row_id": 129,
+                    "record_group": 129,
+                    "predicted_probability": 0.16,
+                    "values": {
+                      "Pregnancies": 0.0,
+                      "Glucose": 105.0,
+                      "Blood pressure": 84.0,
+                      "Skin thickness": null,
+                      "Insulin": null,
+                      "BMI": 27.9,
+                      "Pedigree func.": 0.741,
+                      "Age": 62.0
+                    }
+                  },
+                  {
+                    "row_id": 709,
+                    "record_group": 709,
+                    "predicted_probability": 0.17,
+                    "values": {
+                      "Pregnancies": 2.0,
+                      "Glucose": 93.0,
+                      "Blood pressure": 64.0,
+                      "Skin thickness": 32.0,
+                      "Insulin": 160.0,
+                      "BMI": 38.0,
+                      "Pedigree func.": 0.674,
+                      "Age": 23.0
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "tuned": {
+            "cv_roc_auc": 0.8303,
+            "cv_roc_auc_sd": 0.0347,
+            "test": {
+              "roc_auc": 0.7666,
+              "pr_auc": 0.6478,
+              "log_loss": 0.5698,
+              "accuracy": 0.7059,
+              "balanced_accuracy": 0.6716,
+              "precision": 0.68,
+              "recall": 0.5,
+              "specificity": 0.8431,
+              "f1": 0.5763,
+              "mcc": 0.3689,
+              "confusion": {
+                "tn": 86,
+                "fp": 16,
+                "fn": 34,
+                "tp": 34
+              }
+            },
+            "feature_importance": [
+              {
+                "feature": "Glucose",
+                "built_in_importance": 0.2415,
+                "permutation_auc_drop": 0.1015,
+                "permutation_sd": 0.0277
+              },
+              {
+                "feature": "Age",
+                "built_in_importance": 0.1604,
+                "permutation_auc_drop": 0.0313,
+                "permutation_sd": 0.021
+              },
+              {
+                "feature": "BMI",
+                "built_in_importance": 0.1576,
+                "permutation_auc_drop": 0.0232,
+                "permutation_sd": 0.0135
+              },
+              {
+                "feature": "Insulin",
+                "built_in_importance": 0.2176,
+                "permutation_auc_drop": 0.0136,
+                "permutation_sd": 0.0162
+              },
+              {
+                "feature": "Pedigree func.",
+                "built_in_importance": 0.0535,
+                "permutation_auc_drop": 0.0119,
+                "permutation_sd": 0.0031
+              },
+              {
+                "feature": "Blood pressure",
+                "built_in_importance": 0.032,
+                "permutation_auc_drop": 0.0017,
+                "permutation_sd": 0.0039
+              },
+              {
+                "feature": "Skin thickness",
+                "built_in_importance": 0.0956,
+                "permutation_auc_drop": 0.0014,
+                "permutation_sd": 0.0071
+              },
+              {
+                "feature": "Pregnancies",
+                "built_in_importance": 0.0418,
+                "permutation_auc_drop": 0.0004,
+                "permutation_sd": 0.0019
+              }
+            ],
+            "mistakes": {
+              "n_test": 170,
+              "n_wrong": 50,
+              "error_rate": 0.2941,
+              "false_positives": 16,
+              "false_negatives": 34,
+              "share_with_a_blank_value": {
+                "correct": 0.6,
+                "wrong": 0.66
+              },
+              "median_feature_values": {
+                "correct": {
+                  "Pregnancies": 3.0,
+                  "Glucose": 117.0,
+                  "Blood pressure": 74.0,
+                  "Skin thickness": 29.5,
+                  "Insulin": 135.0,
+                  "BMI": 32.4,
+                  "Pedigree func.": 0.37,
+                  "Age": 28.5
+                },
+                "false positive": {
+                  "Pregnancies": 5.5,
+                  "Glucose": 131.0,
+                  "Blood pressure": 75.0,
+                  "Skin thickness": 36.0,
+                  "Insulin": 180.0,
+                  "BMI": 37.6,
+                  "Pedigree func.": 0.3435,
+                  "Age": 41.5
+                },
+                "false negative": {
+                  "Pregnancies": 5.0,
+                  "Glucose": 113.5,
+                  "Blood pressure": 72.0,
+                  "Skin thickness": 30.5,
+                  "Insulin": 156.0,
+                  "BMI": 31.6,
+                  "Pedigree func.": 0.497,
+                  "Age": 32.5
+                }
+              },
+              "most_confident_mistakes": {
+                "false positive": [
+                  {
+                    "row_id": 622,
+                    "record_group": 622,
+                    "predicted_probability": 0.8203,
+                    "values": {
+                      "Pregnancies": 6.0,
+                      "Glucose": 183.0,
+                      "Blood pressure": 94.0,
+                      "Skin thickness": null,
+                      "Insulin": null,
+                      "BMI": 40.8,
+                      "Pedigree func.": 1.461,
+                      "Age": 45.0
+                    }
+                  },
+                  {
+                    "row_id": 228,
+                    "record_group": 228,
+                    "predicted_probability": 0.787,
+                    "values": {
+                      "Pregnancies": 4.0,
+                      "Glucose": null,
+                      "Blood pressure": 70.0,
+                      "Skin thickness": 39.0,
+                      "Insulin": 744.0,
+                      "BMI": 36.7,
+                      "Pedigree func.": 2.329,
+                      "Age": 31.0
+                    }
+                  },
+                  {
+                    "row_id": 54,
+                    "record_group": 54,
+                    "predicted_probability": 0.7241,
+                    "values": {
+                      "Pregnancies": 7.0,
+                      "Glucose": 150.0,
+                      "Blood pressure": 66.0,
+                      "Skin thickness": 42.0,
+                      "Insulin": 342.0,
+                      "BMI": 34.7,
+                      "Pedigree func.": 0.718,
+                      "Age": 42.0
+                    }
+                  },
+                  {
+                    "row_id": 178,
+                    "record_group": 178,
+                    "predicted_probability": 0.6999,
+                    "values": {
+                      "Pregnancies": 5.0,
+                      "Glucose": 143.0,
+                      "Blood pressure": null,
+                      "Skin thickness": null,
+                      "Insulin": null,
+                      "BMI": 45.0,
+                      "Pedigree func.": 0.19,
+                      "Age": 47.0
+                    }
+                  },
+                  {
+                    "row_id": 41,
+                    "record_group": 41,
+                    "predicted_probability": 0.6913,
+                    "values": {
+                      "Pregnancies": 7.0,
+                      "Glucose": 133.0,
+                      "Blood pressure": 84.0,
+                      "Skin thickness": null,
+                      "Insulin": null,
+                      "BMI": 40.2,
+                      "Pedigree func.": 0.696,
+                      "Age": 37.0
+                    }
+                  }
+                ],
+                "false negative": [
+                  {
+                    "row_id": 197,
+                    "record_group": 197,
+                    "predicted_probability": 0.0221,
+                    "values": {
+                      "Pregnancies": 3.0,
+                      "Glucose": 107.0,
+                      "Blood pressure": 62.0,
+                      "Skin thickness": 13.0,
+                      "Insulin": 48.0,
+                      "BMI": 22.9,
+                      "Pedigree func.": 0.678,
+                      "Age": 23.0
+                    }
+                  },
+                  {
+                    "row_id": 448,
+                    "record_group": 448,
+                    "predicted_probability": 0.1082,
+                    "values": {
+                      "Pregnancies": 0.0,
+                      "Glucose": null,
+                      "Blood pressure": 64.0,
+                      "Skin thickness": 37.0,
+                      "Insulin": 64.0,
+                      "BMI": 33.6,
+                      "Pedigree func.": 0.51,
+                      "Age": 22.0
+                    }
+                  },
+                  {
+                    "row_id": 276,
+                    "record_group": 276,
+                    "predicted_probability": 0.1311,
+                    "values": {
+                      "Pregnancies": 7.0,
+                      "Glucose": 106.0,
+                      "Blood pressure": 60.0,
+                      "Skin thickness": 24.0,
+                      "Insulin": null,
+                      "BMI": 26.5,
+                      "Pedigree func.": 0.296,
+                      "Age": 29.0
+                    }
+                  },
+                  {
+                    "row_id": 731,
+                    "record_group": 731,
+                    "predicted_probability": 0.1624,
+                    "values": {
+                      "Pregnancies": 8.0,
+                      "Glucose": 120.0,
+                      "Blood pressure": 86.0,
+                      "Skin thickness": null,
+                      "Insulin": null,
+                      "BMI": 28.4,
+                      "Pedigree func.": 0.259,
+                      "Age": 22.0
+                    }
+                  },
+                  {
+                    "row_id": 306,
+                    "record_group": 306,
+                    "predicted_probability": 0.1968,
+                    "values": {
+                      "Pregnancies": 10.0,
+                      "Glucose": null,
+                      "Blood pressure": 68.0,
+                      "Skin thickness": 23.0,
+                      "Insulin": 132.0,
+                      "BMI": 25.5,
+                      "Pedigree func.": 0.326,
+                      "Age": 47.0
+                    }
+                  }
+                ]
+              }
+            },
+            "best_params": {
+              "class_weight": null,
+              "max_depth": 4,
+              "max_features": "sqrt",
+              "min_samples_leaf": 5,
+              "min_samples_split": 5,
+              "n_estimators": 469
+            }
+          }
+        },
+        "XGBoost": {
+          "default": {
+            "cv_roc_auc": 0.7856,
+            "cv_roc_auc_sd": 0.0275,
+            "test": {
+              "roc_auc": 0.7334,
+              "pr_auc": 0.6091,
+              "log_loss": 0.9275,
+              "accuracy": 0.6647,
+              "balanced_accuracy": 0.6348,
+              "precision": 0.6,
+              "recall": 0.4853,
+              "specificity": 0.7843,
+              "f1": 0.5366,
+              "mcc": 0.2823,
+              "confusion": {
+                "tn": 80,
+                "fp": 22,
+                "fn": 35,
+                "tp": 33
+              }
+            },
+            "feature_importance": [
+              {
+                "feature": "Glucose",
+                "built_in_importance": 0.223,
+                "permutation_auc_drop": 0.0903,
+                "permutation_sd": 0.0285
+              },
+              {
+                "feature": "Skin thickness",
+                "built_in_importance": 0.0944,
+                "permutation_auc_drop": 0.0199,
+                "permutation_sd": 0.0137
+              },
+              {
+                "feature": "Blood pressure",
+                "built_in_importance": 0.097,
+                "permutation_auc_drop": 0.0195,
+                "permutation_sd": 0.0119
+              },
+              {
+                "feature": "Age",
+                "built_in_importance": 0.17,
+                "permutation_auc_drop": 0.0177,
+                "permutation_sd": 0.0207
+              },
+              {
+                "feature": "Pedigree func.",
+                "built_in_importance": 0.0867,
+                "permutation_auc_drop": 0.0174,
+                "permutation_sd": 0.0077
+              },
+              {
+                "feature": "BMI",
+                "built_in_importance": 0.1323,
+                "permutation_auc_drop": 0.0136,
+                "permutation_sd": 0.0251
+              },
+              {
+                "feature": "Insulin",
+                "built_in_importance": 0.1361,
+                "permutation_auc_drop": 0.0119,
+                "permutation_sd": 0.0131
+              },
+              {
+                "feature": "Pregnancies",
+                "built_in_importance": 0.0605,
+                "permutation_auc_drop": -0.0022,
+                "permutation_sd": 0.0068
+              }
+            ],
+            "mistakes": {
+              "n_test": 170,
+              "n_wrong": 57,
+              "error_rate": 0.3353,
+              "false_positives": 22,
+              "false_negatives": 35,
+              "share_with_a_blank_value": {
+                "correct": 0.5929,
+                "wrong": 0.6667
+              },
+              "median_feature_values": {
+                "correct": {
+                  "Pregnancies": 2.0,
+                  "Glucose": 112.5,
+                  "Blood pressure": 74.0,
+                  "Skin thickness": 29.5,
+                  "Insulin": 137.5,
+                  "BMI": 32.4,
+                  "Pedigree func.": 0.393,
+                  "Age": 28.0
+                },
+                "false positive": {
+                  "Pregnancies": 5.5,
+                  "Glucose": 133.0,
+                  "Blood pressure": 72.0,
+                  "Skin thickness": 35.5,
+                  "Insulin": 130.0,
+                  "BMI": 33.95,
+                  "Pedigree func.": 0.3375,
+                  "Age": 38.5
+                },
+                "false negative": {
+                  "Pregnancies": 5.0,
+                  "Glucose": 115.0,
+                  "Blood pressure": 73.0,
+                  "Skin thickness": 31.0,
+                  "Insulin": 156.0,
+                  "BMI": 32.2,
+                  "Pedigree func.": 0.378,
+                  "Age": 30.0
+                }
+              },
+              "most_confident_mistakes": {
+                "false positive": [
+                  {
+                    "row_id": 336,
+                    "record_group": 336,
+                    "predicted_probability": 0.9952,
+                    "values": {
+                      "Pregnancies": 0.0,
+                      "Glucose": 117.0,
+                      "Blood pressure": null,
+                      "Skin thickness": null,
+                      "Insulin": null,
+                      "BMI": 33.8,
+                      "Pedigree func.": 0.932,
+                      "Age": 44.0
+                    }
+                  },
+                  {
+                    "row_id": 54,
+                    "record_group": 54,
+                    "predicted_probability": 0.9918,
+                    "values": {
+                      "Pregnancies": 7.0,
+                      "Glucose": 150.0,
+                      "Blood pressure": 66.0,
+                      "Skin thickness": 42.0,
+                      "Insulin": 342.0,
+                      "BMI": 34.7,
+                      "Pedigree func.": 0.718,
+                      "Age": 42.0
+                    }
+                  },
+                  {
+                    "row_id": 669,
+                    "record_group": 669,
+                    "predicted_probability": 0.9841,
+                    "values": {
+                      "Pregnancies": 9.0,
+                      "Glucose": 154.0,
+                      "Blood pressure": 78.0,
+                      "Skin thickness": 30.0,
+                      "Insulin": 100.0,
+                      "BMI": 30.9,
+                      "Pedigree func.": 0.164,
+                      "Age": 45.0
+                    }
+                  },
+                  {
+                    "row_id": 568,
+                    "record_group": 568,
+                    "predicted_probability": 0.9813,
+                    "values": {
+                      "Pregnancies": 4.0,
+                      "Glucose": 154.0,
+                      "Blood pressure": 72.0,
+                      "Skin thickness": 29.0,
+                      "Insulin": 126.0,
+                      "BMI": 31.3,
+                      "Pedigree func.": 0.338,
+                      "Age": 37.0
+                    }
+                  },
+                  {
+                    "row_id": 260,
+                    "record_group": 260,
+                    "predicted_probability": 0.981,
+                    "values": {
+                      "Pregnancies": 3.0,
+                      "Glucose": 191.0,
+                      "Blood pressure": 68.0,
+                      "Skin thickness": 15.0,
+                      "Insulin": 130.0,
+                      "BMI": 30.9,
+                      "Pedigree func.": 0.299,
+                      "Age": 34.0
+                    }
+                  }
+                ],
+                "false negative": [
+                  {
+                    "row_id": 197,
+                    "record_group": 197,
+                    "predicted_probability": 0.0001,
+                    "values": {
+                      "Pregnancies": 3.0,
+                      "Glucose": 107.0,
+                      "Blood pressure": 62.0,
+                      "Skin thickness": 13.0,
+                      "Insulin": 48.0,
+                      "BMI": 22.9,
+                      "Pedigree func.": 0.678,
+                      "Age": 23.0
+                    }
+                  },
+                  {
+                    "row_id": 448,
+                    "record_group": 448,
+                    "predicted_probability": 0.002,
+                    "values": {
+                      "Pregnancies": 0.0,
+                      "Glucose": null,
+                      "Blood pressure": 64.0,
+                      "Skin thickness": 37.0,
+                      "Insulin": 64.0,
+                      "BMI": 33.6,
+                      "Pedigree func.": 0.51,
+                      "Age": 22.0
+                    }
+                  },
+                  {
+                    "row_id": 129,
+                    "record_group": 129,
+                    "predicted_probability": 0.0025,
+                    "values": {
+                      "Pregnancies": 0.0,
+                      "Glucose": 105.0,
+                      "Blood pressure": 84.0,
+                      "Skin thickness": null,
+                      "Insulin": null,
+                      "BMI": 27.9,
+                      "Pedigree func.": 0.741,
+                      "Age": 62.0
+                    }
+                  },
+                  {
+                    "row_id": 216,
+                    "record_group": 216,
+                    "predicted_probability": 0.0026,
+                    "values": {
+                      "Pregnancies": 5.0,
+                      "Glucose": 109.0,
+                      "Blood pressure": 62.0,
+                      "Skin thickness": 41.0,
+                      "Insulin": null,
+                      "BMI": 35.8,
+                      "Pedigree func.": 0.514,
+                      "Age": 25.0
+                    }
+                  },
+                  {
+                    "row_id": 701,
+                    "record_group": 701,
+                    "predicted_probability": 0.0121,
+                    "values": {
+                      "Pregnancies": 6.0,
+                      "Glucose": 125.0,
+                      "Blood pressure": 78.0,
+                      "Skin thickness": 31.0,
+                      "Insulin": null,
+                      "BMI": 27.6,
+                      "Pedigree func.": 0.565,
+                      "Age": 49.0
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "tuned": {
+            "cv_roc_auc": 0.8297,
+            "cv_roc_auc_sd": 0.0344,
+            "test": {
+              "roc_auc": 0.777,
+              "pr_auc": 0.6564,
+              "log_loss": 0.5786,
+              "accuracy": 0.7118,
+              "balanced_accuracy": 0.7181,
+              "precision": 0.6145,
+              "recall": 0.75,
+              "specificity": 0.6863,
+              "f1": 0.6755,
+              "mcc": 0.4276,
+              "confusion": {
+                "tn": 70,
+                "fp": 32,
+                "fn": 17,
+                "tp": 51
+              }
+            },
+            "feature_importance": [
+              {
+                "feature": "Glucose",
+                "built_in_importance": 0.2154,
+                "permutation_auc_drop": 0.1119,
+                "permutation_sd": 0.0284
+              },
+              {
+                "feature": "Age",
+                "built_in_importance": 0.1534,
+                "permutation_auc_drop": 0.0433,
+                "permutation_sd": 0.024
+              },
+              {
+                "feature": "BMI",
+                "built_in_importance": 0.154,
+                "permutation_auc_drop": 0.0388,
+                "permutation_sd": 0.0194
+              },
+              {
+                "feature": "Insulin",
+                "built_in_importance": 0.2468,
+                "permutation_auc_drop": 0.02,
+                "permutation_sd": 0.0156
+              },
+              {
+                "feature": "Pedigree func.",
+                "built_in_importance": 0.0639,
+                "permutation_auc_drop": 0.012,
+                "permutation_sd": 0.0034
+              },
+              {
+                "feature": "Blood pressure",
+                "built_in_importance": 0.035,
+                "permutation_auc_drop": 0.0023,
+                "permutation_sd": 0.0034
+              },
+              {
+                "feature": "Skin thickness",
+                "built_in_importance": 0.0814,
+                "permutation_auc_drop": 0.0017,
+                "permutation_sd": 0.0074
+              },
+              {
+                "feature": "Pregnancies",
+                "built_in_importance": 0.05,
+                "permutation_auc_drop": -0.0035,
+                "permutation_sd": 0.0027
+              }
+            ],
+            "mistakes": {
+              "n_test": 170,
+              "n_wrong": 49,
+              "error_rate": 0.2882,
+              "false_positives": 32,
+              "false_negatives": 17,
+              "share_with_a_blank_value": {
+                "correct": 0.6198,
+                "wrong": 0.6122
+              },
+              "median_feature_values": {
+                "correct": {
+                  "Pregnancies": 3.0,
+                  "Glucose": 115.0,
+                  "Blood pressure": 74.0,
+                  "Skin thickness": 29.0,
+                  "Insulin": 137.5,
+                  "BMI": 32.1,
+                  "Pedigree func.": 0.381,
+                  "Age": 29.0
+                },
+                "false positive": {
+                  "Pregnancies": 4.0,
+                  "Glucose": 126.0,
+                  "Blood pressure": 78.0,
+                  "Skin thickness": 35.5,
+                  "Insulin": 140.0,
+                  "BMI": 34.7,
+                  "Pedigree func.": 0.3435,
+                  "Age": 37.5
+                },
+                "false negative": {
+                  "Pregnancies": 4.5,
+                  "Glucose": 109.0,
+                  "Blood pressure": 68.0,
+                  "Skin thickness": 27.0,
+                  "Insulin": 132.0,
+                  "BMI": 28.9,
+                  "Pedigree func.": 0.484,
+                  "Age": 26.0
+                }
+              },
+              "most_confident_mistakes": {
+                "false positive": [
+                  {
+                    "row_id": 228,
+                    "record_group": 228,
+                    "predicted_probability": 0.9368,
+                    "values": {
+                      "Pregnancies": 4.0,
+                      "Glucose": null,
+                      "Blood pressure": 70.0,
+                      "Skin thickness": 39.0,
+                      "Insulin": 744.0,
+                      "BMI": 36.7,
+                      "Pedigree func.": 2.329,
+                      "Age": 31.0
+                    }
+                  },
+                  {
+                    "row_id": 622,
+                    "record_group": 622,
+                    "predicted_probability": 0.9308,
+                    "values": {
+                      "Pregnancies": 6.0,
+                      "Glucose": 183.0,
+                      "Blood pressure": 94.0,
+                      "Skin thickness": null,
+                      "Insulin": null,
+                      "BMI": 40.8,
+                      "Pedigree func.": 1.461,
+                      "Age": 45.0
+                    }
+                  },
+                  {
+                    "row_id": 178,
+                    "record_group": 178,
+                    "predicted_probability": 0.8417,
+                    "values": {
+                      "Pregnancies": 5.0,
+                      "Glucose": 143.0,
+                      "Blood pressure": null,
+                      "Skin thickness": null,
+                      "Insulin": null,
+                      "BMI": 45.0,
+                      "Pedigree func.": 0.19,
+                      "Age": 47.0
+                    }
+                  },
+                  {
+                    "row_id": 54,
+                    "record_group": 54,
+                    "predicted_probability": 0.8383,
+                    "values": {
+                      "Pregnancies": 7.0,
+                      "Glucose": 150.0,
+                      "Blood pressure": 66.0,
+                      "Skin thickness": 42.0,
+                      "Insulin": 342.0,
+                      "BMI": 34.7,
+                      "Pedigree func.": 0.718,
+                      "Age": 42.0
+                    }
+                  },
+                  {
+                    "row_id": 260,
+                    "record_group": 260,
+                    "predicted_probability": 0.8346,
+                    "values": {
+                      "Pregnancies": 3.0,
+                      "Glucose": 191.0,
+                      "Blood pressure": 68.0,
+                      "Skin thickness": 15.0,
+                      "Insulin": 130.0,
+                      "BMI": 30.9,
+                      "Pedigree func.": 0.299,
+                      "Age": 34.0
+                    }
+                  }
+                ],
+                "false negative": [
+                  {
+                    "row_id": 197,
+                    "record_group": 197,
+                    "predicted_probability": 0.0244,
+                    "values": {
+                      "Pregnancies": 3.0,
+                      "Glucose": 107.0,
+                      "Blood pressure": 62.0,
+                      "Skin thickness": 13.0,
+                      "Insulin": 48.0,
+                      "BMI": 22.9,
+                      "Pedigree func.": 0.678,
+                      "Age": 23.0
+                    }
+                  },
+                  {
+                    "row_id": 448,
+                    "record_group": 448,
+                    "predicted_probability": 0.0897,
+                    "values": {
+                      "Pregnancies": 0.0,
+                      "Glucose": null,
+                      "Blood pressure": 64.0,
+                      "Skin thickness": 37.0,
+                      "Insulin": 64.0,
+                      "BMI": 33.6,
+                      "Pedigree func.": 0.51,
+                      "Age": 22.0
+                    }
+                  },
+                  {
+                    "row_id": 731,
+                    "record_group": 731,
+                    "predicted_probability": 0.2242,
+                    "values": {
+                      "Pregnancies": 8.0,
+                      "Glucose": 120.0,
+                      "Blood pressure": 86.0,
+                      "Skin thickness": null,
+                      "Insulin": null,
+                      "BMI": 28.4,
+                      "Pedigree func.": 0.259,
+                      "Age": 22.0
+                    }
+                  },
+                  {
+                    "row_id": 276,
+                    "record_group": 276,
+                    "predicted_probability": 0.2355,
+                    "values": {
+                      "Pregnancies": 7.0,
+                      "Glucose": 106.0,
+                      "Blood pressure": 60.0,
+                      "Skin thickness": 24.0,
+                      "Insulin": null,
+                      "BMI": 26.5,
+                      "Pedigree func.": 0.296,
+                      "Age": 29.0
+                    }
+                  },
+                  {
+                    "row_id": 306,
+                    "record_group": 306,
+                    "predicted_probability": 0.2473,
+                    "values": {
+                      "Pregnancies": 10.0,
+                      "Glucose": null,
+                      "Blood pressure": 68.0,
+                      "Skin thickness": 23.0,
+                      "Insulin": 132.0,
+                      "BMI": 25.5,
+                      "Pedigree func.": 0.326,
+                      "Age": 47.0
+                    }
+                  }
+                ]
+              }
+            },
+            "best_params": {
+              "colsample_bytree": 0.65205,
+              "learning_rate": 0.029832,
+              "max_depth": 2,
+              "min_child_weight": 7,
+              "n_estimators": 188,
+              "reg_lambda": 2.457102,
+              "scale_pos_weight": 2.0,
+              "subsample": 0.93341
+            }
+          }
+        }
+      }
+    },
+    "62/38": {
+      "rows": {
+        "fit": 385,
+        "validation": 97,
+        "test": 294
+      },
+      "models": {
+        "Random forest": {
+          "default": {
+            "cv_roc_auc": 0.8388,
+            "cv_roc_auc_sd": 0.0218,
+            "test": {
+              "roc_auc": 0.7907,
+              "pr_auc": 0.6434,
+              "log_loss": 0.7579,
+              "accuracy": 0.7415,
+              "balanced_accuracy": 0.72,
+              "precision": 0.6509,
+              "recall": 0.6389,
+              "specificity": 0.8011,
+              "f1": 0.6449,
+              "mcc": 0.4417,
+              "confusion": {
+                "tn": 149,
+                "fp": 37,
+                "fn": 39,
+                "tp": 69
+              }
+            },
+            "feature_importance": [
+              {
+                "feature": "Glucose",
+                "built_in_importance": 0.2226,
+                "permutation_auc_drop": 0.1285,
+                "permutation_sd": 0.0205
+              },
+              {
+                "feature": "BMI",
+                "built_in_importance": 0.1321,
+                "permutation_auc_drop": 0.0242,
+                "permutation_sd": 0.0087
+              },
+              {
+                "feature": "Insulin",
+                "built_in_importance": 0.183,
+                "permutation_auc_drop": 0.0226,
+                "permutation_sd": 0.0106
+              },
+              {
+                "feature": "Age",
+                "built_in_importance": 0.1063,
+                "permutation_auc_drop": 0.0212,
+                "permutation_sd": 0.0108
+              },
+              {
+                "feature": "Pedigree func.",
+                "built_in_importance": 0.0953,
+                "permutation_auc_drop": 0.0059,
+                "permutation_sd": 0.0041
+              },
+              {
+                "feature": "Pregnancies",
+                "built_in_importance": 0.0757,
+                "permutation_auc_drop": 0.0011,
+                "permutation_sd": 0.0045
+              },
+              {
+                "feature": "Blood pressure",
+                "built_in_importance": 0.0798,
+                "permutation_auc_drop": -0.0075,
+                "permutation_sd": 0.0051
+              },
+              {
+                "feature": "Skin thickness",
+                "built_in_importance": 0.1052,
+                "permutation_auc_drop": -0.0087,
+                "permutation_sd": 0.0073
+              }
+            ],
+            "mistakes": {
+              "n_test": 294,
+              "n_wrong": 76,
+              "error_rate": 0.2585,
+              "false_positives": 37,
+              "false_negatives": 39,
+              "share_with_a_blank_value": {
+                "correct": 0.578,
+                "wrong": 0.6711
+              },
+              "median_feature_values": {
+                "correct": {
+                  "Pregnancies": 3.0,
+                  "Glucose": 114.0,
+                  "Blood pressure": 72.0,
+                  "Skin thickness": 29.0,
+                  "Insulin": 120.0,
+                  "BMI": 32.0,
+                  "Pedigree func.": 0.368,
+                  "Age": 30.0
+                },
+                "false positive": {
+                  "Pregnancies": 6.0,
+                  "Glucose": 140.0,
+                  "Blood pressure": 75.0,
+                  "Skin thickness": 31.0,
+                  "Insulin": 228.0,
+                  "BMI": 33.9,
+                  "Pedigree func.": 0.391,
+                  "Age": 39.0
+                },
+                "false negative": {
+                  "Pregnancies": 4.0,
+                  "Glucose": 117.0,
+                  "Blood pressure": 71.0,
+                  "Skin thickness": 30.5,
+                  "Insulin": 122.0,
+                  "BMI": 32.8,
+                  "Pedigree func.": 0.514,
+                  "Age": 29.0
+                }
+              },
+              "most_confident_mistakes": {
+                "false positive": [
+                  {
+                    "row_id": 286,
+                    "record_group": 286,
+                    "predicted_probability": 0.93,
+                    "values": {
+                      "Pregnancies": 5.0,
+                      "Glucose": 155.0,
+                      "Blood pressure": 84.0,
+                      "Skin thickness": 44.0,
+                      "Insulin": null,
+                      "BMI": 38.7,
+                      "Pedigree func.": 0.619,
+                      "Age": 34.0
+                    }
+                  },
+                  {
+                    "row_id": 54,
+                    "record_group": 54,
+                    "predicted_probability": 0.92,
+                    "values": {
+                      "Pregnancies": 7.0,
+                      "Glucose": 150.0,
+                      "Blood pressure": 66.0,
+                      "Skin thickness": 42.0,
+                      "Insulin": 342.0,
+                      "BMI": 34.7,
+                      "Pedigree func.": 0.718,
+                      "Age": 42.0
+                    }
+                  },
+                  {
+                    "row_id": 622,
+                    "record_group": 622,
+                    "predicted_probability": 0.91,
+                    "values": {
+                      "Pregnancies": 6.0,
+                      "Glucose": 183.0,
+                      "Blood pressure": 94.0,
+                      "Skin thickness": null,
+                      "Insulin": null,
+                      "BMI": 40.8,
+                      "Pedigree func.": 1.461,
+                      "Age": 45.0
+                    }
+                  },
+                  {
+                    "row_id": 246,
+                    "record_group": 246,
+                    "predicted_probability": 0.86,
+                    "values": {
+                      "Pregnancies": 10.0,
+                      "Glucose": 122.0,
+                      "Blood pressure": 68.0,
+                      "Skin thickness": null,
+                      "Insulin": null,
+                      "BMI": 31.2,
+                      "Pedigree func.": 0.258,
+                      "Age": 41.0
+                    }
+                  },
+                  {
+                    "row_id": 744,
+                    "record_group": 744,
+                    "predicted_probability": 0.85,
+                    "values": {
+                      "Pregnancies": 13.0,
+                      "Glucose": 153.0,
+                      "Blood pressure": 88.0,
+                      "Skin thickness": 37.0,
+                      "Insulin": 140.0,
+                      "BMI": 40.6,
+                      "Pedigree func.": 1.174,
+                      "Age": 39.0
+                    }
+                  }
+                ],
+                "false negative": [
+                  {
+                    "row_id": 70,
+                    "record_group": 70,
+                    "predicted_probability": 0.0,
+                    "values": {
+                      "Pregnancies": 2.0,
+                      "Glucose": 100.0,
+                      "Blood pressure": 66.0,
+                      "Skin thickness": 20.0,
+                      "Insulin": 90.0,
+                      "BMI": 32.9,
+                      "Pedigree func.": 0.867,
+                      "Age": 28.0
+                    }
+                  },
+                  {
+                    "row_id": 197,
+                    "record_group": 197,
+                    "predicted_probability": 0.0,
+                    "values": {
+                      "Pregnancies": 3.0,
+                      "Glucose": 107.0,
+                      "Blood pressure": 62.0,
+                      "Skin thickness": 13.0,
+                      "Insulin": 48.0,
+                      "BMI": 22.9,
+                      "Pedigree func.": 0.678,
+                      "Age": 23.0
+                    }
+                  },
+                  {
+                    "row_id": 448,
+                    "record_group": 448,
+                    "predicted_probability": 0.02,
+                    "values": {
+                      "Pregnancies": 0.0,
+                      "Glucose": null,
+                      "Blood pressure": 64.0,
+                      "Skin thickness": 37.0,
+                      "Insulin": 64.0,
+                      "BMI": 33.6,
+                      "Pedigree func.": 0.51,
+                      "Age": 22.0
+                    }
+                  },
+                  {
+                    "row_id": 719,
+                    "record_group": 719,
+                    "predicted_probability": 0.1,
+                    "values": {
+                      "Pregnancies": 5.0,
+                      "Glucose": 97.0,
+                      "Blood pressure": 76.0,
+                      "Skin thickness": 27.0,
+                      "Insulin": null,
+                      "BMI": 35.6,
+                      "Pedigree func.": 0.378,
+                      "Age": 52.0
+                    }
+                  },
+                  {
+                    "row_id": 542,
+                    "record_group": 542,
+                    "predicted_probability": 0.12,
+                    "values": {
+                      "Pregnancies": 10.0,
+                      "Glucose": 90.0,
+                      "Blood pressure": 85.0,
+                      "Skin thickness": 32.0,
+                      "Insulin": null,
+                      "BMI": 34.9,
+                      "Pedigree func.": 0.825,
+                      "Age": 56.0
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "tuned": {
+            "cv_roc_auc": 0.8537,
+            "cv_roc_auc_sd": 0.0275,
+            "test": {
+              "roc_auc": 0.7946,
+              "pr_auc": 0.6534,
+              "log_loss": 0.5367,
+              "accuracy": 0.7279,
+              "balanced_accuracy": 0.7015,
+              "precision": 0.6373,
+              "recall": 0.6019,
+              "specificity": 0.8011,
+              "f1": 0.619,
+              "mcc": 0.4081,
+              "confusion": {
+                "tn": 149,
+                "fp": 37,
+                "fn": 43,
+                "tp": 65
+              }
+            },
+            "feature_importance": [
+              {
+                "feature": "Glucose",
+                "built_in_importance": 0.2514,
+                "permutation_auc_drop": 0.1351,
+                "permutation_sd": 0.0206
+              },
+              {
+                "feature": "BMI",
+                "built_in_importance": 0.1329,
+                "permutation_auc_drop": 0.0222,
+                "permutation_sd": 0.008
+              },
+              {
+                "feature": "Age",
+                "built_in_importance": 0.1088,
+                "permutation_auc_drop": 0.0198,
+                "permutation_sd": 0.0089
+              },
+              {
+                "feature": "Insulin",
+                "built_in_importance": 0.1918,
+                "permutation_auc_drop": 0.0172,
+                "permutation_sd": 0.0089
+              },
+              {
+                "feature": "Pedigree func.",
+                "built_in_importance": 0.0776,
+                "permutation_auc_drop": 0.0055,
+                "permutation_sd": 0.0036
+              },
+              {
+                "feature": "Pregnancies",
+                "built_in_importance": 0.07,
+                "permutation_auc_drop": 0.0019,
+                "permutation_sd": 0.0044
+              },
+              {
+                "feature": "Skin thickness",
+                "built_in_importance": 0.0969,
+                "permutation_auc_drop": 0.0004,
+                "permutation_sd": 0.0051
+              },
+              {
+                "feature": "Blood pressure",
+                "built_in_importance": 0.0707,
+                "permutation_auc_drop": -0.0061,
+                "permutation_sd": 0.004
+              }
+            ],
+            "mistakes": {
+              "n_test": 294,
+              "n_wrong": 80,
+              "error_rate": 0.2721,
+              "false_positives": 37,
+              "false_negatives": 43,
+              "share_with_a_blank_value": {
+                "correct": 0.5748,
+                "wrong": 0.675
+              },
+              "median_feature_values": {
+                "correct": {
+                  "Pregnancies": 3.0,
+                  "Glucose": 113.0,
+                  "Blood pressure": 72.0,
+                  "Skin thickness": 29.0,
+                  "Insulin": 122.5,
+                  "BMI": 32.0,
+                  "Pedigree func.": 0.3755,
+                  "Age": 29.0
+                },
+                "false positive": {
+                  "Pregnancies": 5.0,
+                  "Glucose": 143.0,
+                  "Blood pressure": 75.0,
+                  "Skin thickness": 31.0,
+                  "Insulin": 169.0,
+                  "BMI": 33.9,
+                  "Pedigree func.": 0.385,
+                  "Age": 38.0
+                },
+                "false negative": {
+                  "Pregnancies": 4.0,
+                  "Glucose": 115.0,
+                  "Blood pressure": 72.0,
+                  "Skin thickness": 30.5,
+                  "Insulin": 111.0,
+                  "BMI": 32.5,
+                  "Pedigree func.": 0.51,
+                  "Age": 32.0
+                }
+              },
+              "most_confident_mistakes": {
+                "false positive": [
+                  {
+                    "row_id": 286,
+                    "record_group": 286,
+                    "predicted_probability": 0.8824,
+                    "values": {
+                      "Pregnancies": 5.0,
+                      "Glucose": 155.0,
+                      "Blood pressure": 84.0,
+                      "Skin thickness": 44.0,
+                      "Insulin": null,
+                      "BMI": 38.7,
+                      "Pedigree func.": 0.619,
+                      "Age": 34.0
+                    }
+                  },
+                  {
+                    "row_id": 228,
+                    "record_group": 228,
+                    "predicted_probability": 0.8747,
+                    "values": {
+                      "Pregnancies": 4.0,
+                      "Glucose": null,
+                      "Blood pressure": 70.0,
+                      "Skin thickness": 39.0,
+                      "Insulin": 744.0,
+                      "BMI": 36.7,
+                      "Pedigree func.": 2.329,
+                      "Age": 31.0
+                    }
+                  },
+                  {
+                    "row_id": 54,
+                    "record_group": 54,
+                    "predicted_probability": 0.8743,
+                    "values": {
+                      "Pregnancies": 7.0,
+                      "Glucose": 150.0,
+                      "Blood pressure": 66.0,
+                      "Skin thickness": 42.0,
+                      "Insulin": 342.0,
+                      "BMI": 34.7,
+                      "Pedigree func.": 0.718,
+                      "Age": 42.0
+                    }
+                  },
+                  {
+                    "row_id": 622,
+                    "record_group": 622,
+                    "predicted_probability": 0.8684,
+                    "values": {
+                      "Pregnancies": 6.0,
+                      "Glucose": 183.0,
+                      "Blood pressure": 94.0,
+                      "Skin thickness": null,
+                      "Insulin": null,
+                      "BMI": 40.8,
+                      "Pedigree func.": 1.461,
+                      "Age": 45.0
+                    }
+                  },
+                  {
+                    "row_id": 212,
+                    "record_group": 212,
+                    "predicted_probability": 0.8174,
+                    "values": {
+                      "Pregnancies": 7.0,
+                      "Glucose": 179.0,
+                      "Blood pressure": 95.0,
+                      "Skin thickness": 31.0,
+                      "Insulin": null,
+                      "BMI": 34.2,
+                      "Pedigree func.": 0.164,
+                      "Age": 60.0
+                    }
+                  }
+                ],
+                "false negative": [
+                  {
+                    "row_id": 197,
+                    "record_group": 197,
+                    "predicted_probability": 0.0015,
+                    "values": {
+                      "Pregnancies": 3.0,
+                      "Glucose": 107.0,
+                      "Blood pressure": 62.0,
+                      "Skin thickness": 13.0,
+                      "Insulin": 48.0,
+                      "BMI": 22.9,
+                      "Pedigree func.": 0.678,
+                      "Age": 23.0
+                    }
+                  },
+                  {
+                    "row_id": 448,
+                    "record_group": 448,
+                    "predicted_probability": 0.0442,
+                    "values": {
+                      "Pregnancies": 0.0,
+                      "Glucose": null,
+                      "Blood pressure": 64.0,
+                      "Skin thickness": 37.0,
+                      "Insulin": 64.0,
+                      "BMI": 33.6,
+                      "Pedigree func.": 0.51,
+                      "Age": 22.0
+                    }
+                  },
+                  {
+                    "row_id": 70,
+                    "record_group": 70,
+                    "predicted_probability": 0.0458,
+                    "values": {
+                      "Pregnancies": 2.0,
+                      "Glucose": 100.0,
+                      "Blood pressure": 66.0,
+                      "Skin thickness": 20.0,
+                      "Insulin": 90.0,
+                      "BMI": 32.9,
+                      "Pedigree func.": 0.867,
+                      "Age": 28.0
+                    }
+                  },
+                  {
+                    "row_id": 198,
+                    "record_group": 198,
+                    "predicted_probability": 0.1292,
+                    "values": {
+                      "Pregnancies": 4.0,
+                      "Glucose": 109.0,
+                      "Blood pressure": 64.0,
+                      "Skin thickness": 44.0,
+                      "Insulin": 99.0,
+                      "BMI": 34.8,
+                      "Pedigree func.": 0.905,
+                      "Age": 26.0
+                    }
+                  },
+                  {
+                    "row_id": 719,
+                    "record_group": 719,
+                    "predicted_probability": 0.136,
+                    "values": {
+                      "Pregnancies": 5.0,
+                      "Glucose": 97.0,
+                      "Blood pressure": 76.0,
+                      "Skin thickness": 27.0,
+                      "Insulin": null,
+                      "BMI": 35.6,
+                      "Pedigree func.": 0.378,
+                      "Age": 52.0
+                    }
+                  }
+                ]
+              }
+            },
+            "best_params": {
+              "class_weight": null,
+              "max_depth": 8,
+              "max_features": "sqrt",
+              "min_samples_leaf": 2,
+              "min_samples_split": 2,
+              "n_estimators": 385
+            }
+          }
+        },
+        "XGBoost": {
+          "default": {
+            "cv_roc_auc": 0.819,
+            "cv_roc_auc_sd": 0.0292,
+            "test": {
+              "roc_auc": 0.7801,
+              "pr_auc": 0.6156,
+              "log_loss": 0.8423,
+              "accuracy": 0.7313,
+              "balanced_accuracy": 0.7119,
+              "precision": 0.633,
+              "recall": 0.6389,
+              "specificity": 0.7849,
+              "f1": 0.6359,
+              "mcc": 0.423,
+              "confusion": {
+                "tn": 146,
+                "fp": 40,
+                "fn": 39,
+                "tp": 69
+              }
+            },
+            "feature_importance": [
+              {
+                "feature": "Glucose",
+                "built_in_importance": 0.2882,
+                "permutation_auc_drop": 0.1333,
+                "permutation_sd": 0.0208
+              },
+              {
+                "feature": "BMI",
+                "built_in_importance": 0.1137,
+                "permutation_auc_drop": 0.0345,
+                "permutation_sd": 0.0069
+              },
+              {
+                "feature": "Insulin",
+                "built_in_importance": 0.1458,
+                "permutation_auc_drop": 0.0159,
+                "permutation_sd": 0.0087
+              },
+              {
+                "feature": "Pregnancies",
+                "built_in_importance": 0.0974,
+                "permutation_auc_drop": 0.0133,
+                "permutation_sd": 0.0068
+              },
+              {
+                "feature": "Age",
+                "built_in_importance": 0.1136,
+                "permutation_auc_drop": 0.0123,
+                "permutation_sd": 0.0074
+              },
+              {
+                "feature": "Pedigree func.",
+                "built_in_importance": 0.0642,
+                "permutation_auc_drop": 0.0084,
+                "permutation_sd": 0.0079
+              },
+              {
+                "feature": "Skin thickness",
+                "built_in_importance": 0.0925,
+                "permutation_auc_drop": 0.0081,
+                "permutation_sd": 0.0097
+              },
+              {
+                "feature": "Blood pressure",
+                "built_in_importance": 0.0847,
+                "permutation_auc_drop": -0.0048,
+                "permutation_sd": 0.006
+              }
+            ],
+            "mistakes": {
+              "n_test": 294,
+              "n_wrong": 79,
+              "error_rate": 0.2687,
+              "false_positives": 40,
+              "false_negatives": 39,
+              "share_with_a_blank_value": {
+                "correct": 0.5721,
+                "wrong": 0.6835
+              },
+              "median_feature_values": {
+                "correct": {
+                  "Pregnancies": 3.0,
+                  "Glucose": 112.0,
+                  "Blood pressure": 72.0,
+                  "Skin thickness": 29.0,
+                  "Insulin": 125.0,
+                  "BMI": 30.9,
+                  "Pedigree func.": 0.37,
+                  "Age": 30.0
+                },
+                "false positive": {
+                  "Pregnancies": 5.0,
+                  "Glucose": 140.0,
+                  "Blood pressure": 72.0,
+                  "Skin thickness": 31.0,
+                  "Insulin": 163.0,
+                  "BMI": 33.95,
+                  "Pedigree func.": 0.392,
+                  "Age": 36.5
+                },
+                "false negative": {
+                  "Pregnancies": 4.0,
+                  "Glucose": 125.0,
+                  "Blood pressure": 76.0,
+                  "Skin thickness": 32.0,
+                  "Insulin": 100.0,
+                  "BMI": 34.6,
+                  "Pedigree func.": 0.51,
+                  "Age": 29.0
+                }
+              },
+              "most_confident_mistakes": {
+                "false positive": [
+                  {
+                    "row_id": 228,
+                    "record_group": 228,
+                    "predicted_probability": 0.9992,
+                    "values": {
+                      "Pregnancies": 4.0,
+                      "Glucose": null,
+                      "Blood pressure": 70.0,
+                      "Skin thickness": 39.0,
+                      "Insulin": 744.0,
+                      "BMI": 36.7,
+                      "Pedigree func.": 2.329,
+                      "Age": 31.0
+                    }
+                  },
+                  {
+                    "row_id": 286,
+                    "record_group": 286,
+                    "predicted_probability": 0.9982,
+                    "values": {
+                      "Pregnancies": 5.0,
+                      "Glucose": 155.0,
+                      "Blood pressure": 84.0,
+                      "Skin thickness": 44.0,
+                      "Insulin": null,
+                      "BMI": 38.7,
+                      "Pedigree func.": 0.619,
+                      "Age": 34.0
+                    }
+                  },
+                  {
+                    "row_id": 54,
+                    "record_group": 54,
+                    "predicted_probability": 0.9982,
+                    "values": {
+                      "Pregnancies": 7.0,
+                      "Glucose": 150.0,
+                      "Blood pressure": 66.0,
+                      "Skin thickness": 42.0,
+                      "Insulin": 342.0,
+                      "BMI": 34.7,
+                      "Pedigree func.": 0.718,
+                      "Age": 42.0
+                    }
+                  },
+                  {
+                    "row_id": 166,
+                    "record_group": 166,
+                    "predicted_probability": 0.9976,
+                    "values": {
+                      "Pregnancies": 3.0,
+                      "Glucose": 148.0,
+                      "Blood pressure": 66.0,
+                      "Skin thickness": 25.0,
+                      "Insulin": null,
+                      "BMI": 32.5,
+                      "Pedigree func.": 0.256,
+                      "Age": 22.0
+                    }
+                  },
+                  {
+                    "row_id": 622,
+                    "record_group": 622,
+                    "predicted_probability": 0.9953,
+                    "values": {
+                      "Pregnancies": 6.0,
+                      "Glucose": 183.0,
+                      "Blood pressure": 94.0,
+                      "Skin thickness": null,
+                      "Insulin": null,
+                      "BMI": 40.8,
+                      "Pedigree func.": 1.461,
+                      "Age": 45.0
+                    }
+                  }
+                ],
+                "false negative": [
+                  {
+                    "row_id": 197,
+                    "record_group": 197,
+                    "predicted_probability": 0.0005,
+                    "values": {
+                      "Pregnancies": 3.0,
+                      "Glucose": 107.0,
+                      "Blood pressure": 62.0,
+                      "Skin thickness": 13.0,
+                      "Insulin": 48.0,
+                      "BMI": 22.9,
+                      "Pedigree func.": 0.678,
+                      "Age": 23.0
+                    }
+                  },
+                  {
+                    "row_id": 448,
+                    "record_group": 448,
+                    "predicted_probability": 0.0008,
+                    "values": {
+                      "Pregnancies": 0.0,
+                      "Glucose": null,
+                      "Blood pressure": 64.0,
+                      "Skin thickness": 37.0,
+                      "Insulin": 64.0,
+                      "BMI": 33.6,
+                      "Pedigree func.": 0.51,
+                      "Age": 22.0
+                    }
+                  },
+                  {
+                    "row_id": 70,
+                    "record_group": 70,
+                    "predicted_probability": 0.001,
+                    "values": {
+                      "Pregnancies": 2.0,
+                      "Glucose": 100.0,
+                      "Blood pressure": 66.0,
+                      "Skin thickness": 20.0,
+                      "Insulin": 90.0,
+                      "BMI": 32.9,
+                      "Pedigree func.": 0.867,
+                      "Age": 28.0
+                    }
+                  },
+                  {
+                    "row_id": 719,
+                    "record_group": 719,
+                    "predicted_probability": 0.0021,
+                    "values": {
+                      "Pregnancies": 5.0,
+                      "Glucose": 97.0,
+                      "Blood pressure": 76.0,
+                      "Skin thickness": 27.0,
+                      "Insulin": null,
+                      "BMI": 35.6,
+                      "Pedigree func.": 0.378,
+                      "Age": 52.0
+                    }
+                  },
+                  {
+                    "row_id": 451,
+                    "record_group": 451,
+                    "predicted_probability": 0.0049,
+                    "values": {
+                      "Pregnancies": 2.0,
+                      "Glucose": 134.0,
+                      "Blood pressure": 70.0,
+                      "Skin thickness": null,
+                      "Insulin": null,
+                      "BMI": 28.9,
+                      "Pedigree func.": 0.542,
+                      "Age": 23.0
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "tuned": {
+            "cv_roc_auc": 0.8493,
+            "cv_roc_auc_sd": 0.0259,
+            "test": {
+              "roc_auc": 0.8024,
+              "pr_auc": 0.6616,
+              "log_loss": 0.5205,
+              "accuracy": 0.7415,
+              "balanced_accuracy": 0.7122,
+              "precision": 0.6633,
+              "recall": 0.6019,
+              "specificity": 0.8226,
+              "f1": 0.6311,
+              "mcc": 0.434,
+              "confusion": {
+                "tn": 153,
+                "fp": 33,
+                "fn": 43,
+                "tp": 65
+              }
+            },
+            "feature_importance": [
+              {
+                "feature": "Glucose",
+                "built_in_importance": 0.2464,
+                "permutation_auc_drop": 0.1429,
+                "permutation_sd": 0.0221
+              },
+              {
+                "feature": "BMI",
+                "built_in_importance": 0.1283,
+                "permutation_auc_drop": 0.0323,
+                "permutation_sd": 0.0077
+              },
+              {
+                "feature": "Age",
+                "built_in_importance": 0.1067,
+                "permutation_auc_drop": 0.0154,
+                "permutation_sd": 0.0076
+              },
+              {
+                "feature": "Insulin",
+                "built_in_importance": 0.1983,
+                "permutation_auc_drop": 0.0145,
+                "permutation_sd": 0.0079
+              },
+              {
+                "feature": "Skin thickness",
+                "built_in_importance": 0.1003,
+                "permutation_auc_drop": 0.0041,
+                "permutation_sd": 0.005
+              },
+              {
+                "feature": "Pedigree func.",
+                "built_in_importance": 0.065,
+                "permutation_auc_drop": 0.0041,
+                "permutation_sd": 0.0038
+              },
+              {
+                "feature": "Pregnancies",
+                "built_in_importance": 0.0967,
+                "permutation_auc_drop": 0.0028,
+                "permutation_sd": 0.0043
+              },
+              {
+                "feature": "Blood pressure",
+                "built_in_importance": 0.0584,
+                "permutation_auc_drop": -0.0043,
+                "permutation_sd": 0.0024
+              }
+            ],
+            "mistakes": {
+              "n_test": 294,
+              "n_wrong": 76,
+              "error_rate": 0.2585,
+              "false_positives": 33,
+              "false_negatives": 43,
+              "share_with_a_blank_value": {
+                "correct": 0.578,
+                "wrong": 0.6711
+              },
+              "median_feature_values": {
+                "correct": {
+                  "Pregnancies": 3.0,
+                  "Glucose": 114.0,
+                  "Blood pressure": 72.0,
+                  "Skin thickness": 29.0,
+                  "Insulin": 125.0,
+                  "BMI": 32.0,
+                  "Pedigree func.": 0.39,
+                  "Age": 29.0
+                },
+                "false positive": {
+                  "Pregnancies": 6.0,
+                  "Glucose": 148.0,
+                  "Blood pressure": 73.0,
+                  "Skin thickness": 31.0,
+                  "Insulin": 140.0,
+                  "BMI": 33.8,
+                  "Pedigree func.": 0.385,
+                  "Age": 39.0
+                },
+                "false negative": {
+                  "Pregnancies": 4.0,
+                  "Glucose": 117.0,
+                  "Blood pressure": 72.0,
+                  "Skin thickness": 32.0,
+                  "Insulin": 126.0,
+                  "BMI": 32.5,
+                  "Pedigree func.": 0.378,
+                  "Age": 32.0
+                }
+              },
+              "most_confident_mistakes": {
+                "false positive": [
+                  {
+                    "row_id": 228,
+                    "record_group": 228,
+                    "predicted_probability": 0.9211,
+                    "values": {
+                      "Pregnancies": 4.0,
+                      "Glucose": null,
+                      "Blood pressure": 70.0,
+                      "Skin thickness": 39.0,
+                      "Insulin": 744.0,
+                      "BMI": 36.7,
+                      "Pedigree func.": 2.329,
+                      "Age": 31.0
+                    }
+                  },
+                  {
+                    "row_id": 286,
+                    "record_group": 286,
+                    "predicted_probability": 0.9046,
+                    "values": {
+                      "Pregnancies": 5.0,
+                      "Glucose": 155.0,
+                      "Blood pressure": 84.0,
+                      "Skin thickness": 44.0,
+                      "Insulin": null,
+                      "BMI": 38.7,
+                      "Pedigree func.": 0.619,
+                      "Age": 34.0
+                    }
+                  },
+                  {
+                    "row_id": 622,
+                    "record_group": 622,
+                    "predicted_probability": 0.9026,
+                    "values": {
+                      "Pregnancies": 6.0,
+                      "Glucose": 183.0,
+                      "Blood pressure": 94.0,
+                      "Skin thickness": null,
+                      "Insulin": null,
+                      "BMI": 40.8,
+                      "Pedigree func.": 1.461,
+                      "Age": 45.0
+                    }
+                  },
+                  {
+                    "row_id": 744,
+                    "record_group": 744,
+                    "predicted_probability": 0.8627,
+                    "values": {
+                      "Pregnancies": 13.0,
+                      "Glucose": 153.0,
+                      "Blood pressure": 88.0,
+                      "Skin thickness": 37.0,
+                      "Insulin": 140.0,
+                      "BMI": 40.6,
+                      "Pedigree func.": 1.174,
+                      "Age": 39.0
+                    }
+                  },
+                  {
+                    "row_id": 54,
+                    "record_group": 54,
+                    "predicted_probability": 0.8524,
+                    "values": {
+                      "Pregnancies": 7.0,
+                      "Glucose": 150.0,
+                      "Blood pressure": 66.0,
+                      "Skin thickness": 42.0,
+                      "Insulin": 342.0,
+                      "BMI": 34.7,
+                      "Pedigree func.": 0.718,
+                      "Age": 42.0
+                    }
+                  }
+                ],
+                "false negative": [
+                  {
+                    "row_id": 197,
+                    "record_group": 197,
+                    "predicted_probability": 0.0383,
+                    "values": {
+                      "Pregnancies": 3.0,
+                      "Glucose": 107.0,
+                      "Blood pressure": 62.0,
+                      "Skin thickness": 13.0,
+                      "Insulin": 48.0,
+                      "BMI": 22.9,
+                      "Pedigree func.": 0.678,
+                      "Age": 23.0
+                    }
+                  },
+                  {
+                    "row_id": 448,
+                    "record_group": 448,
+                    "predicted_probability": 0.0574,
+                    "values": {
+                      "Pregnancies": 0.0,
+                      "Glucose": null,
+                      "Blood pressure": 64.0,
+                      "Skin thickness": 37.0,
+                      "Insulin": 64.0,
+                      "BMI": 33.6,
+                      "Pedigree func.": 0.51,
+                      "Age": 22.0
+                    }
+                  },
+                  {
+                    "row_id": 70,
+                    "record_group": 70,
+                    "predicted_probability": 0.0686,
+                    "values": {
+                      "Pregnancies": 2.0,
+                      "Glucose": 100.0,
+                      "Blood pressure": 66.0,
+                      "Skin thickness": 20.0,
+                      "Insulin": 90.0,
+                      "BMI": 32.9,
+                      "Pedigree func.": 0.867,
+                      "Age": 28.0
+                    }
+                  },
+                  {
+                    "row_id": 125,
+                    "record_group": 125,
+                    "predicted_probability": 0.0779,
+                    "values": {
+                      "Pregnancies": null,
+                      "Glucose": 88.0,
+                      "Blood pressure": 30.0,
+                      "Skin thickness": 42.0,
+                      "Insulin": 99.0,
+                      "BMI": 55.0,
+                      "Pedigree func.": 0.496,
+                      "Age": 26.0
+                    }
+                  },
+                  {
+                    "row_id": 93,
+                    "record_group": 93,
+                    "predicted_probability": 0.0967,
+                    "values": {
+                      "Pregnancies": 4.0,
+                      "Glucose": 134.0,
+                      "Blood pressure": 72.0,
+                      "Skin thickness": null,
+                      "Insulin": null,
+                      "BMI": 23.8,
+                      "Pedigree func.": 0.277,
+                      "Age": 60.0
+                    }
+                  }
+                ]
+              }
+            },
+            "best_params": {
+              "colsample_bytree": 0.813193,
+              "learning_rate": 0.022708,
+              "max_depth": 5,
+              "min_child_weight": 5,
+              "n_estimators": 152,
+              "reg_lambda": 0.580331,
+              "scale_pos_weight": 1.0,
+              "subsample": 0.764121
+            }
+          }
+        }
+      }
+    }
+  }
+}

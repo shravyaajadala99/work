@@ -1,0 +1,1857 @@
+split,model,version,row_id,record_group,y_true,prob_positive,y_pred,error_type
+78/22,Random forest,default,0,0,1,0.7,1,correct
+78/22,Random forest,default,11,11,1,0.47,0,false negative
+78/22,Random forest,default,14,14,1,0.29,0,false negative
+78/22,Random forest,default,15,15,1,0.31,0,false negative
+78/22,Random forest,default,16,16,1,0.67,1,correct
+78/22,Random forest,default,22,22,1,0.97,1,correct
+78/22,Random forest,default,29,29,0,0.47,0,correct
+78/22,Random forest,default,32,32,0,0.01,0,correct
+78/22,Random forest,default,37,37,1,0.44,0,false negative
+78/22,Random forest,default,41,41,0,0.81,1,false positive
+78/22,Random forest,default,43,43,1,0.81,1,correct
+78/22,Random forest,default,45,45,1,0.81,1,correct
+78/22,Random forest,default,54,54,0,0.83,1,false positive
+78/22,Random forest,default,55,55,0,0.01,0,correct
+78/22,Random forest,default,56,56,1,0.83,1,correct
+78/22,Random forest,default,57,57,0,0.62,1,false positive
+78/22,Random forest,default,71,71,0,0.43,0,correct
+78/22,Random forest,default,74,74,0,0.02,0,correct
+78/22,Random forest,default,77,77,0,0.14,0,correct
+78/22,Random forest,default,80,80,0,0.06,0,correct
+78/22,Random forest,default,82,82,0,0.37,0,correct
+78/22,Random forest,default,85,85,0,0.36,0,correct
+78/22,Random forest,default,89,89,0,0.03,0,correct
+78/22,Random forest,default,104,104,0,0.31,0,correct
+78/22,Random forest,default,105,105,0,0.3,0,correct
+78/22,Random forest,default,106,106,0,0.04,0,correct
+78/22,Random forest,default,110,110,1,0.52,1,correct
+78/22,Random forest,default,120,120,1,0.52,1,correct
+78/22,Random forest,default,121,121,0,0.15,0,correct
+78/22,Random forest,default,126,126,0,0.46,0,correct
+78/22,Random forest,default,129,129,1,0.16,0,false negative
+78/22,Random forest,default,135,135,0,0.42,0,correct
+78/22,Random forest,default,140,140,0,0.16,0,correct
+78/22,Random forest,default,143,143,1,0.44,0,false negative
+78/22,Random forest,default,144,144,0,0.5,1,false positive
+78/22,Random forest,default,152,152,1,0.65,1,correct
+78/22,Random forest,default,165,165,1,0.36,0,false negative
+78/22,Random forest,default,166,166,0,0.34,0,correct
+78/22,Random forest,default,171,171,1,0.38,0,false negative
+78/22,Random forest,default,172,172,0,0.02,0,correct
+78/22,Random forest,default,173,173,0,0.18,0,correct
+78/22,Random forest,default,178,178,0,0.73,1,false positive
+78/22,Random forest,default,187,187,1,0.52,1,correct
+78/22,Random forest,default,194,194,0,0.01,0,correct
+78/22,Random forest,default,195,195,1,0.39,0,false negative
+78/22,Random forest,default,196,196,0,0.01,0,correct
+78/22,Random forest,default,197,197,1,0.01,0,false negative
+78/22,Random forest,default,198,198,1,0.31,0,false negative
+78/22,Random forest,default,208,208,0,0.03,0,correct
+78/22,Random forest,default,214,214,1,0.38,0,false negative
+78/22,Random forest,default,216,216,1,0.19,0,false negative
+78/22,Random forest,default,220,220,1,0.54,1,correct
+78/22,Random forest,default,228,228,0,0.8,1,false positive
+78/22,Random forest,default,232,232,0,0.03,0,correct
+78/22,Random forest,default,235,235,1,0.87,1,correct
+78/22,Random forest,default,245,245,1,0.63,1,correct
+78/22,Random forest,default,253,253,0,0.08,0,correct
+78/22,Random forest,default,259,259,1,0.61,1,correct
+78/22,Random forest,default,260,260,0,0.78,1,false positive
+78/22,Random forest,default,263,263,0,0.21,0,correct
+78/22,Random forest,default,270,270,1,0.6,1,correct
+78/22,Random forest,default,274,274,0,0.57,1,false positive
+78/22,Random forest,default,276,276,1,0.24,0,false negative
+78/22,Random forest,default,297,297,0,0.25,0,correct
+78/22,Random forest,default,302,302,0,0.1,0,correct
+78/22,Random forest,default,303,303,1,0.53,1,correct
+78/22,Random forest,default,306,306,1,0.12,0,false negative
+78/22,Random forest,default,332,332,1,0.84,1,correct
+78/22,Random forest,default,336,336,0,0.72,1,false positive
+78/22,Random forest,default,337,337,1,0.52,1,correct
+78/22,Random forest,default,345,345,0,0.44,0,correct
+78/22,Random forest,default,355,355,1,0.77,1,correct
+78/22,Random forest,default,356,356,1,0.44,0,false negative
+78/22,Random forest,default,362,362,0,0.47,0,correct
+78/22,Random forest,default,365,365,0,0.17,0,correct
+78/22,Random forest,default,366,366,1,0.24,0,false negative
+78/22,Random forest,default,367,367,0,0.0,0,correct
+78/22,Random forest,default,369,369,1,0.59,1,correct
+78/22,Random forest,default,377,377,0,0.05,0,correct
+78/22,Random forest,default,388,388,1,0.5,1,correct
+78/22,Random forest,default,398,398,0,0.0,0,correct
+78/22,Random forest,default,401,401,0,0.34,0,correct
+78/22,Random forest,default,402,402,1,0.46,0,false negative
+78/22,Random forest,default,403,403,0,0.15,0,correct
+78/22,Random forest,default,406,406,1,0.42,0,false negative
+78/22,Random forest,default,408,408,1,0.6,1,correct
+78/22,Random forest,default,410,410,0,0.26,0,correct
+78/22,Random forest,default,411,411,0,0.23,0,correct
+78/22,Random forest,default,426,426,0,0.07,0,correct
+78/22,Random forest,default,427,427,1,0.71,1,correct
+78/22,Random forest,default,428,428,0,0.34,0,correct
+78/22,Random forest,default,431,431,0,0.16,0,correct
+78/22,Random forest,default,435,435,1,0.48,0,false negative
+78/22,Random forest,default,437,437,0,0.41,0,correct
+78/22,Random forest,default,441,441,0,0.01,0,correct
+78/22,Random forest,default,443,443,1,0.6,1,correct
+78/22,Random forest,default,445,445,1,0.54,1,correct
+78/22,Random forest,default,448,448,1,0.08,0,false negative
+78/22,Random forest,default,449,449,0,0.11,0,correct
+78/22,Random forest,default,451,451,1,0.29,0,false negative
+78/22,Random forest,default,452,452,0,0.25,0,correct
+78/22,Random forest,default,458,458,1,0.82,1,correct
+78/22,Random forest,default,461,461,0,0.03,0,correct
+78/22,Random forest,default,463,463,0,0.14,0,correct
+78/22,Random forest,default,464,464,0,0.23,0,correct
+78/22,Random forest,default,465,465,0,0.06,0,correct
+78/22,Random forest,default,472,472,0,0.28,0,correct
+78/22,Random forest,default,475,475,0,0.31,0,correct
+78/22,Random forest,default,481,481,0,0.28,0,correct
+78/22,Random forest,default,483,483,0,0.12,0,correct
+78/22,Random forest,default,485,485,1,0.34,0,false negative
+78/22,Random forest,default,496,496,0,0.05,0,correct
+78/22,Random forest,default,504,504,0,0.15,0,correct
+78/22,Random forest,default,505,505,0,0.11,0,correct
+78/22,Random forest,default,508,508,0,0.1,0,correct
+78/22,Random forest,default,516,516,1,0.85,1,correct
+78/22,Random forest,default,519,519,0,0.37,0,correct
+78/22,Random forest,default,527,527,0,0.1,0,correct
+78/22,Random forest,default,535,535,1,0.22,0,false negative
+78/22,Random forest,default,542,542,1,0.38,0,false negative
+78/22,Random forest,default,544,544,0,0.1,0,correct
+78/22,Random forest,default,549,549,0,0.48,0,correct
+78/22,Random forest,default,555,555,0,0.33,0,correct
+78/22,Random forest,default,558,558,0,0.6,1,false positive
+78/22,Random forest,default,561,561,1,0.81,1,correct
+78/22,Random forest,default,568,568,0,0.68,1,false positive
+78/22,Random forest,default,569,569,1,0.63,1,correct
+78/22,Random forest,default,570,570,0,0.79,1,false positive
+78/22,Random forest,default,574,574,0,0.31,0,correct
+78/22,Random forest,default,575,575,0,0.11,0,correct
+78/22,Random forest,default,579,579,1,0.87,1,correct
+78/22,Random forest,default,594,594,0,0.74,1,false positive
+78/22,Random forest,default,595,595,1,0.5,1,correct
+78/22,Random forest,default,600,600,0,0.05,0,correct
+78/22,Random forest,default,610,610,0,0.15,0,correct
+78/22,Random forest,default,616,616,0,0.42,0,correct
+78/22,Random forest,default,622,622,0,0.77,1,false positive
+78/22,Random forest,default,625,625,0,0.22,0,correct
+78/22,Random forest,default,627,627,0,0.39,0,correct
+78/22,Random forest,default,632,632,0,0.04,0,correct
+78/22,Random forest,default,633,633,0,0.15,0,correct
+78/22,Random forest,default,642,642,1,0.42,0,false negative
+78/22,Random forest,default,643,643,0,0.11,0,correct
+78/22,Random forest,default,646,646,1,0.31,0,false negative
+78/22,Random forest,default,650,650,0,0.02,0,correct
+78/22,Random forest,default,658,658,0,0.74,1,false positive
+78/22,Random forest,default,667,667,1,0.3,0,false negative
+78/22,Random forest,default,669,669,0,0.55,1,false positive
+78/22,Random forest,default,671,671,0,0.0,0,correct
+78/22,Random forest,default,673,673,0,0.47,0,correct
+78/22,Random forest,default,675,675,1,0.81,1,correct
+78/22,Random forest,default,679,679,0,0.08,0,correct
+78/22,Random forest,default,682,682,0,0.22,0,correct
+78/22,Random forest,default,689,689,1,0.76,1,correct
+78/22,Random forest,default,695,695,1,0.55,1,correct
+78/22,Random forest,default,701,701,1,0.33,0,false negative
+78/22,Random forest,default,703,703,0,0.73,1,false positive
+78/22,Random forest,default,706,706,1,0.41,0,false negative
+78/22,Random forest,default,709,709,1,0.17,0,false negative
+78/22,Random forest,default,711,711,0,0.39,0,correct
+78/22,Random forest,default,714,714,0,0.36,0,correct
+78/22,Random forest,default,719,719,1,0.23,0,false negative
+78/22,Random forest,default,731,731,1,0.26,0,false negative
+78/22,Random forest,default,733,733,0,0.12,0,correct
+78/22,Random forest,default,736,736,0,0.11,0,correct
+78/22,Random forest,default,740,740,1,0.68,1,correct
+78/22,Random forest,default,747,747,0,0.45,0,correct
+78/22,Random forest,default,751,751,0,0.12,0,correct
+78/22,Random forest,default,765,765,0,0.13,0,correct
+78/22,Random forest,default,775,77,0,0.14,0,correct
+78/22,XGBoost,default,0,0,1,0.6608195304870605,1,correct
+78/22,XGBoost,default,11,11,1,0.6225510835647583,1,correct
+78/22,XGBoost,default,14,14,1,0.20013001561164856,0,false negative
+78/22,XGBoost,default,15,15,1,0.5045658946037292,1,correct
+78/22,XGBoost,default,16,16,1,0.9703478813171387,1,correct
+78/22,XGBoost,default,22,22,1,0.9813039302825928,1,correct
+78/22,XGBoost,default,29,29,0,0.8259451389312744,1,false positive
+78/22,XGBoost,default,32,32,0,0.00031791982473805547,0,correct
+78/22,XGBoost,default,37,37,1,0.41046571731567383,0,false negative
+78/22,XGBoost,default,41,41,0,0.9002951383590698,1,false positive
+78/22,XGBoost,default,43,43,1,0.9849992394447327,1,correct
+78/22,XGBoost,default,45,45,1,0.9025367498397827,1,correct
+78/22,XGBoost,default,54,54,0,0.9918377995491028,1,false positive
+78/22,XGBoost,default,55,55,0,0.0007402794435620308,0,correct
+78/22,XGBoost,default,56,56,1,0.9976930022239685,1,correct
+78/22,XGBoost,default,57,57,0,0.9759815335273743,1,false positive
+78/22,XGBoost,default,71,71,0,0.5246139168739319,1,false positive
+78/22,XGBoost,default,74,74,0,0.0005653721746057272,0,correct
+78/22,XGBoost,default,77,77,0,0.19087792932987213,0,correct
+78/22,XGBoost,default,80,80,0,0.002459866926074028,0,correct
+78/22,XGBoost,default,82,82,0,0.6531327962875366,1,false positive
+78/22,XGBoost,default,85,85,0,0.28756749629974365,0,correct
+78/22,XGBoost,default,89,89,0,0.00014634139370173216,0,correct
+78/22,XGBoost,default,104,104,0,0.25747793912887573,0,correct
+78/22,XGBoost,default,105,105,0,0.060359273105859756,0,correct
+78/22,XGBoost,default,106,106,0,0.0002949402551166713,0,correct
+78/22,XGBoost,default,110,110,1,0.26672765612602234,0,false negative
+78/22,XGBoost,default,120,120,1,0.9492946267127991,1,correct
+78/22,XGBoost,default,121,121,0,0.007436797954142094,0,correct
+78/22,XGBoost,default,126,126,0,0.18770599365234375,0,correct
+78/22,XGBoost,default,129,129,1,0.0025411583483219147,0,false negative
+78/22,XGBoost,default,135,135,0,0.469270795583725,0,correct
+78/22,XGBoost,default,140,140,0,0.0446956492960453,0,correct
+78/22,XGBoost,default,143,143,1,0.32747071981430054,0,false negative
+78/22,XGBoost,default,144,144,0,0.5224928855895996,1,false positive
+78/22,XGBoost,default,152,152,1,0.946808397769928,1,correct
+78/22,XGBoost,default,165,165,1,0.07147671282291412,0,false negative
+78/22,XGBoost,default,166,166,0,0.28253766894340515,0,correct
+78/22,XGBoost,default,171,171,1,0.28710728883743286,0,false negative
+78/22,XGBoost,default,172,172,0,0.0017399389762431383,0,correct
+78/22,XGBoost,default,173,173,0,0.04102636128664017,0,correct
+78/22,XGBoost,default,178,178,0,0.9489069581031799,1,false positive
+78/22,XGBoost,default,187,187,1,0.8086507320404053,1,correct
+78/22,XGBoost,default,194,194,0,0.00025044832727871835,0,correct
+78/22,XGBoost,default,195,195,1,0.3010846972465515,0,false negative
+78/22,XGBoost,default,196,196,0,6.0280130128376186e-05,0,correct
+78/22,XGBoost,default,197,197,1,8.526043529855087e-05,0,false negative
+78/22,XGBoost,default,198,198,1,0.18863868713378906,0,false negative
+78/22,XGBoost,default,208,208,0,0.0006566180964000523,0,correct
+78/22,XGBoost,default,214,214,1,0.3157193660736084,0,false negative
+78/22,XGBoost,default,216,216,1,0.002554558450356126,0,false negative
+78/22,XGBoost,default,220,220,1,0.8406731486320496,1,correct
+78/22,XGBoost,default,228,228,0,0.9696601033210754,1,false positive
+78/22,XGBoost,default,232,232,0,0.0006408053450286388,0,correct
+78/22,XGBoost,default,235,235,1,0.9724145531654358,1,correct
+78/22,XGBoost,default,245,245,1,0.9199063777923584,1,correct
+78/22,XGBoost,default,253,253,0,0.026896685361862183,0,correct
+78/22,XGBoost,default,259,259,1,0.5431107878684998,1,correct
+78/22,XGBoost,default,260,260,0,0.980953574180603,1,false positive
+78/22,XGBoost,default,263,263,0,0.05652632564306259,0,correct
+78/22,XGBoost,default,270,270,1,0.9399110078811646,1,correct
+78/22,XGBoost,default,274,274,0,0.17577987909317017,0,correct
+78/22,XGBoost,default,276,276,1,0.06506553292274475,0,false negative
+78/22,XGBoost,default,297,297,0,0.00760201970115304,0,correct
+78/22,XGBoost,default,302,302,0,0.0005763161461800337,0,correct
+78/22,XGBoost,default,303,303,1,0.26230543851852417,0,false negative
+78/22,XGBoost,default,306,306,1,0.025555450469255447,0,false negative
+78/22,XGBoost,default,332,332,1,0.9949362277984619,1,correct
+78/22,XGBoost,default,336,336,0,0.9952250719070435,1,false positive
+78/22,XGBoost,default,337,337,1,0.3577328324317932,0,false negative
+78/22,XGBoost,default,345,345,0,0.7803909182548523,1,false positive
+78/22,XGBoost,default,355,355,1,0.7773855924606323,1,correct
+78/22,XGBoost,default,356,356,1,0.7062632441520691,1,correct
+78/22,XGBoost,default,362,362,0,0.04986000806093216,0,correct
+78/22,XGBoost,default,365,365,0,0.016240250319242477,0,correct
+78/22,XGBoost,default,366,366,1,0.17131997644901276,0,false negative
+78/22,XGBoost,default,367,367,0,0.00023314563441090286,0,correct
+78/22,XGBoost,default,369,369,1,0.8429597020149231,1,correct
+78/22,XGBoost,default,377,377,0,0.005189582705497742,0,correct
+78/22,XGBoost,default,388,388,1,0.2959904670715332,0,false negative
+78/22,XGBoost,default,398,398,0,0.0001750641968101263,0,correct
+78/22,XGBoost,default,401,401,0,0.5333162546157837,1,false positive
+78/22,XGBoost,default,402,402,1,0.036210544407367706,0,false negative
+78/22,XGBoost,default,403,403,0,0.08206229656934738,0,correct
+78/22,XGBoost,default,406,406,1,0.35765019059181213,0,false negative
+78/22,XGBoost,default,408,408,1,0.7657159566879272,1,correct
+78/22,XGBoost,default,410,410,0,0.20943650603294373,0,correct
+78/22,XGBoost,default,411,411,0,0.2403196096420288,0,correct
+78/22,XGBoost,default,426,426,0,0.010849164798855782,0,correct
+78/22,XGBoost,default,427,427,1,0.9602218866348267,1,correct
+78/22,XGBoost,default,428,428,0,0.016200363636016846,0,correct
+78/22,XGBoost,default,431,431,0,0.013545694760978222,0,correct
+78/22,XGBoost,default,435,435,1,0.01874021627008915,0,false negative
+78/22,XGBoost,default,437,437,0,0.23489469289779663,0,correct
+78/22,XGBoost,default,441,441,0,0.00031072096317075193,0,correct
+78/22,XGBoost,default,443,443,1,0.9975259900093079,1,correct
+78/22,XGBoost,default,445,445,1,0.9263511300086975,1,correct
+78/22,XGBoost,default,448,448,1,0.002030862495303154,0,false negative
+78/22,XGBoost,default,449,449,0,0.08211717754602432,0,correct
+78/22,XGBoost,default,451,451,1,0.23997768759727478,0,false negative
+78/22,XGBoost,default,452,452,0,0.026447100564837456,0,correct
+78/22,XGBoost,default,458,458,1,0.9819486737251282,1,correct
+78/22,XGBoost,default,461,461,0,0.00042435716022737324,0,correct
+78/22,XGBoost,default,463,463,0,0.01679612509906292,0,correct
+78/22,XGBoost,default,464,464,0,0.15892218053340912,0,correct
+78/22,XGBoost,default,465,465,0,0.0009120908798649907,0,correct
+78/22,XGBoost,default,472,472,0,0.3325159251689911,0,correct
+78/22,XGBoost,default,475,475,0,0.021226203069090843,0,correct
+78/22,XGBoost,default,481,481,0,0.06200255826115608,0,correct
+78/22,XGBoost,default,483,483,0,0.28669020533561707,0,correct
+78/22,XGBoost,default,485,485,1,0.3172670900821686,0,false negative
+78/22,XGBoost,default,496,496,0,0.003886275691911578,0,correct
+78/22,XGBoost,default,504,504,0,0.02348826266825199,0,correct
+78/22,XGBoost,default,505,505,0,0.016470082104206085,0,correct
+78/22,XGBoost,default,508,508,0,0.008641166612505913,0,correct
+78/22,XGBoost,default,516,516,1,0.8641378879547119,1,correct
+78/22,XGBoost,default,519,519,0,0.14515644311904907,0,correct
+78/22,XGBoost,default,527,527,0,0.0015460014110431075,0,correct
+78/22,XGBoost,default,535,535,1,0.01902063377201557,0,false negative
+78/22,XGBoost,default,542,542,1,0.2900283932685852,0,false negative
+78/22,XGBoost,default,544,544,0,0.018036453053355217,0,correct
+78/22,XGBoost,default,549,549,0,0.27826008200645447,0,correct
+78/22,XGBoost,default,555,555,0,0.06344274431467056,0,correct
+78/22,XGBoost,default,558,558,0,0.8719683885574341,1,false positive
+78/22,XGBoost,default,561,561,1,0.937183141708374,1,correct
+78/22,XGBoost,default,568,568,0,0.9813373684883118,1,false positive
+78/22,XGBoost,default,569,569,1,0.9482759237289429,1,correct
+78/22,XGBoost,default,570,570,0,0.9790934324264526,1,false positive
+78/22,XGBoost,default,574,574,0,0.10479658842086792,0,correct
+78/22,XGBoost,default,575,575,0,0.0031068383250385523,0,correct
+78/22,XGBoost,default,579,579,1,0.9883652925491333,1,correct
+78/22,XGBoost,default,594,594,0,0.646226704120636,1,false positive
+78/22,XGBoost,default,595,595,1,0.455562025308609,0,false negative
+78/22,XGBoost,default,600,600,0,0.00022135305334813893,0,correct
+78/22,XGBoost,default,610,610,0,0.0018056400585919619,0,correct
+78/22,XGBoost,default,616,616,0,0.5152847170829773,1,false positive
+78/22,XGBoost,default,622,622,0,0.9173875451087952,1,false positive
+78/22,XGBoost,default,625,625,0,0.02084256522357464,0,correct
+78/22,XGBoost,default,627,627,0,0.11830558627843857,0,correct
+78/22,XGBoost,default,632,632,0,0.000148163759149611,0,correct
+78/22,XGBoost,default,633,633,0,0.004642566666007042,0,correct
+78/22,XGBoost,default,642,642,1,0.14554494619369507,0,false negative
+78/22,XGBoost,default,643,643,0,0.017428508028388023,0,correct
+78/22,XGBoost,default,646,646,1,0.15186573565006256,0,false negative
+78/22,XGBoost,default,650,650,0,0.0017676170682534575,0,correct
+78/22,XGBoost,default,658,658,0,0.8025643229484558,1,false positive
+78/22,XGBoost,default,667,667,1,0.08427711576223373,0,false negative
+78/22,XGBoost,default,669,669,0,0.9840744733810425,1,false positive
+78/22,XGBoost,default,671,671,0,4.6171931899152696e-05,0,correct
+78/22,XGBoost,default,673,673,0,0.3912051320075989,0,correct
+78/22,XGBoost,default,675,675,1,0.8796850442886353,1,correct
+78/22,XGBoost,default,679,679,0,0.00012419551785569638,0,correct
+78/22,XGBoost,default,682,682,0,0.2774065434932709,0,correct
+78/22,XGBoost,default,689,689,1,0.9907822012901306,1,correct
+78/22,XGBoost,default,695,695,1,0.9632680416107178,1,correct
+78/22,XGBoost,default,701,701,1,0.012115277349948883,0,false negative
+78/22,XGBoost,default,703,703,0,0.914359986782074,1,false positive
+78/22,XGBoost,default,706,706,1,0.18218477070331573,0,false negative
+78/22,XGBoost,default,709,709,1,0.0572269968688488,0,false negative
+78/22,XGBoost,default,711,711,0,0.11237122118473053,0,correct
+78/22,XGBoost,default,714,714,0,0.282128244638443,0,correct
+78/22,XGBoost,default,719,719,1,0.016439346596598625,0,false negative
+78/22,XGBoost,default,731,731,1,0.24952442944049835,0,false negative
+78/22,XGBoost,default,733,733,0,0.0006430436042137444,0,correct
+78/22,XGBoost,default,736,736,0,0.006822655443102121,0,correct
+78/22,XGBoost,default,740,740,1,0.8753809928894043,1,correct
+78/22,XGBoost,default,747,747,0,0.33715012669563293,0,correct
+78/22,XGBoost,default,751,751,0,0.005917365662753582,0,correct
+78/22,XGBoost,default,765,765,0,0.16438554227352142,0,correct
+78/22,XGBoost,default,775,77,0,0.19087792932987213,0,correct
+62/38,Random forest,default,0,0,1,0.79,1,correct
+62/38,Random forest,default,1,1,0,0.15,0,correct
+62/38,Random forest,default,4,4,1,0.63,1,correct
+62/38,Random forest,default,9,9,1,0.55,1,correct
+62/38,Random forest,default,10,10,0,0.45,0,correct
+62/38,Random forest,default,11,11,1,0.77,1,correct
+62/38,Random forest,default,14,14,1,0.6,1,correct
+62/38,Random forest,default,15,15,1,0.26,0,false negative
+62/38,Random forest,default,16,16,1,0.7,1,correct
+62/38,Random forest,default,17,17,1,0.33,0,false negative
+62/38,Random forest,default,19,19,1,0.25,0,false negative
+62/38,Random forest,default,22,22,1,0.99,1,correct
+62/38,Random forest,default,29,29,0,0.73,1,false positive
+62/38,Random forest,default,32,32,0,0.0,0,correct
+62/38,Random forest,default,34,34,0,0.51,1,false positive
+62/38,Random forest,default,37,37,1,0.35,0,false negative
+62/38,Random forest,default,40,40,0,0.48,0,correct
+62/38,Random forest,default,41,41,0,0.73,1,false positive
+62/38,Random forest,default,43,43,1,0.94,1,correct
+62/38,Random forest,default,45,45,1,0.71,1,correct
+62/38,Random forest,default,49,49,0,0.12,0,correct
+62/38,Random forest,default,50,50,0,0.0,0,correct
+62/38,Random forest,default,54,54,0,0.92,1,false positive
+62/38,Random forest,default,55,55,0,0.06,0,correct
+62/38,Random forest,default,56,56,1,0.89,1,correct
+62/38,Random forest,default,57,57,0,0.3,0,correct
+62/38,Random forest,default,62,62,0,0.01,0,correct
+62/38,Random forest,default,64,64,1,0.75,1,correct
+62/38,Random forest,default,66,66,1,0.34,0,false negative
+62/38,Random forest,default,68,68,0,0.01,0,correct
+62/38,Random forest,default,70,70,1,0.0,0,false negative
+62/38,Random forest,default,71,71,0,0.37,0,correct
+62/38,Random forest,default,74,74,0,0.03,0,correct
+62/38,Random forest,default,76,76,0,0.04,0,correct
+62/38,Random forest,default,77,77,0,0.04,0,correct
+62/38,Random forest,default,78,78,1,0.33,0,false negative
+62/38,Random forest,default,80,80,0,0.09,0,correct
+62/38,Random forest,default,82,82,0,0.19,0,correct
+62/38,Random forest,default,85,85,0,0.31,0,correct
+62/38,Random forest,default,89,89,0,0.03,0,correct
+62/38,Random forest,default,93,93,1,0.12,0,false negative
+62/38,Random forest,default,94,94,0,0.1,0,correct
+62/38,Random forest,default,95,95,0,0.62,1,false positive
+62/38,Random forest,default,97,97,0,0.03,0,correct
+62/38,Random forest,default,99,99,1,0.66,1,correct
+62/38,Random forest,default,104,104,0,0.04,0,correct
+62/38,Random forest,default,105,105,0,0.25,0,correct
+62/38,Random forest,default,106,106,0,0.05,0,correct
+62/38,Random forest,default,110,110,1,0.74,1,correct
+62/38,Random forest,default,115,115,1,0.6,1,correct
+62/38,Random forest,default,120,120,1,0.47,0,false negative
+62/38,Random forest,default,121,121,0,0.2,0,correct
+62/38,Random forest,default,125,125,1,0.23,0,false negative
+62/38,Random forest,default,126,126,0,0.41,0,correct
+62/38,Random forest,default,129,129,1,0.23,0,false negative
+62/38,Random forest,default,135,135,0,0.41,0,correct
+62/38,Random forest,default,136,136,0,0.01,0,correct
+62/38,Random forest,default,140,140,0,0.1,0,correct
+62/38,Random forest,default,143,143,1,0.47,0,false negative
+62/38,Random forest,default,144,144,0,0.73,1,false positive
+62/38,Random forest,default,152,152,1,0.89,1,correct
+62/38,Random forest,default,156,156,0,0.01,0,correct
+62/38,Random forest,default,161,161,0,0.27,0,correct
+62/38,Random forest,default,162,162,0,0.29,0,correct
+62/38,Random forest,default,165,165,1,0.35,0,false negative
+62/38,Random forest,default,166,166,0,0.6,1,false positive
+62/38,Random forest,default,167,167,0,0.63,1,false positive
+62/38,Random forest,default,168,168,0,0.36,0,correct
+62/38,Random forest,default,171,171,1,0.4,0,false negative
+62/38,Random forest,default,172,172,0,0.02,0,correct
+62/38,Random forest,default,173,173,0,0.07,0,correct
+62/38,Random forest,default,178,178,0,0.66,1,false positive
+62/38,Random forest,default,179,179,1,0.75,1,correct
+62/38,Random forest,default,186,186,1,0.85,1,correct
+62/38,Random forest,default,187,187,1,0.51,1,correct
+62/38,Random forest,default,190,190,0,0.01,0,correct
+62/38,Random forest,default,192,192,1,0.82,1,correct
+62/38,Random forest,default,193,193,1,0.79,1,correct
+62/38,Random forest,default,194,194,0,0.05,0,correct
+62/38,Random forest,default,195,195,1,0.7,1,correct
+62/38,Random forest,default,196,196,0,0.0,0,correct
+62/38,Random forest,default,197,197,1,0.0,0,false negative
+62/38,Random forest,default,198,198,1,0.12,0,false negative
+62/38,Random forest,default,202,202,0,0.18,0,correct
+62/38,Random forest,default,206,206,1,0.88,1,correct
+62/38,Random forest,default,208,208,0,0.01,0,correct
+62/38,Random forest,default,212,212,0,0.81,1,false positive
+62/38,Random forest,default,214,214,1,0.61,1,correct
+62/38,Random forest,default,215,215,1,0.88,1,correct
+62/38,Random forest,default,216,216,1,0.17,0,false negative
+62/38,Random forest,default,220,220,1,0.74,1,correct
+62/38,Random forest,default,225,225,0,0.16,0,correct
+62/38,Random forest,default,227,227,1,0.89,1,correct
+62/38,Random forest,default,228,228,0,0.83,1,false positive
+62/38,Random forest,default,229,229,0,0.27,0,correct
+62/38,Random forest,default,231,231,1,0.7,1,correct
+62/38,Random forest,default,232,232,0,0.04,0,correct
+62/38,Random forest,default,233,233,0,0.5,1,false positive
+62/38,Random forest,default,235,235,1,0.8,1,correct
+62/38,Random forest,default,240,240,0,0.0,0,correct
+62/38,Random forest,default,243,243,1,0.29,0,false negative
+62/38,Random forest,default,245,245,1,0.84,1,correct
+62/38,Random forest,default,246,246,0,0.86,1,false positive
+62/38,Random forest,default,253,253,0,0.07,0,correct
+62/38,Random forest,default,259,259,1,0.83,1,correct
+62/38,Random forest,default,260,260,0,0.76,1,false positive
+62/38,Random forest,default,263,263,0,0.2,0,correct
+62/38,Random forest,default,267,267,0,0.45,0,correct
+62/38,Random forest,default,269,269,1,0.18,0,false negative
+62/38,Random forest,default,270,270,1,0.76,1,correct
+62/38,Random forest,default,271,271,0,0.06,0,correct
+62/38,Random forest,default,273,273,0,0.08,0,correct
+62/38,Random forest,default,274,274,0,0.47,0,correct
+62/38,Random forest,default,276,276,1,0.16,0,false negative
+62/38,Random forest,default,281,281,0,0.76,1,false positive
+62/38,Random forest,default,286,286,0,0.93,1,false positive
+62/38,Random forest,default,289,289,0,0.21,0,correct
+62/38,Random forest,default,295,295,0,0.57,1,false positive
+62/38,Random forest,default,297,297,0,0.33,0,correct
+62/38,Random forest,default,299,299,0,0.14,0,correct
+62/38,Random forest,default,302,302,0,0.17,0,correct
+62/38,Random forest,default,303,303,1,0.53,1,correct
+62/38,Random forest,default,306,306,1,0.13,0,false negative
+62/38,Random forest,default,309,309,1,0.59,1,correct
+62/38,Random forest,default,313,313,0,0.05,0,correct
+62/38,Random forest,default,323,323,1,0.55,1,correct
+62/38,Random forest,default,325,325,0,0.36,0,correct
+62/38,Random forest,default,329,329,0,0.29,0,correct
+62/38,Random forest,default,332,332,1,0.81,1,correct
+62/38,Random forest,default,333,333,0,0.11,0,correct
+62/38,Random forest,default,334,334,0,0.0,0,correct
+62/38,Random forest,default,336,336,0,0.71,1,false positive
+62/38,Random forest,default,337,337,1,0.54,1,correct
+62/38,Random forest,default,341,341,0,0.01,0,correct
+62/38,Random forest,default,345,345,0,0.57,1,false positive
+62/38,Random forest,default,355,355,1,0.88,1,correct
+62/38,Random forest,default,356,356,1,0.48,0,false negative
+62/38,Random forest,default,362,362,0,0.29,0,correct
+62/38,Random forest,default,363,363,1,0.49,0,false negative
+62/38,Random forest,default,364,364,0,0.75,1,false positive
+62/38,Random forest,default,365,365,0,0.09,0,correct
+62/38,Random forest,default,366,366,1,0.34,0,false negative
+62/38,Random forest,default,367,367,0,0.0,0,correct
+62/38,Random forest,default,369,369,1,0.47,0,false negative
+62/38,Random forest,default,371,371,0,0.13,0,correct
+62/38,Random forest,default,374,374,0,0.46,0,correct
+62/38,Random forest,default,377,377,0,0.02,0,correct
+62/38,Random forest,default,379,379,0,0.31,0,correct
+62/38,Random forest,default,382,382,0,0.11,0,correct
+62/38,Random forest,default,388,388,1,0.54,1,correct
+62/38,Random forest,default,398,398,0,0.01,0,correct
+62/38,Random forest,default,401,401,0,0.3,0,correct
+62/38,Random forest,default,402,402,1,0.51,1,correct
+62/38,Random forest,default,403,403,0,0.08,0,correct
+62/38,Random forest,default,406,406,1,0.4,0,false negative
+62/38,Random forest,default,408,408,1,0.68,1,correct
+62/38,Random forest,default,410,410,0,0.2,0,correct
+62/38,Random forest,default,411,411,0,0.2,0,correct
+62/38,Random forest,default,412,412,0,0.5,1,false positive
+62/38,Random forest,default,417,417,1,0.74,1,correct
+62/38,Random forest,default,425,425,1,0.84,1,correct
+62/38,Random forest,default,426,426,0,0.02,0,correct
+62/38,Random forest,default,427,427,1,0.71,1,correct
+62/38,Random forest,default,428,428,0,0.49,0,correct
+62/38,Random forest,default,431,431,0,0.06,0,correct
+62/38,Random forest,default,434,434,0,0.14,0,correct
+62/38,Random forest,default,435,435,1,0.29,0,false negative
+62/38,Random forest,default,437,437,0,0.48,0,correct
+62/38,Random forest,default,441,441,0,0.02,0,correct
+62/38,Random forest,default,443,443,1,0.62,1,correct
+62/38,Random forest,default,445,445,1,0.46,0,false negative
+62/38,Random forest,default,446,446,0,0.0,0,correct
+62/38,Random forest,default,448,448,1,0.02,0,false negative
+62/38,Random forest,default,449,449,0,0.11,0,correct
+62/38,Random forest,default,450,450,0,0.0,0,correct
+62/38,Random forest,default,451,451,1,0.14,0,false negative
+62/38,Random forest,default,452,452,0,0.28,0,correct
+62/38,Random forest,default,455,455,1,0.5,1,correct
+62/38,Random forest,default,458,458,1,0.83,1,correct
+62/38,Random forest,default,461,461,0,0.0,0,correct
+62/38,Random forest,default,463,463,0,0.17,0,correct
+62/38,Random forest,default,464,464,0,0.23,0,correct
+62/38,Random forest,default,465,465,0,0.03,0,correct
+62/38,Random forest,default,467,467,0,0.03,0,correct
+62/38,Random forest,default,472,472,0,0.3,0,correct
+62/38,Random forest,default,475,475,0,0.19,0,correct
+62/38,Random forest,default,478,478,0,0.35,0,correct
+62/38,Random forest,default,481,481,0,0.24,0,correct
+62/38,Random forest,default,482,482,0,0.06,0,correct
+62/38,Random forest,default,483,483,0,0.29,0,correct
+62/38,Random forest,default,484,484,1,0.57,1,correct
+62/38,Random forest,default,485,485,1,0.35,0,false negative
+62/38,Random forest,default,489,489,0,0.7,1,false positive
+62/38,Random forest,default,493,493,1,0.3,0,false negative
+62/38,Random forest,default,494,494,0,0.05,0,correct
+62/38,Random forest,default,495,495,0,0.49,0,correct
+62/38,Random forest,default,496,496,0,0.05,0,correct
+62/38,Random forest,default,497,497,0,0.01,0,correct
+62/38,Random forest,default,499,499,0,0.64,1,false positive
+62/38,Random forest,default,502,502,1,0.78,1,correct
+62/38,Random forest,default,504,504,0,0.11,0,correct
+62/38,Random forest,default,505,505,0,0.13,0,correct
+62/38,Random forest,default,508,508,0,0.02,0,correct
+62/38,Random forest,default,509,509,0,0.18,0,correct
+62/38,Random forest,default,516,516,1,0.69,1,correct
+62/38,Random forest,default,518,518,0,0.29,0,correct
+62/38,Random forest,default,519,519,0,0.34,0,correct
+62/38,Random forest,default,523,523,1,0.72,1,correct
+62/38,Random forest,default,524,524,0,0.66,1,false positive
+62/38,Random forest,default,526,526,0,0.0,0,correct
+62/38,Random forest,default,527,527,0,0.01,0,correct
+62/38,Random forest,default,533,533,0,0.12,0,correct
+62/38,Random forest,default,535,535,1,0.46,0,false negative
+62/38,Random forest,default,542,542,1,0.12,0,false negative
+62/38,Random forest,default,544,544,0,0.1,0,correct
+62/38,Random forest,default,547,547,0,0.39,0,correct
+62/38,Random forest,default,549,549,0,0.43,0,correct
+62/38,Random forest,default,552,552,0,0.4,0,correct
+62/38,Random forest,default,553,553,0,0.0,0,correct
+62/38,Random forest,default,555,555,0,0.4,0,correct
+62/38,Random forest,default,557,557,0,0.51,1,false positive
+62/38,Random forest,default,558,558,0,0.51,1,false positive
+62/38,Random forest,default,559,559,0,0.1,0,correct
+62/38,Random forest,default,561,561,1,0.74,1,correct
+62/38,Random forest,default,566,566,0,0.08,0,correct
+62/38,Random forest,default,568,568,0,0.75,1,false positive
+62/38,Random forest,default,569,569,1,0.67,1,correct
+62/38,Random forest,default,570,570,0,0.78,1,false positive
+62/38,Random forest,default,572,572,0,0.08,0,correct
+62/38,Random forest,default,574,574,0,0.61,1,false positive
+62/38,Random forest,default,575,575,0,0.17,0,correct
+62/38,Random forest,default,578,578,0,0.3,0,correct
+62/38,Random forest,default,579,579,1,0.7,1,correct
+62/38,Random forest,default,593,593,0,0.09,0,correct
+62/38,Random forest,default,594,594,0,0.65,1,false positive
+62/38,Random forest,default,595,595,1,0.64,1,correct
+62/38,Random forest,default,596,596,0,0.12,0,correct
+62/38,Random forest,default,600,600,0,0.03,0,correct
+62/38,Random forest,default,603,603,1,0.72,1,correct
+62/38,Random forest,default,606,606,1,0.74,1,correct
+62/38,Random forest,default,610,610,0,0.26,0,correct
+62/38,Random forest,default,616,616,0,0.36,0,correct
+62/38,Random forest,default,617,617,0,0.02,0,correct
+62/38,Random forest,default,622,622,0,0.91,1,false positive
+62/38,Random forest,default,625,625,0,0.21,0,correct
+62/38,Random forest,default,627,627,0,0.39,0,correct
+62/38,Random forest,default,632,632,0,0.02,0,correct
+62/38,Random forest,default,633,633,0,0.09,0,correct
+62/38,Random forest,default,636,636,0,0.31,0,correct
+62/38,Random forest,default,642,642,1,0.45,0,false negative
+62/38,Random forest,default,643,643,0,0.11,0,correct
+62/38,Random forest,default,646,646,1,0.6,1,correct
+62/38,Random forest,default,650,650,0,0.02,0,correct
+62/38,Random forest,default,654,654,0,0.22,0,correct
+62/38,Random forest,default,658,658,0,0.56,1,false positive
+62/38,Random forest,default,661,661,1,0.83,1,correct
+62/38,Random forest,default,667,667,1,0.54,1,correct
+62/38,Random forest,default,669,669,0,0.62,1,false positive
+62/38,Random forest,default,671,671,0,0.0,0,correct
+62/38,Random forest,default,673,673,0,0.62,1,false positive
+62/38,Random forest,default,675,675,1,0.85,1,correct
+62/38,Random forest,default,679,679,0,0.1,0,correct
+62/38,Random forest,default,681,681,1,0.59,1,correct
+62/38,Random forest,default,682,682,0,0.09,0,correct
+62/38,Random forest,default,689,689,1,0.61,1,correct
+62/38,Random forest,default,695,695,1,0.65,1,correct
+62/38,Random forest,default,696,696,1,0.67,1,correct
+62/38,Random forest,default,701,701,1,0.32,0,false negative
+62/38,Random forest,default,703,703,0,0.49,0,correct
+62/38,Random forest,default,705,705,0,0.1,0,correct
+62/38,Random forest,default,706,706,1,0.55,1,correct
+62/38,Random forest,default,707,707,0,0.27,0,correct
+62/38,Random forest,default,708,708,1,0.8,1,correct
+62/38,Random forest,default,709,709,1,0.19,0,false negative
+62/38,Random forest,default,711,711,0,0.5,1,false positive
+62/38,Random forest,default,713,713,0,0.06,0,correct
+62/38,Random forest,default,714,714,0,0.33,0,correct
+62/38,Random forest,default,719,719,1,0.1,0,false negative
+62/38,Random forest,default,731,731,1,0.41,0,false negative
+62/38,Random forest,default,732,732,1,0.61,1,correct
+62/38,Random forest,default,733,733,0,0.14,0,correct
+62/38,Random forest,default,736,736,0,0.2,0,correct
+62/38,Random forest,default,740,740,1,0.71,1,correct
+62/38,Random forest,default,744,744,0,0.85,1,false positive
+62/38,Random forest,default,747,747,0,0.22,0,correct
+62/38,Random forest,default,751,751,0,0.04,0,correct
+62/38,Random forest,default,756,756,0,0.71,1,false positive
+62/38,Random forest,default,757,757,1,0.5,1,correct
+62/38,Random forest,default,763,763,0,0.33,0,correct
+62/38,Random forest,default,764,764,0,0.32,0,correct
+62/38,Random forest,default,765,765,0,0.1,0,correct
+62/38,Random forest,default,767,767,0,0.01,0,correct
+62/38,Random forest,default,769,552,0,0.4,0,correct
+62/38,Random forest,default,775,77,0,0.04,0,correct
+62/38,XGBoost,default,0,0,1,0.9881911873817444,1,correct
+62/38,XGBoost,default,1,1,0,0.07125619798898697,0,correct
+62/38,XGBoost,default,4,4,1,0.962439775466919,1,correct
+62/38,XGBoost,default,9,9,1,0.7921935319900513,1,correct
+62/38,XGBoost,default,10,10,0,0.47726336121559143,0,correct
+62/38,XGBoost,default,11,11,1,0.9965906143188477,1,correct
+62/38,XGBoost,default,14,14,1,0.9427304863929749,1,correct
+62/38,XGBoost,default,15,15,1,0.03601378574967384,0,false negative
+62/38,XGBoost,default,16,16,1,0.49478402733802795,0,false negative
+62/38,XGBoost,default,17,17,1,0.5244086384773254,1,correct
+62/38,XGBoost,default,19,19,1,0.0460365004837513,0,false negative
+62/38,XGBoost,default,22,22,1,0.9981580376625061,1,correct
+62/38,XGBoost,default,29,29,0,0.9766685366630554,1,false positive
+62/38,XGBoost,default,32,32,0,0.001124813687056303,0,correct
+62/38,XGBoost,default,34,34,0,0.8638911843299866,1,false positive
+62/38,XGBoost,default,37,37,1,0.27532950043678284,0,false negative
+62/38,XGBoost,default,40,40,0,0.893488347530365,1,false positive
+62/38,XGBoost,default,41,41,0,0.9768262505531311,1,false positive
+62/38,XGBoost,default,43,43,1,0.9932001233100891,1,correct
+62/38,XGBoost,default,45,45,1,0.9738370776176453,1,correct
+62/38,XGBoost,default,49,49,0,0.006913977209478617,0,correct
+62/38,XGBoost,default,50,50,0,0.00011817686026915908,0,correct
+62/38,XGBoost,default,54,54,0,0.9981593489646912,1,false positive
+62/38,XGBoost,default,55,55,0,0.0022849328815937042,0,correct
+62/38,XGBoost,default,56,56,1,0.998829185962677,1,correct
+62/38,XGBoost,default,57,57,0,0.4311100244522095,0,correct
+62/38,XGBoost,default,62,62,0,0.0014037229120731354,0,correct
+62/38,XGBoost,default,64,64,1,0.9930317401885986,1,correct
+62/38,XGBoost,default,66,66,1,0.27894604206085205,0,false negative
+62/38,XGBoost,default,68,68,0,0.00025839832960627973,0,correct
+62/38,XGBoost,default,70,70,1,0.00099345319904387,0,false negative
+62/38,XGBoost,default,71,71,0,0.154706209897995,0,correct
+62/38,XGBoost,default,74,74,0,0.003720133565366268,0,correct
+62/38,XGBoost,default,76,76,0,0.0013834553537890315,0,correct
+62/38,XGBoost,default,77,77,0,0.01160389557480812,0,correct
+62/38,XGBoost,default,78,78,1,0.17296423017978668,0,false negative
+62/38,XGBoost,default,80,80,0,0.02795916609466076,0,correct
+62/38,XGBoost,default,82,82,0,0.5541170835494995,1,false positive
+62/38,XGBoost,default,85,85,0,0.07601287961006165,0,correct
+62/38,XGBoost,default,89,89,0,0.0007341858581639826,0,correct
+62/38,XGBoost,default,93,93,1,0.009329648688435555,0,false negative
+62/38,XGBoost,default,94,94,0,0.006834209896624088,0,correct
+62/38,XGBoost,default,95,95,0,0.9132678508758545,1,false positive
+62/38,XGBoost,default,97,97,0,0.0006227846606634557,0,correct
+62/38,XGBoost,default,99,99,1,0.8118985295295715,1,correct
+62/38,XGBoost,default,104,104,0,0.0033688019029796124,0,correct
+62/38,XGBoost,default,105,105,0,0.03093746490776539,0,correct
+62/38,XGBoost,default,106,106,0,0.007105159107595682,0,correct
+62/38,XGBoost,default,110,110,1,0.8449345827102661,1,correct
+62/38,XGBoost,default,115,115,1,0.5227345824241638,1,correct
+62/38,XGBoost,default,120,120,1,0.21869221329689026,0,false negative
+62/38,XGBoost,default,121,121,0,0.18692266941070557,0,correct
+62/38,XGBoost,default,125,125,1,0.008839823305606842,0,false negative
+62/38,XGBoost,default,126,126,0,0.4025920629501343,0,correct
+62/38,XGBoost,default,129,129,1,0.05192136391997337,0,false negative
+62/38,XGBoost,default,135,135,0,0.3311268389225006,0,correct
+62/38,XGBoost,default,136,136,0,0.0003060921735595912,0,correct
+62/38,XGBoost,default,140,140,0,0.04987825080752373,0,correct
+62/38,XGBoost,default,143,143,1,0.5804341435432434,1,correct
+62/38,XGBoost,default,144,144,0,0.9551641941070557,1,false positive
+62/38,XGBoost,default,152,152,1,0.996673583984375,1,correct
+62/38,XGBoost,default,156,156,0,0.00019538088236004114,0,correct
+62/38,XGBoost,default,161,161,0,0.06457370519638062,0,correct
+62/38,XGBoost,default,162,162,0,0.014623061753809452,0,correct
+62/38,XGBoost,default,165,165,1,0.5622382164001465,1,correct
+62/38,XGBoost,default,166,166,0,0.9976062774658203,1,false positive
+62/38,XGBoost,default,167,167,0,0.686220645904541,1,false positive
+62/38,XGBoost,default,168,168,0,0.08985146135091782,0,correct
+62/38,XGBoost,default,171,171,1,0.39597177505493164,0,false negative
+62/38,XGBoost,default,172,172,0,0.002975530456751585,0,correct
+62/38,XGBoost,default,173,173,0,0.0022420252207666636,0,correct
+62/38,XGBoost,default,178,178,0,0.628483772277832,1,false positive
+62/38,XGBoost,default,179,179,1,0.953296422958374,1,correct
+62/38,XGBoost,default,186,186,1,0.9954900145530701,1,correct
+62/38,XGBoost,default,187,187,1,0.8404517769813538,1,correct
+62/38,XGBoost,default,190,190,0,0.0015181429916992784,0,correct
+62/38,XGBoost,default,192,192,1,0.9972376823425293,1,correct
+62/38,XGBoost,default,193,193,1,0.99375981092453,1,correct
+62/38,XGBoost,default,194,194,0,0.0018077305285260081,0,correct
+62/38,XGBoost,default,195,195,1,0.9883301258087158,1,correct
+62/38,XGBoost,default,196,196,0,0.00018744159024208784,0,correct
+62/38,XGBoost,default,197,197,1,0.0004888239200226963,0,false negative
+62/38,XGBoost,default,198,198,1,0.09020377695560455,0,false negative
+62/38,XGBoost,default,202,202,0,0.01878194697201252,0,correct
+62/38,XGBoost,default,206,206,1,0.9958332180976868,1,correct
+62/38,XGBoost,default,208,208,0,0.0003140155749861151,0,correct
+62/38,XGBoost,default,212,212,0,0.9507119655609131,1,false positive
+62/38,XGBoost,default,214,214,1,0.7851556539535522,1,correct
+62/38,XGBoost,default,215,215,1,0.9957877993583679,1,correct
+62/38,XGBoost,default,216,216,1,0.02430429309606552,0,false negative
+62/38,XGBoost,default,220,220,1,0.9869186282157898,1,correct
+62/38,XGBoost,default,225,225,0,0.004468418192118406,0,correct
+62/38,XGBoost,default,227,227,1,0.9979945421218872,1,correct
+62/38,XGBoost,default,228,228,0,0.9991509914398193,1,false positive
+62/38,XGBoost,default,229,229,0,0.014978226274251938,0,correct
+62/38,XGBoost,default,231,231,1,0.8381094932556152,1,correct
+62/38,XGBoost,default,232,232,0,0.00037124365917406976,0,correct
+62/38,XGBoost,default,233,233,0,0.9566184282302856,1,false positive
+62/38,XGBoost,default,235,235,1,0.9708974957466125,1,correct
+62/38,XGBoost,default,240,240,0,0.001672439626418054,0,correct
+62/38,XGBoost,default,243,243,1,0.5020652413368225,1,correct
+62/38,XGBoost,default,245,245,1,0.9934926629066467,1,correct
+62/38,XGBoost,default,246,246,0,0.9922986626625061,1,false positive
+62/38,XGBoost,default,253,253,0,0.013428310863673687,0,correct
+62/38,XGBoost,default,259,259,1,0.9957268238067627,1,correct
+62/38,XGBoost,default,260,260,0,0.9704748392105103,1,false positive
+62/38,XGBoost,default,263,263,0,0.02992052026093006,0,correct
+62/38,XGBoost,default,267,267,0,0.8169342279434204,1,false positive
+62/38,XGBoost,default,269,269,1,0.1432712972164154,0,false negative
+62/38,XGBoost,default,270,270,1,0.9376519918441772,1,correct
+62/38,XGBoost,default,271,271,0,0.012095523998141289,0,correct
+62/38,XGBoost,default,273,273,0,0.002208308782428503,0,correct
+62/38,XGBoost,default,274,274,0,0.1626470535993576,0,correct
+62/38,XGBoost,default,276,276,1,0.028502456843852997,0,false negative
+62/38,XGBoost,default,281,281,0,0.5267684459686279,1,false positive
+62/38,XGBoost,default,286,286,0,0.9982354640960693,1,false positive
+62/38,XGBoost,default,289,289,0,0.02799016237258911,0,correct
+62/38,XGBoost,default,295,295,0,0.9341012239456177,1,false positive
+62/38,XGBoost,default,297,297,0,0.029020201414823532,0,correct
+62/38,XGBoost,default,299,299,0,0.03156590089201927,0,correct
+62/38,XGBoost,default,302,302,0,0.08771058917045593,0,correct
+62/38,XGBoost,default,303,303,1,0.15804830193519592,0,false negative
+62/38,XGBoost,default,306,306,1,0.0423206090927124,0,false negative
+62/38,XGBoost,default,309,309,1,0.975071907043457,1,correct
+62/38,XGBoost,default,313,313,0,0.01638604700565338,0,correct
+62/38,XGBoost,default,323,323,1,0.6597281098365784,1,correct
+62/38,XGBoost,default,325,325,0,0.5876163244247437,1,false positive
+62/38,XGBoost,default,329,329,0,0.2450276017189026,0,correct
+62/38,XGBoost,default,332,332,1,0.36314648389816284,0,false negative
+62/38,XGBoost,default,333,333,0,0.006696335971355438,0,correct
+62/38,XGBoost,default,334,334,0,0.00047309836372733116,0,correct
+62/38,XGBoost,default,336,336,0,0.9385335445404053,1,false positive
+62/38,XGBoost,default,337,337,1,0.8787704110145569,1,correct
+62/38,XGBoost,default,341,341,0,0.0012758151860907674,0,correct
+62/38,XGBoost,default,345,345,0,0.7210776209831238,1,false positive
+62/38,XGBoost,default,355,355,1,0.8884810209274292,1,correct
+62/38,XGBoost,default,356,356,1,0.9572620391845703,1,correct
+62/38,XGBoost,default,362,362,0,0.0035590219777077436,0,correct
+62/38,XGBoost,default,363,363,1,0.12661805748939514,0,false negative
+62/38,XGBoost,default,364,364,0,0.9839081168174744,1,false positive
+62/38,XGBoost,default,365,365,0,0.0031833399552851915,0,correct
+62/38,XGBoost,default,366,366,1,0.3461540937423706,0,false negative
+62/38,XGBoost,default,367,367,0,0.0005884699639864266,0,correct
+62/38,XGBoost,default,369,369,1,0.7526829242706299,1,correct
+62/38,XGBoost,default,371,371,0,0.043785836547613144,0,correct
+62/38,XGBoost,default,374,374,0,0.5880052447319031,1,false positive
+62/38,XGBoost,default,377,377,0,0.00048767856787890196,0,correct
+62/38,XGBoost,default,379,379,0,0.05081290006637573,0,correct
+62/38,XGBoost,default,382,382,0,0.004608158953487873,0,correct
+62/38,XGBoost,default,388,388,1,0.18993140757083893,0,false negative
+62/38,XGBoost,default,398,398,0,0.0007673154468648136,0,correct
+62/38,XGBoost,default,401,401,0,0.055807068943977356,0,correct
+62/38,XGBoost,default,402,402,1,0.17931872606277466,0,false negative
+62/38,XGBoost,default,403,403,0,0.007250727154314518,0,correct
+62/38,XGBoost,default,406,406,1,0.6494254469871521,1,correct
+62/38,XGBoost,default,408,408,1,0.9177417159080505,1,correct
+62/38,XGBoost,default,410,410,0,0.09559495002031326,0,correct
+62/38,XGBoost,default,411,411,0,0.029327239841222763,0,correct
+62/38,XGBoost,default,412,412,0,0.25886303186416626,0,correct
+62/38,XGBoost,default,417,417,1,0.702355682849884,1,correct
+62/38,XGBoost,default,425,425,1,0.9804133772850037,1,correct
+62/38,XGBoost,default,426,426,0,0.005357502028346062,0,correct
+62/38,XGBoost,default,427,427,1,0.9855362772941589,1,correct
+62/38,XGBoost,default,428,428,0,0.4771566689014435,0,correct
+62/38,XGBoost,default,431,431,0,0.011176123283803463,0,correct
+62/38,XGBoost,default,434,434,0,0.020035607740283012,0,correct
+62/38,XGBoost,default,435,435,1,0.006729545537382364,0,false negative
+62/38,XGBoost,default,437,437,0,0.07090084254741669,0,correct
+62/38,XGBoost,default,441,441,0,0.00033013071515597403,0,correct
+62/38,XGBoost,default,443,443,1,0.9421237707138062,1,correct
+62/38,XGBoost,default,445,445,1,0.16702602803707123,0,false negative
+62/38,XGBoost,default,446,446,0,0.0003789464826695621,0,correct
+62/38,XGBoost,default,448,448,1,0.0007555093034170568,0,false negative
+62/38,XGBoost,default,449,449,0,0.0028769373893737793,0,correct
+62/38,XGBoost,default,450,450,0,0.00013910555571783334,0,correct
+62/38,XGBoost,default,451,451,1,0.004892806522548199,0,false negative
+62/38,XGBoost,default,452,452,0,0.048135221004486084,0,correct
+62/38,XGBoost,default,455,455,1,0.9504666924476624,1,correct
+62/38,XGBoost,default,458,458,1,0.9950450658798218,1,correct
+62/38,XGBoost,default,461,461,0,0.0001094023318728432,0,correct
+62/38,XGBoost,default,463,463,0,0.18222419917583466,0,correct
+62/38,XGBoost,default,464,464,0,0.27202939987182617,0,correct
+62/38,XGBoost,default,465,465,0,0.0003602005890570581,0,correct
+62/38,XGBoost,default,467,467,0,0.0024054034147411585,0,correct
+62/38,XGBoost,default,472,472,0,0.27770403027534485,0,correct
+62/38,XGBoost,default,475,475,0,0.006242036819458008,0,correct
+62/38,XGBoost,default,478,478,0,0.229684516787529,0,correct
+62/38,XGBoost,default,481,481,0,0.2807353734970093,0,correct
+62/38,XGBoost,default,482,482,0,0.0016640359535813332,0,correct
+62/38,XGBoost,default,483,483,0,0.13336828351020813,0,correct
+62/38,XGBoost,default,484,484,1,0.4380652606487274,0,false negative
+62/38,XGBoost,default,485,485,1,0.5537838935852051,1,correct
+62/38,XGBoost,default,489,489,0,0.8831045031547546,1,false positive
+62/38,XGBoost,default,493,493,1,0.31149327754974365,0,false negative
+62/38,XGBoost,default,494,494,0,0.014187376946210861,0,correct
+62/38,XGBoost,default,495,495,0,0.2175922393798828,0,correct
+62/38,XGBoost,default,496,496,0,0.008057077415287495,0,correct
+62/38,XGBoost,default,497,497,0,0.00020403966482263058,0,correct
+62/38,XGBoost,default,499,499,0,0.5240054130554199,1,false positive
+62/38,XGBoost,default,502,502,1,0.988840639591217,1,correct
+62/38,XGBoost,default,504,504,0,0.0323326475918293,0,correct
+62/38,XGBoost,default,505,505,0,0.05895697697997093,0,correct
+62/38,XGBoost,default,508,508,0,0.010299324057996273,0,correct
+62/38,XGBoost,default,509,509,0,0.07293242961168289,0,correct
+62/38,XGBoost,default,516,516,1,0.953666627407074,1,correct
+62/38,XGBoost,default,518,518,0,0.008478682488203049,0,correct
+62/38,XGBoost,default,519,519,0,0.021663829684257507,0,correct
+62/38,XGBoost,default,523,523,1,0.9934232234954834,1,correct
+62/38,XGBoost,default,524,524,0,0.987895131111145,1,false positive
+62/38,XGBoost,default,526,526,0,0.000103578764537815,0,correct
+62/38,XGBoost,default,527,527,0,0.005047221668064594,0,correct
+62/38,XGBoost,default,533,533,0,0.009992123581469059,0,correct
+62/38,XGBoost,default,535,535,1,0.3175126612186432,0,false negative
+62/38,XGBoost,default,542,542,1,0.009736688807606697,0,false negative
+62/38,XGBoost,default,544,544,0,0.11137931793928146,0,correct
+62/38,XGBoost,default,547,547,0,0.3430429697036743,0,correct
+62/38,XGBoost,default,549,549,0,0.4409804046154022,0,correct
+62/38,XGBoost,default,552,552,0,0.07092779129743576,0,correct
+62/38,XGBoost,default,553,553,0,0.00025191757595166564,0,correct
+62/38,XGBoost,default,555,555,0,0.013952312059700489,0,correct
+62/38,XGBoost,default,557,557,0,0.19119299948215485,0,correct
+62/38,XGBoost,default,558,558,0,0.6375852227210999,1,false positive
+62/38,XGBoost,default,559,559,0,0.002689782064408064,0,correct
+62/38,XGBoost,default,561,561,1,0.9620993733406067,1,correct
+62/38,XGBoost,default,566,566,0,0.00028656571521423757,0,correct
+62/38,XGBoost,default,568,568,0,0.9855378866195679,1,false positive
+62/38,XGBoost,default,569,569,1,0.9674662947654724,1,correct
+62/38,XGBoost,default,570,570,0,0.991584300994873,1,false positive
+62/38,XGBoost,default,572,572,0,0.005620278883725405,0,correct
+62/38,XGBoost,default,574,574,0,0.7257455587387085,1,false positive
+62/38,XGBoost,default,575,575,0,0.0061330185271799564,0,correct
+62/38,XGBoost,default,578,578,0,0.060392893850803375,0,correct
+62/38,XGBoost,default,579,579,1,0.9949610233306885,1,correct
+62/38,XGBoost,default,593,593,0,0.021640699356794357,0,correct
+62/38,XGBoost,default,594,594,0,0.9589186906814575,1,false positive
+62/38,XGBoost,default,595,595,1,0.8004046678543091,1,correct
+62/38,XGBoost,default,596,596,0,0.0046419911086559296,0,correct
+62/38,XGBoost,default,600,600,0,0.018357805907726288,0,correct
+62/38,XGBoost,default,603,603,1,0.9205740094184875,1,correct
+62/38,XGBoost,default,606,606,1,0.8176270127296448,1,correct
+62/38,XGBoost,default,610,610,0,0.22046567499637604,0,correct
+62/38,XGBoost,default,616,616,0,0.35755854845046997,0,correct
+62/38,XGBoost,default,617,617,0,0.0009522035252302885,0,correct
+62/38,XGBoost,default,622,622,0,0.9952695965766907,1,false positive
+62/38,XGBoost,default,625,625,0,0.03565588593482971,0,correct
+62/38,XGBoost,default,627,627,0,0.5430028438568115,1,false positive
+62/38,XGBoost,default,632,632,0,0.0030685500241816044,0,correct
+62/38,XGBoost,default,633,633,0,0.003270629560574889,0,correct
+62/38,XGBoost,default,636,636,0,0.060438212007284164,0,correct
+62/38,XGBoost,default,642,642,1,0.10821856558322906,0,false negative
+62/38,XGBoost,default,643,643,0,0.06008876487612724,0,correct
+62/38,XGBoost,default,646,646,1,0.6730306148529053,1,correct
+62/38,XGBoost,default,650,650,0,0.0037772092036902905,0,correct
+62/38,XGBoost,default,654,654,0,0.039825957268476486,0,correct
+62/38,XGBoost,default,658,658,0,0.37242650985717773,0,correct
+62/38,XGBoost,default,661,661,1,0.8875831961631775,1,correct
+62/38,XGBoost,default,667,667,1,0.7827072739601135,1,correct
+62/38,XGBoost,default,669,669,0,0.9807983040809631,1,false positive
+62/38,XGBoost,default,671,671,0,9.73886126303114e-05,0,correct
+62/38,XGBoost,default,673,673,0,0.7793376445770264,1,false positive
+62/38,XGBoost,default,675,675,1,0.965865969657898,1,correct
+62/38,XGBoost,default,679,679,0,0.000509731937199831,0,correct
+62/38,XGBoost,default,681,681,1,0.2682563364505768,0,false negative
+62/38,XGBoost,default,682,682,0,0.012981501407921314,0,correct
+62/38,XGBoost,default,689,689,1,0.4428975582122803,0,false negative
+62/38,XGBoost,default,695,695,1,0.9714429378509521,1,correct
+62/38,XGBoost,default,696,696,1,0.9680235981941223,1,correct
+62/38,XGBoost,default,701,701,1,0.02723086066544056,0,false negative
+62/38,XGBoost,default,703,703,0,0.054061923176050186,0,correct
+62/38,XGBoost,default,705,705,0,0.02011936716735363,0,correct
+62/38,XGBoost,default,706,706,1,0.9431891441345215,1,correct
+62/38,XGBoost,default,707,707,0,0.10525815188884735,0,correct
+62/38,XGBoost,default,708,708,1,0.9064607620239258,1,correct
+62/38,XGBoost,default,709,709,1,0.08444927632808685,0,false negative
+62/38,XGBoost,default,711,711,0,0.07878220081329346,0,correct
+62/38,XGBoost,default,713,713,0,0.02339578978717327,0,correct
+62/38,XGBoost,default,714,714,0,0.2724107801914215,0,correct
+62/38,XGBoost,default,719,719,1,0.0020770153496414423,0,false negative
+62/38,XGBoost,default,731,731,1,0.428815096616745,0,false negative
+62/38,XGBoost,default,732,732,1,0.8924463391304016,1,correct
+62/38,XGBoost,default,733,733,0,0.013240846805274487,0,correct
+62/38,XGBoost,default,736,736,0,0.012985057197511196,0,correct
+62/38,XGBoost,default,740,740,1,0.8713375329971313,1,correct
+62/38,XGBoost,default,744,744,0,0.9888699054718018,1,false positive
+62/38,XGBoost,default,747,747,0,0.06929910182952881,0,correct
+62/38,XGBoost,default,751,751,0,0.0015582117484882474,0,correct
+62/38,XGBoost,default,756,756,0,0.9409365057945251,1,false positive
+62/38,XGBoost,default,757,757,1,0.5346162915229797,1,correct
+62/38,XGBoost,default,763,763,0,0.05444370582699776,0,correct
+62/38,XGBoost,default,764,764,0,0.5613466501235962,1,false positive
+62/38,XGBoost,default,765,765,0,0.05648772045969963,0,correct
+62/38,XGBoost,default,767,767,0,0.00045460660476237535,0,correct
+62/38,XGBoost,default,769,552,0,0.07092779129743576,0,correct
+62/38,XGBoost,default,775,77,0,0.01160389557480812,0,correct
+78/22,Random forest,tuned,0,0,1,0.6585238879102492,1,correct
+78/22,Random forest,tuned,11,11,1,0.45901527583806856,0,false negative
+78/22,Random forest,tuned,14,14,1,0.3829000093209337,0,false negative
+78/22,Random forest,tuned,15,15,1,0.2730676954187077,0,false negative
+78/22,Random forest,tuned,16,16,1,0.7078690191807406,1,correct
+78/22,Random forest,tuned,22,22,1,0.8162517278103842,1,correct
+78/22,Random forest,tuned,29,29,0,0.49650540537417065,0,correct
+78/22,Random forest,tuned,32,32,0,0.020492416711762818,0,correct
+78/22,Random forest,tuned,37,37,1,0.38720991721519227,0,false negative
+78/22,Random forest,tuned,41,41,0,0.6912576726048001,1,false positive
+78/22,Random forest,tuned,43,43,1,0.7378873248039963,1,correct
+78/22,Random forest,tuned,45,45,1,0.6849701888292594,1,correct
+78/22,Random forest,tuned,54,54,0,0.724121953909181,1,false positive
+78/22,Random forest,tuned,55,55,0,0.03164875398147688,0,correct
+78/22,Random forest,tuned,56,56,1,0.8037223605634239,1,correct
+78/22,Random forest,tuned,57,57,0,0.4984203475246352,0,correct
+78/22,Random forest,tuned,71,71,0,0.3859336182501624,0,correct
+78/22,Random forest,tuned,74,74,0,0.09028880363544382,0,correct
+78/22,Random forest,tuned,77,77,0,0.2025746896053424,0,correct
+78/22,Random forest,tuned,80,80,0,0.06192321552220551,0,correct
+78/22,Random forest,tuned,82,82,0,0.2877378324048659,0,correct
+78/22,Random forest,tuned,85,85,0,0.2400696251577708,0,correct
+78/22,Random forest,tuned,89,89,0,0.03840063164171287,0,correct
+78/22,Random forest,tuned,104,104,0,0.25198955748719015,0,correct
+78/22,Random forest,tuned,105,105,0,0.2708283820440345,0,correct
+78/22,Random forest,tuned,106,106,0,0.06902794773181056,0,correct
+78/22,Random forest,tuned,110,110,1,0.45197661226609254,0,false negative
+78/22,Random forest,tuned,120,120,1,0.5554713960596313,1,correct
+78/22,Random forest,tuned,121,121,0,0.20304750145254688,0,correct
+78/22,Random forest,tuned,126,126,0,0.4415901126505493,0,correct
+78/22,Random forest,tuned,129,129,1,0.2708200273411194,0,false negative
+78/22,Random forest,tuned,135,135,0,0.37913936130573306,0,correct
+78/22,Random forest,tuned,140,140,0,0.2553629647863599,0,correct
+78/22,Random forest,tuned,143,143,1,0.3685901659414375,0,false negative
+78/22,Random forest,tuned,144,144,0,0.43814634339206715,0,correct
+78/22,Random forest,tuned,152,152,1,0.662478410686285,1,correct
+78/22,Random forest,tuned,165,165,1,0.3592282798732469,0,false negative
+78/22,Random forest,tuned,166,166,0,0.35367371727792624,0,correct
+78/22,Random forest,tuned,171,171,1,0.41132209775140954,0,false negative
+78/22,Random forest,tuned,172,172,0,0.07682877580220576,0,correct
+78/22,Random forest,tuned,173,173,0,0.2345021268443395,0,correct
+78/22,Random forest,tuned,178,178,0,0.6998637288029257,1,false positive
+78/22,Random forest,tuned,187,187,1,0.5115963594876387,1,correct
+78/22,Random forest,tuned,194,194,0,0.05690657332822539,0,correct
+78/22,Random forest,tuned,195,195,1,0.6411941201669944,1,correct
+78/22,Random forest,tuned,196,196,0,0.019674281580689255,0,correct
+78/22,Random forest,tuned,197,197,1,0.02210682110450483,0,false negative
+78/22,Random forest,tuned,198,198,1,0.262012155456678,0,false negative
+78/22,Random forest,tuned,208,208,0,0.08091903554370299,0,correct
+78/22,Random forest,tuned,214,214,1,0.4107598498238884,0,false negative
+78/22,Random forest,tuned,216,216,1,0.2399063394744395,0,false negative
+78/22,Random forest,tuned,220,220,1,0.5450512596968357,1,correct
+78/22,Random forest,tuned,228,228,0,0.7869623874523075,1,false positive
+78/22,Random forest,tuned,232,232,0,0.044035843177467296,0,correct
+78/22,Random forest,tuned,235,235,1,0.7231423170897123,1,correct
+78/22,Random forest,tuned,245,245,1,0.6570788547053654,1,correct
+78/22,Random forest,tuned,253,253,0,0.1240156350749626,0,correct
+78/22,Random forest,tuned,259,259,1,0.6321074857042719,1,correct
+78/22,Random forest,tuned,260,260,0,0.5550806722652113,1,false positive
+78/22,Random forest,tuned,263,263,0,0.44983383662039006,0,correct
+78/22,Random forest,tuned,270,270,1,0.5523932729957637,1,correct
+78/22,Random forest,tuned,274,274,0,0.38280129562963416,0,correct
+78/22,Random forest,tuned,276,276,1,0.13114234002406472,0,false negative
+78/22,Random forest,tuned,297,297,0,0.37002645835207265,0,correct
+78/22,Random forest,tuned,302,302,0,0.21745774439767576,0,correct
+78/22,Random forest,tuned,303,303,1,0.529702768416878,1,correct
+78/22,Random forest,tuned,306,306,1,0.1967798209527962,0,false negative
+78/22,Random forest,tuned,332,332,1,0.7896213810281221,1,correct
+78/22,Random forest,tuned,336,336,0,0.5827755074924663,1,false positive
+78/22,Random forest,tuned,337,337,1,0.4511292599910923,0,false negative
+78/22,Random forest,tuned,345,345,0,0.5067560942205793,1,false positive
+78/22,Random forest,tuned,355,355,1,0.6904563963566154,1,correct
+78/22,Random forest,tuned,356,356,1,0.4633008080332426,0,false negative
+78/22,Random forest,tuned,362,362,0,0.44794001065463634,0,correct
+78/22,Random forest,tuned,365,365,0,0.1989524023557084,0,correct
+78/22,Random forest,tuned,366,366,1,0.281505203855437,0,false negative
+78/22,Random forest,tuned,367,367,0,0.016544478526711502,0,correct
+78/22,Random forest,tuned,369,369,1,0.5364180668177043,1,correct
+78/22,Random forest,tuned,377,377,0,0.10893016988387776,0,correct
+78/22,Random forest,tuned,388,388,1,0.5696242780307803,1,correct
+78/22,Random forest,tuned,398,398,0,0.03820862204124071,0,correct
+78/22,Random forest,tuned,401,401,0,0.3670173384445718,0,correct
+78/22,Random forest,tuned,402,402,1,0.6373613980165973,1,correct
+78/22,Random forest,tuned,403,403,0,0.20141964222501152,0,correct
+78/22,Random forest,tuned,406,406,1,0.3892037999666524,0,false negative
+78/22,Random forest,tuned,408,408,1,0.5294403541524589,1,correct
+78/22,Random forest,tuned,410,410,0,0.27959220069027424,0,correct
+78/22,Random forest,tuned,411,411,0,0.3102675524725714,0,correct
+78/22,Random forest,tuned,426,426,0,0.09611760256550864,0,correct
+78/22,Random forest,tuned,427,427,1,0.5933486460138405,1,correct
+78/22,Random forest,tuned,428,428,0,0.4461290953088389,0,correct
+78/22,Random forest,tuned,431,431,0,0.1862448449053136,0,correct
+78/22,Random forest,tuned,435,435,1,0.5212114135497015,1,correct
+78/22,Random forest,tuned,437,437,0,0.4643720818995636,0,correct
+78/22,Random forest,tuned,441,441,0,0.06094541911237783,0,correct
+78/22,Random forest,tuned,443,443,1,0.42383187488876956,0,false negative
+78/22,Random forest,tuned,445,445,1,0.5679612877125149,1,correct
+78/22,Random forest,tuned,448,448,1,0.10819516453348207,0,false negative
+78/22,Random forest,tuned,449,449,0,0.14236874348485135,0,correct
+78/22,Random forest,tuned,451,451,1,0.2854767227625886,0,false negative
+78/22,Random forest,tuned,452,452,0,0.30524845352648383,0,correct
+78/22,Random forest,tuned,458,458,1,0.7245436095685382,1,correct
+78/22,Random forest,tuned,461,461,0,0.0393600681294678,0,correct
+78/22,Random forest,tuned,463,463,0,0.15392963977478108,0,correct
+78/22,Random forest,tuned,464,464,0,0.22872153382799862,0,correct
+78/22,Random forest,tuned,465,465,0,0.06565182853582797,0,correct
+78/22,Random forest,tuned,472,472,0,0.29269815874924193,0,correct
+78/22,Random forest,tuned,475,475,0,0.4034644131884068,0,correct
+78/22,Random forest,tuned,481,481,0,0.4109757253269604,0,correct
+78/22,Random forest,tuned,483,483,0,0.19589949623172964,0,correct
+78/22,Random forest,tuned,485,485,1,0.42158391208945983,0,false negative
+78/22,Random forest,tuned,496,496,0,0.1036670892609736,0,correct
+78/22,Random forest,tuned,504,504,0,0.33125193440716005,0,correct
+78/22,Random forest,tuned,505,505,0,0.22831325264994703,0,correct
+78/22,Random forest,tuned,508,508,0,0.12605235114348032,0,correct
+78/22,Random forest,tuned,516,516,1,0.6837941032539088,1,correct
+78/22,Random forest,tuned,519,519,0,0.3117549709906061,0,correct
+78/22,Random forest,tuned,527,527,0,0.061398928278364566,0,correct
+78/22,Random forest,tuned,535,535,1,0.2113848716098849,0,false negative
+78/22,Random forest,tuned,542,542,1,0.35740008942742796,0,false negative
+78/22,Random forest,tuned,544,544,0,0.17759331487303348,0,correct
+78/22,Random forest,tuned,549,549,0,0.47046826168607503,0,correct
+78/22,Random forest,tuned,555,555,0,0.3827974165780962,0,correct
+78/22,Random forest,tuned,558,558,0,0.512142436755621,1,false positive
+78/22,Random forest,tuned,561,561,1,0.6566239091997036,1,correct
+78/22,Random forest,tuned,568,568,0,0.5573675518953038,1,false positive
+78/22,Random forest,tuned,569,569,1,0.4923284460516864,0,false negative
+78/22,Random forest,tuned,570,570,0,0.5838735211191046,1,false positive
+78/22,Random forest,tuned,574,574,0,0.41439091698619857,0,correct
+78/22,Random forest,tuned,575,575,0,0.19138662947424034,0,correct
+78/22,Random forest,tuned,579,579,1,0.7399919221720398,1,correct
+78/22,Random forest,tuned,594,594,0,0.6315813131961877,1,false positive
+78/22,Random forest,tuned,595,595,1,0.4586124644286439,0,false negative
+78/22,Random forest,tuned,600,600,0,0.06497245812433954,0,correct
+78/22,Random forest,tuned,610,610,0,0.18234600966460085,0,correct
+78/22,Random forest,tuned,616,616,0,0.27950710308759985,0,correct
+78/22,Random forest,tuned,622,622,0,0.8202997645823457,1,false positive
+78/22,Random forest,tuned,625,625,0,0.2591374422385992,0,correct
+78/22,Random forest,tuned,627,627,0,0.35312834705263535,0,correct
+78/22,Random forest,tuned,632,632,0,0.040922655098150316,0,correct
+78/22,Random forest,tuned,633,633,0,0.19043886794865875,0,correct
+78/22,Random forest,tuned,642,642,1,0.513110773677426,1,correct
+78/22,Random forest,tuned,643,643,0,0.1400290516937527,0,correct
+78/22,Random forest,tuned,646,646,1,0.3899221029606183,0,false negative
+78/22,Random forest,tuned,650,650,0,0.04238124862524756,0,correct
+78/22,Random forest,tuned,658,658,0,0.6176153800274795,1,false positive
+78/22,Random forest,tuned,667,667,1,0.2328261204273197,0,false negative
+78/22,Random forest,tuned,669,669,0,0.5192576512677404,1,false positive
+78/22,Random forest,tuned,671,671,0,0.0126818605306348,0,correct
+78/22,Random forest,tuned,673,673,0,0.5214635475247923,1,false positive
+78/22,Random forest,tuned,675,675,1,0.7700466069492199,1,correct
+78/22,Random forest,tuned,679,679,0,0.10386899991855017,0,correct
+78/22,Random forest,tuned,682,682,0,0.24229548377485496,0,correct
+78/22,Random forest,tuned,689,689,1,0.709588274059644,1,correct
+78/22,Random forest,tuned,695,695,1,0.5640318367101296,1,correct
+78/22,Random forest,tuned,701,701,1,0.4226605974495969,0,false negative
+78/22,Random forest,tuned,703,703,0,0.6303055539817232,1,false positive
+78/22,Random forest,tuned,706,706,1,0.3614141865440659,0,false negative
+78/22,Random forest,tuned,709,709,1,0.24645033220612328,0,false negative
+78/22,Random forest,tuned,711,711,0,0.4780574575261512,0,correct
+78/22,Random forest,tuned,714,714,0,0.2625961651115225,0,correct
+78/22,Random forest,tuned,719,719,1,0.3167259505037677,0,false negative
+78/22,Random forest,tuned,731,731,1,0.1624211776840891,0,false negative
+78/22,Random forest,tuned,733,733,0,0.1974635522377451,0,correct
+78/22,Random forest,tuned,736,736,0,0.1901133492710228,0,correct
+78/22,Random forest,tuned,740,740,1,0.5770047434870109,1,correct
+78/22,Random forest,tuned,747,747,0,0.3844538123978061,0,correct
+78/22,Random forest,tuned,751,751,0,0.2212628197804487,0,correct
+78/22,Random forest,tuned,765,765,0,0.16971953324196093,0,correct
+78/22,Random forest,tuned,775,77,0,0.2025746896053424,0,correct
+78/22,XGBoost,tuned,0,0,1,0.8051247000694275,1,correct
+78/22,XGBoost,tuned,11,11,1,0.6636455059051514,1,correct
+78/22,XGBoost,tuned,14,14,1,0.3948768377304077,0,false negative
+78/22,XGBoost,tuned,15,15,1,0.46610772609710693,0,false negative
+78/22,XGBoost,tuned,16,16,1,0.8809522390365601,1,correct
+78/22,XGBoost,tuned,22,22,1,0.9013025760650635,1,correct
+78/22,XGBoost,tuned,29,29,0,0.7355064153671265,1,false positive
+78/22,XGBoost,tuned,32,32,0,0.02294357307255268,0,correct
+78/22,XGBoost,tuned,37,37,1,0.5973933935165405,1,correct
+78/22,XGBoost,tuned,41,41,0,0.8168256878852844,1,false positive
+78/22,XGBoost,tuned,43,43,1,0.9190412759780884,1,correct
+78/22,XGBoost,tuned,45,45,1,0.8767433166503906,1,correct
+78/22,XGBoost,tuned,54,54,0,0.8382840752601624,1,false positive
+78/22,XGBoost,tuned,55,55,0,0.0198393352329731,0,correct
+78/22,XGBoost,tuned,56,56,1,0.9102082848548889,1,correct
+78/22,XGBoost,tuned,57,57,0,0.7821002006530762,1,false positive
+78/22,XGBoost,tuned,71,71,0,0.5993725061416626,1,false positive
+78/22,XGBoost,tuned,74,74,0,0.09368760138750076,0,correct
+78/22,XGBoost,tuned,77,77,0,0.33723559975624084,0,correct
+78/22,XGBoost,tuned,80,80,0,0.07117701321840286,0,correct
+78/22,XGBoost,tuned,82,82,0,0.3790726661682129,0,correct
+78/22,XGBoost,tuned,85,85,0,0.38975101709365845,0,correct
+78/22,XGBoost,tuned,89,89,0,0.07478588074445724,0,correct
+78/22,XGBoost,tuned,104,104,0,0.4269874691963196,0,correct
+78/22,XGBoost,tuned,105,105,0,0.35394272208213806,0,correct
+78/22,XGBoost,tuned,106,106,0,0.031305599957704544,0,correct
+78/22,XGBoost,tuned,110,110,1,0.6584068536758423,1,correct
+78/22,XGBoost,tuned,120,120,1,0.8162259459495544,1,correct
+78/22,XGBoost,tuned,121,121,0,0.27486371994018555,0,correct
+78/22,XGBoost,tuned,126,126,0,0.7457297444343567,1,false positive
+78/22,XGBoost,tuned,129,129,1,0.4968566596508026,0,false negative
+78/22,XGBoost,tuned,135,135,0,0.6184574961662292,1,false positive
+78/22,XGBoost,tuned,140,140,0,0.29069915413856506,0,correct
+78/22,XGBoost,tuned,143,143,1,0.5719587802886963,1,correct
+78/22,XGBoost,tuned,144,144,0,0.49662524461746216,0,correct
+78/22,XGBoost,tuned,152,152,1,0.8799676299095154,1,correct
+78/22,XGBoost,tuned,165,165,1,0.5313353538513184,1,correct
+78/22,XGBoost,tuned,166,166,0,0.46337687969207764,0,correct
+78/22,XGBoost,tuned,171,171,1,0.6282560229301453,1,correct
+78/22,XGBoost,tuned,172,172,0,0.11931729316711426,0,correct
+78/22,XGBoost,tuned,173,173,0,0.18602941930294037,0,correct
+78/22,XGBoost,tuned,178,178,0,0.8417088985443115,1,false positive
+78/22,XGBoost,tuned,187,187,1,0.6951198577880859,1,correct
+78/22,XGBoost,tuned,194,194,0,0.05321650952100754,0,correct
+78/22,XGBoost,tuned,195,195,1,0.7930690050125122,1,correct
+78/22,XGBoost,tuned,196,196,0,0.03580323979258537,0,correct
+78/22,XGBoost,tuned,197,197,1,0.024388883262872696,0,false negative
+78/22,XGBoost,tuned,198,198,1,0.436626136302948,0,false negative
+78/22,XGBoost,tuned,208,208,0,0.07648777961730957,0,correct
+78/22,XGBoost,tuned,214,214,1,0.6494181156158447,1,correct
+78/22,XGBoost,tuned,216,216,1,0.3493569493293762,0,false negative
+78/22,XGBoost,tuned,220,220,1,0.7957133054733276,1,correct
+78/22,XGBoost,tuned,228,228,0,0.9367949366569519,1,false positive
+78/22,XGBoost,tuned,232,232,0,0.03396483138203621,0,correct
+78/22,XGBoost,tuned,235,235,1,0.9036378264427185,1,correct
+78/22,XGBoost,tuned,245,245,1,0.8888207077980042,1,correct
+78/22,XGBoost,tuned,253,253,0,0.21775221824645996,0,correct
+78/22,XGBoost,tuned,259,259,1,0.8478580713272095,1,correct
+78/22,XGBoost,tuned,260,260,0,0.8346446752548218,1,false positive
+78/22,XGBoost,tuned,263,263,0,0.6384634971618652,1,false positive
+78/22,XGBoost,tuned,270,270,1,0.8097979426383972,1,correct
+78/22,XGBoost,tuned,274,274,0,0.5533826947212219,1,false positive
+78/22,XGBoost,tuned,276,276,1,0.2354809045791626,0,false negative
+78/22,XGBoost,tuned,297,297,0,0.4408547878265381,0,correct
+78/22,XGBoost,tuned,302,302,0,0.2745833396911621,0,correct
+78/22,XGBoost,tuned,303,303,1,0.587230920791626,1,correct
+78/22,XGBoost,tuned,306,306,1,0.24730268120765686,0,false negative
+78/22,XGBoost,tuned,332,332,1,0.9344249963760376,1,correct
+78/22,XGBoost,tuned,336,336,0,0.806470513343811,1,false positive
+78/22,XGBoost,tuned,337,337,1,0.678748607635498,1,correct
+78/22,XGBoost,tuned,345,345,0,0.6788774132728577,1,false positive
+78/22,XGBoost,tuned,355,355,1,0.8317901492118835,1,correct
+78/22,XGBoost,tuned,356,356,1,0.6696287989616394,1,correct
+78/22,XGBoost,tuned,362,362,0,0.5396106243133545,1,false positive
+78/22,XGBoost,tuned,365,365,0,0.20073775947093964,0,correct
+78/22,XGBoost,tuned,366,366,1,0.3875464200973511,0,false negative
+78/22,XGBoost,tuned,367,367,0,0.01926436647772789,0,correct
+78/22,XGBoost,tuned,369,369,1,0.7524842619895935,1,correct
+78/22,XGBoost,tuned,377,377,0,0.08788660913705826,0,correct
+78/22,XGBoost,tuned,388,388,1,0.7353659868240356,1,correct
+78/22,XGBoost,tuned,398,398,0,0.031018877401947975,0,correct
+78/22,XGBoost,tuned,401,401,0,0.3659459352493286,0,correct
+78/22,XGBoost,tuned,402,402,1,0.8010913729667664,1,correct
+78/22,XGBoost,tuned,403,403,0,0.2828634977340698,0,correct
+78/22,XGBoost,tuned,406,406,1,0.6275501251220703,1,correct
+78/22,XGBoost,tuned,408,408,1,0.6603678464889526,1,correct
+78/22,XGBoost,tuned,410,410,0,0.3560357689857483,0,correct
+78/22,XGBoost,tuned,411,411,0,0.4470027685165405,0,correct
+78/22,XGBoost,tuned,426,426,0,0.20365175604820251,0,correct
+78/22,XGBoost,tuned,427,427,1,0.7608067393302917,1,correct
+78/22,XGBoost,tuned,428,428,0,0.5774328112602234,1,false positive
+78/22,XGBoost,tuned,431,431,0,0.24741658568382263,0,correct
+78/22,XGBoost,tuned,435,435,1,0.6200528144836426,1,correct
+78/22,XGBoost,tuned,437,437,0,0.6032117605209351,1,false positive
+78/22,XGBoost,tuned,441,441,0,0.0646527111530304,0,correct
+78/22,XGBoost,tuned,443,443,1,0.6535778641700745,1,correct
+78/22,XGBoost,tuned,445,445,1,0.7686778903007507,1,correct
+78/22,XGBoost,tuned,448,448,1,0.08969427645206451,0,false negative
+78/22,XGBoost,tuned,449,449,0,0.20461155474185944,0,correct
+78/22,XGBoost,tuned,451,451,1,0.3675803244113922,0,false negative
+78/22,XGBoost,tuned,452,452,0,0.3462029993534088,0,correct
+78/22,XGBoost,tuned,458,458,1,0.8552252054214478,1,correct
+78/22,XGBoost,tuned,461,461,0,0.0699404776096344,0,correct
+78/22,XGBoost,tuned,463,463,0,0.17458610236644745,0,correct
+78/22,XGBoost,tuned,464,464,0,0.15253081917762756,0,correct
+78/22,XGBoost,tuned,465,465,0,0.07264510542154312,0,correct
+78/22,XGBoost,tuned,472,472,0,0.33984556794166565,0,correct
+78/22,XGBoost,tuned,475,475,0,0.4867052435874939,0,correct
+78/22,XGBoost,tuned,481,481,0,0.5319172143936157,1,false positive
+78/22,XGBoost,tuned,483,483,0,0.2255110740661621,0,correct
+78/22,XGBoost,tuned,485,485,1,0.48959630727767944,0,false negative
+78/22,XGBoost,tuned,496,496,0,0.13300390541553497,0,correct
+78/22,XGBoost,tuned,504,504,0,0.5642496347427368,1,false positive
+78/22,XGBoost,tuned,505,505,0,0.3196137249469757,0,correct
+78/22,XGBoost,tuned,508,508,0,0.09999819844961166,0,correct
+78/22,XGBoost,tuned,516,516,1,0.8312604427337646,1,correct
+78/22,XGBoost,tuned,519,519,0,0.2723385691642761,0,correct
+78/22,XGBoost,tuned,527,527,0,0.06524085253477097,0,correct
+78/22,XGBoost,tuned,535,535,1,0.32731106877326965,0,false negative
+78/22,XGBoost,tuned,542,542,1,0.5325095653533936,1,correct
+78/22,XGBoost,tuned,544,544,0,0.23618334531784058,0,correct
+78/22,XGBoost,tuned,549,549,0,0.7015495300292969,1,false positive
+78/22,XGBoost,tuned,555,555,0,0.3845008909702301,0,correct
+78/22,XGBoost,tuned,558,558,0,0.7070500254631042,1,false positive
+78/22,XGBoost,tuned,561,561,1,0.8517765402793884,1,correct
+78/22,XGBoost,tuned,568,568,0,0.7761552929878235,1,false positive
+78/22,XGBoost,tuned,569,569,1,0.6751165390014648,1,correct
+78/22,XGBoost,tuned,570,570,0,0.7834566831588745,1,false positive
+78/22,XGBoost,tuned,574,574,0,0.532017707824707,1,false positive
+78/22,XGBoost,tuned,575,575,0,0.20914432406425476,0,correct
+78/22,XGBoost,tuned,579,579,1,0.8907840847969055,1,correct
+78/22,XGBoost,tuned,594,594,0,0.7970190048217773,1,false positive
+78/22,XGBoost,tuned,595,595,1,0.5962927341461182,1,correct
+78/22,XGBoost,tuned,600,600,0,0.08473477512598038,0,correct
+78/22,XGBoost,tuned,610,610,0,0.1926419585943222,0,correct
+78/22,XGBoost,tuned,616,616,0,0.43876758217811584,0,correct
+78/22,XGBoost,tuned,622,622,0,0.9307801723480225,1,false positive
+78/22,XGBoost,tuned,625,625,0,0.24963073432445526,0,correct
+78/22,XGBoost,tuned,627,627,0,0.4176861345767975,0,correct
+78/22,XGBoost,tuned,632,632,0,0.06510725617408752,0,correct
+78/22,XGBoost,tuned,633,633,0,0.17024914920330048,0,correct
+78/22,XGBoost,tuned,642,642,1,0.6951678395271301,1,correct
+78/22,XGBoost,tuned,643,643,0,0.21789506077766418,0,correct
+78/22,XGBoost,tuned,646,646,1,0.5010328888893127,1,correct
+78/22,XGBoost,tuned,650,650,0,0.06235257536172867,0,correct
+78/22,XGBoost,tuned,658,658,0,0.6629454493522644,1,false positive
+78/22,XGBoost,tuned,667,667,1,0.28298115730285645,0,false negative
+78/22,XGBoost,tuned,669,669,0,0.7089028358459473,1,false positive
+78/22,XGBoost,tuned,671,671,0,0.019444802775979042,0,correct
+78/22,XGBoost,tuned,673,673,0,0.6546826958656311,1,false positive
+78/22,XGBoost,tuned,675,675,1,0.9081584811210632,1,correct
+78/22,XGBoost,tuned,679,679,0,0.06877855211496353,0,correct
+78/22,XGBoost,tuned,682,682,0,0.34441542625427246,0,correct
+78/22,XGBoost,tuned,689,689,1,0.8820553421974182,1,correct
+78/22,XGBoost,tuned,695,695,1,0.7627012729644775,1,correct
+78/22,XGBoost,tuned,701,701,1,0.5242737531661987,1,correct
+78/22,XGBoost,tuned,703,703,0,0.7988452911376953,1,false positive
+78/22,XGBoost,tuned,706,706,1,0.557733416557312,1,correct
+78/22,XGBoost,tuned,709,709,1,0.27906668186187744,0,false negative
+78/22,XGBoost,tuned,711,711,0,0.7072445154190063,1,false positive
+78/22,XGBoost,tuned,714,714,0,0.45038941502571106,0,correct
+78/22,XGBoost,tuned,719,719,1,0.4960530400276184,0,false negative
+78/22,XGBoost,tuned,731,731,1,0.22423511743545532,0,false negative
+78/22,XGBoost,tuned,733,733,0,0.19241084158420563,0,correct
+78/22,XGBoost,tuned,736,736,0,0.18357369303703308,0,correct
+78/22,XGBoost,tuned,740,740,1,0.7235977053642273,1,correct
+78/22,XGBoost,tuned,747,747,0,0.5577567219734192,1,false positive
+78/22,XGBoost,tuned,751,751,0,0.28355666995048523,0,correct
+78/22,XGBoost,tuned,765,765,0,0.1993495374917984,0,correct
+78/22,XGBoost,tuned,775,77,0,0.33723559975624084,0,correct
+62/38,Random forest,tuned,0,0,1,0.7086879969672747,1,correct
+62/38,Random forest,tuned,1,1,0,0.1183420605934731,0,correct
+62/38,Random forest,tuned,4,4,1,0.5965847014140968,1,correct
+62/38,Random forest,tuned,9,9,1,0.5919234680015568,1,correct
+62/38,Random forest,tuned,10,10,0,0.5134356467197465,1,false positive
+62/38,Random forest,tuned,11,11,1,0.7259035480786286,1,correct
+62/38,Random forest,tuned,14,14,1,0.567499346389532,1,correct
+62/38,Random forest,tuned,15,15,1,0.25186075340183733,0,false negative
+62/38,Random forest,tuned,16,16,1,0.567242506819407,1,correct
+62/38,Random forest,tuned,17,17,1,0.3438830479215477,0,false negative
+62/38,Random forest,tuned,19,19,1,0.2418755121502373,0,false negative
+62/38,Random forest,tuned,22,22,1,0.9413530742091074,1,correct
+62/38,Random forest,tuned,29,29,0,0.6438160213216741,1,false positive
+62/38,Random forest,tuned,32,32,0,0.01159573798074617,0,correct
+62/38,Random forest,tuned,34,34,0,0.5276511670345327,1,false positive
+62/38,Random forest,tuned,37,37,1,0.33594784782585485,0,false negative
+62/38,Random forest,tuned,40,40,0,0.5922995312873665,1,false positive
+62/38,Random forest,tuned,41,41,0,0.7326914083148115,1,false positive
+62/38,Random forest,tuned,43,43,1,0.831577454766797,1,correct
+62/38,Random forest,tuned,45,45,1,0.7251685904128072,1,correct
+62/38,Random forest,tuned,49,49,0,0.17646024179756006,0,correct
+62/38,Random forest,tuned,50,50,0,0.01867241742057648,0,correct
+62/38,Random forest,tuned,54,54,0,0.8743437048114377,1,false positive
+62/38,Random forest,tuned,55,55,0,0.0443104514533086,0,correct
+62/38,Random forest,tuned,56,56,1,0.9018802840506966,1,correct
+62/38,Random forest,tuned,57,57,0,0.3828643226187088,0,correct
+62/38,Random forest,tuned,62,62,0,0.03170340793235354,0,correct
+62/38,Random forest,tuned,64,64,1,0.6565375416705814,1,correct
+62/38,Random forest,tuned,66,66,1,0.35630555339099806,0,false negative
+62/38,Random forest,tuned,68,68,0,0.0021912795108671394,0,correct
+62/38,Random forest,tuned,70,70,1,0.045843165698417336,0,false negative
+62/38,Random forest,tuned,71,71,0,0.33519680440416794,0,correct
+62/38,Random forest,tuned,74,74,0,0.04909645495738692,0,correct
+62/38,Random forest,tuned,76,76,0,0.06873870717280887,0,correct
+62/38,Random forest,tuned,77,77,0,0.06368418034734609,0,correct
+62/38,Random forest,tuned,78,78,1,0.3202754450289873,0,false negative
+62/38,Random forest,tuned,80,80,0,0.07161620465007798,0,correct
+62/38,Random forest,tuned,82,82,0,0.29496611808188394,0,correct
+62/38,Random forest,tuned,85,85,0,0.23392096817001207,0,correct
+62/38,Random forest,tuned,89,89,0,0.013896514164269177,0,correct
+62/38,Random forest,tuned,93,93,1,0.15123976393654387,0,false negative
+62/38,Random forest,tuned,94,94,0,0.1131570810142239,0,correct
+62/38,Random forest,tuned,95,95,0,0.6129436475683222,1,false positive
+62/38,Random forest,tuned,97,97,0,0.018930117501546072,0,correct
+62/38,Random forest,tuned,99,99,1,0.5713516205427425,1,correct
+62/38,Random forest,tuned,104,104,0,0.08544327945952121,0,correct
+62/38,Random forest,tuned,105,105,0,0.3030844263541023,0,correct
+62/38,Random forest,tuned,106,106,0,0.06786609489156488,0,correct
+62/38,Random forest,tuned,110,110,1,0.6567979782189828,1,correct
+62/38,Random forest,tuned,115,115,1,0.5288003172562841,1,correct
+62/38,Random forest,tuned,120,120,1,0.47559645483542495,0,false negative
+62/38,Random forest,tuned,121,121,0,0.2491044958763509,0,correct
+62/38,Random forest,tuned,125,125,1,0.18752116791477025,0,false negative
+62/38,Random forest,tuned,126,126,0,0.42484325015709556,0,correct
+62/38,Random forest,tuned,129,129,1,0.287077277185298,0,false negative
+62/38,Random forest,tuned,135,135,0,0.4389722993515419,0,correct
+62/38,Random forest,tuned,136,136,0,0.03164361099685292,0,correct
+62/38,Random forest,tuned,140,140,0,0.16290417637324128,0,correct
+62/38,Random forest,tuned,143,143,1,0.3693625893769689,0,false negative
+62/38,Random forest,tuned,144,144,0,0.7674382882784889,1,false positive
+62/38,Random forest,tuned,152,152,1,0.8780258809968068,1,correct
+62/38,Random forest,tuned,156,156,0,0.0021041034891116786,0,correct
+62/38,Random forest,tuned,161,161,0,0.23765094842224666,0,correct
+62/38,Random forest,tuned,162,162,0,0.26594634240956516,0,correct
+62/38,Random forest,tuned,165,165,1,0.3925606971777002,0,false negative
+62/38,Random forest,tuned,166,166,0,0.6472586740960818,1,false positive
+62/38,Random forest,tuned,167,167,0,0.5606730440527409,1,false positive
+62/38,Random forest,tuned,168,168,0,0.30160540666248586,0,correct
+62/38,Random forest,tuned,171,171,1,0.4180343254598608,0,false negative
+62/38,Random forest,tuned,172,172,0,0.029156968489558614,0,correct
+62/38,Random forest,tuned,173,173,0,0.09711667746600826,0,correct
+62/38,Random forest,tuned,178,178,0,0.6374693239082962,1,false positive
+62/38,Random forest,tuned,179,179,1,0.7117385995033766,1,correct
+62/38,Random forest,tuned,186,186,1,0.794571076493906,1,correct
+62/38,Random forest,tuned,187,187,1,0.5915129316130695,1,correct
+62/38,Random forest,tuned,190,190,0,0.003533270852858482,0,correct
+62/38,Random forest,tuned,192,192,1,0.8787093317453585,1,correct
+62/38,Random forest,tuned,193,193,1,0.7987554941700326,1,correct
+62/38,Random forest,tuned,194,194,0,0.03573111893040763,0,correct
+62/38,Random forest,tuned,195,195,1,0.7060535153751376,1,correct
+62/38,Random forest,tuned,196,196,0,0.0029387530694006065,0,correct
+62/38,Random forest,tuned,197,197,1,0.0015153421860646613,0,false negative
+62/38,Random forest,tuned,198,198,1,0.12922950786654927,0,false negative
+62/38,Random forest,tuned,202,202,0,0.1792322039280857,0,correct
+62/38,Random forest,tuned,206,206,1,0.8979987690672626,1,correct
+62/38,Random forest,tuned,208,208,0,0.027210488701386534,0,correct
+62/38,Random forest,tuned,212,212,0,0.8174444609041126,1,false positive
+62/38,Random forest,tuned,214,214,1,0.5172913622704505,1,correct
+62/38,Random forest,tuned,215,215,1,0.8099789369471732,1,correct
+62/38,Random forest,tuned,216,216,1,0.22882821747833695,0,false negative
+62/38,Random forest,tuned,220,220,1,0.7993062819640135,1,correct
+62/38,Random forest,tuned,225,225,0,0.13701611767699473,0,correct
+62/38,Random forest,tuned,227,227,1,0.8297527349675161,1,correct
+62/38,Random forest,tuned,228,228,0,0.874711181896969,1,false positive
+62/38,Random forest,tuned,229,229,0,0.27266274677852387,0,correct
+62/38,Random forest,tuned,231,231,1,0.6515649136022251,1,correct
+62/38,Random forest,tuned,232,232,0,0.0574205942428743,0,correct
+62/38,Random forest,tuned,233,233,0,0.45687673094315134,0,correct
+62/38,Random forest,tuned,235,235,1,0.7686937874228352,1,correct
+62/38,Random forest,tuned,240,240,0,0.017717324449598785,0,correct
+62/38,Random forest,tuned,243,243,1,0.3032008282771616,0,false negative
+62/38,Random forest,tuned,245,245,1,0.7649105357075889,1,correct
+62/38,Random forest,tuned,246,246,0,0.7710766284288957,1,false positive
+62/38,Random forest,tuned,253,253,0,0.06945293281943013,0,correct
+62/38,Random forest,tuned,259,259,1,0.8325047531023824,1,correct
+62/38,Random forest,tuned,260,260,0,0.7422869077051262,1,false positive
+62/38,Random forest,tuned,263,263,0,0.23415438354844167,0,correct
+62/38,Random forest,tuned,267,267,0,0.49098078246389865,0,correct
+62/38,Random forest,tuned,269,269,1,0.19432786598588664,0,false negative
+62/38,Random forest,tuned,270,270,1,0.6413881130446718,1,correct
+62/38,Random forest,tuned,271,271,0,0.10006945679736495,0,correct
+62/38,Random forest,tuned,273,273,0,0.09847712424542249,0,correct
+62/38,Random forest,tuned,274,274,0,0.34196074750029226,0,correct
+62/38,Random forest,tuned,276,276,1,0.14643526751918098,0,false negative
+62/38,Random forest,tuned,281,281,0,0.6304890952683091,1,false positive
+62/38,Random forest,tuned,286,286,0,0.882365634665301,1,false positive
+62/38,Random forest,tuned,289,289,0,0.1581193618252688,0,correct
+62/38,Random forest,tuned,295,295,0,0.5766214758631167,1,false positive
+62/38,Random forest,tuned,297,297,0,0.3602996775760134,0,correct
+62/38,Random forest,tuned,299,299,0,0.10644268337772064,0,correct
+62/38,Random forest,tuned,302,302,0,0.18885619708001714,0,correct
+62/38,Random forest,tuned,303,303,1,0.491694888257085,0,false negative
+62/38,Random forest,tuned,306,306,1,0.17115394761894495,0,false negative
+62/38,Random forest,tuned,309,309,1,0.6433553518740459,1,correct
+62/38,Random forest,tuned,313,313,0,0.09044819470997202,0,correct
+62/38,Random forest,tuned,323,323,1,0.4999884570367006,0,false negative
+62/38,Random forest,tuned,325,325,0,0.4036839590388543,0,correct
+62/38,Random forest,tuned,329,329,0,0.23458720263170432,0,correct
+62/38,Random forest,tuned,332,332,1,0.7671068425067924,1,correct
+62/38,Random forest,tuned,333,333,0,0.11409914615196731,0,correct
+62/38,Random forest,tuned,334,334,0,0.000892578212165841,0,correct
+62/38,Random forest,tuned,336,336,0,0.6435375857945435,1,false positive
+62/38,Random forest,tuned,337,337,1,0.5162303160799306,1,correct
+62/38,Random forest,tuned,341,341,0,0.06018399901034721,0,correct
+62/38,Random forest,tuned,345,345,0,0.5308033400146527,1,false positive
+62/38,Random forest,tuned,355,355,1,0.8244504118742998,1,correct
+62/38,Random forest,tuned,356,356,1,0.5309433351456594,1,correct
+62/38,Random forest,tuned,362,362,0,0.2860153863707028,0,correct
+62/38,Random forest,tuned,363,363,1,0.4654768955939461,0,false negative
+62/38,Random forest,tuned,364,364,0,0.6708336927190207,1,false positive
+62/38,Random forest,tuned,365,365,0,0.09814753796723506,0,correct
+62/38,Random forest,tuned,366,366,1,0.2916085468090501,0,false negative
+62/38,Random forest,tuned,367,367,0,0.0005462578658454947,0,correct
+62/38,Random forest,tuned,369,369,1,0.5666394088899562,1,correct
+62/38,Random forest,tuned,371,371,0,0.11392751946139282,0,correct
+62/38,Random forest,tuned,374,374,0,0.4794171620865336,0,correct
+62/38,Random forest,tuned,377,377,0,0.02686449733147311,0,correct
+62/38,Random forest,tuned,379,379,0,0.3307589675917836,0,correct
+62/38,Random forest,tuned,382,382,0,0.09579018308341618,0,correct
+62/38,Random forest,tuned,388,388,1,0.5539820118772065,1,correct
+62/38,Random forest,tuned,398,398,0,0.017605953944101776,0,correct
+62/38,Random forest,tuned,401,401,0,0.24379903971062533,0,correct
+62/38,Random forest,tuned,402,402,1,0.5073463758911112,1,correct
+62/38,Random forest,tuned,403,403,0,0.13783624612477569,0,correct
+62/38,Random forest,tuned,406,406,1,0.41606907697868817,0,false negative
+62/38,Random forest,tuned,408,408,1,0.6779940797957752,1,correct
+62/38,Random forest,tuned,410,410,0,0.2484895875384333,0,correct
+62/38,Random forest,tuned,411,411,0,0.24222842649854373,0,correct
+62/38,Random forest,tuned,412,412,0,0.4323466163967607,0,correct
+62/38,Random forest,tuned,417,417,1,0.6474067393592591,1,correct
+62/38,Random forest,tuned,425,425,1,0.859699504491456,1,correct
+62/38,Random forest,tuned,426,426,0,0.04579476980248466,0,correct
+62/38,Random forest,tuned,427,427,1,0.6111516484599295,1,correct
+62/38,Random forest,tuned,428,428,0,0.5191100407910844,1,false positive
+62/38,Random forest,tuned,431,431,0,0.13804054326004134,0,correct
+62/38,Random forest,tuned,434,434,0,0.1257871314553342,0,correct
+62/38,Random forest,tuned,435,435,1,0.2826729648047387,0,false negative
+62/38,Random forest,tuned,437,437,0,0.5295332193060303,1,false positive
+62/38,Random forest,tuned,441,441,0,0.021322526364652213,0,correct
+62/38,Random forest,tuned,443,443,1,0.4990893673575024,0,false negative
+62/38,Random forest,tuned,445,445,1,0.5222956711895361,1,correct
+62/38,Random forest,tuned,446,446,0,0.012169769744277008,0,correct
+62/38,Random forest,tuned,448,448,1,0.04423794201884525,0,false negative
+62/38,Random forest,tuned,449,449,0,0.09922038938899562,0,correct
+62/38,Random forest,tuned,450,450,0,0.004429279021593923,0,correct
+62/38,Random forest,tuned,451,451,1,0.15935751121858172,0,false negative
+62/38,Random forest,tuned,452,452,0,0.20790728082072207,0,correct
+62/38,Random forest,tuned,455,455,1,0.7168920458678875,1,correct
+62/38,Random forest,tuned,458,458,1,0.7628019476618011,1,correct
+62/38,Random forest,tuned,461,461,0,0.003704428467875826,0,correct
+62/38,Random forest,tuned,463,463,0,0.17364870643321215,0,correct
+62/38,Random forest,tuned,464,464,0,0.23979924127045665,0,correct
+62/38,Random forest,tuned,465,465,0,0.035106365283095756,0,correct
+62/38,Random forest,tuned,467,467,0,0.052336522812728645,0,correct
+62/38,Random forest,tuned,472,472,0,0.28021607139603805,0,correct
+62/38,Random forest,tuned,475,475,0,0.19169725968535836,0,correct
+62/38,Random forest,tuned,478,478,0,0.2988967144403745,0,correct
+62/38,Random forest,tuned,481,481,0,0.30672960554773365,0,correct
+62/38,Random forest,tuned,482,482,0,0.04464964077732544,0,correct
+62/38,Random forest,tuned,483,483,0,0.23074391706357736,0,correct
+62/38,Random forest,tuned,484,484,1,0.4924750310719042,0,false negative
+62/38,Random forest,tuned,485,485,1,0.3517495307687967,0,false negative
+62/38,Random forest,tuned,489,489,0,0.6423993178538634,1,false positive
+62/38,Random forest,tuned,493,493,1,0.41810805828081554,0,false negative
+62/38,Random forest,tuned,494,494,0,0.05110339474257021,0,correct
+62/38,Random forest,tuned,495,495,0,0.4998347373935117,0,correct
+62/38,Random forest,tuned,496,496,0,0.08446654735475455,0,correct
+62/38,Random forest,tuned,497,497,0,0.01767992592589668,0,correct
+62/38,Random forest,tuned,499,499,0,0.6420810510821209,1,false positive
+62/38,Random forest,tuned,502,502,1,0.7510813847600563,1,correct
+62/38,Random forest,tuned,504,504,0,0.1635957004252525,0,correct
+62/38,Random forest,tuned,505,505,0,0.12534475652050522,0,correct
+62/38,Random forest,tuned,508,508,0,0.03748295026949802,0,correct
+62/38,Random forest,tuned,509,509,0,0.23421575691550908,0,correct
+62/38,Random forest,tuned,516,516,1,0.7207974544899628,1,correct
+62/38,Random forest,tuned,518,518,0,0.1739279850936981,0,correct
+62/38,Random forest,tuned,519,519,0,0.33513925506406705,0,correct
+62/38,Random forest,tuned,523,523,1,0.7361070494357802,1,correct
+62/38,Random forest,tuned,524,524,0,0.5747769477702044,1,false positive
+62/38,Random forest,tuned,526,526,0,2.677734636497523e-05,0,correct
+62/38,Random forest,tuned,527,527,0,0.04531167314262441,0,correct
+62/38,Random forest,tuned,533,533,0,0.12714162180950642,0,correct
+62/38,Random forest,tuned,535,535,1,0.4039792604789101,0,false negative
+62/38,Random forest,tuned,542,542,1,0.16077236623340485,0,false negative
+62/38,Random forest,tuned,544,544,0,0.09416120413950135,0,correct
+62/38,Random forest,tuned,547,547,0,0.3957690783717695,0,correct
+62/38,Random forest,tuned,549,549,0,0.4927796818404057,0,correct
+62/38,Random forest,tuned,552,552,0,0.3236111745019974,0,correct
+62/38,Random forest,tuned,553,553,0,0.020530258989806052,0,correct
+62/38,Random forest,tuned,555,555,0,0.37336463779507273,0,correct
+62/38,Random forest,tuned,557,557,0,0.4150283311580836,0,correct
+62/38,Random forest,tuned,558,558,0,0.48999303427284835,0,correct
+62/38,Random forest,tuned,559,559,0,0.16819991346080906,0,correct
+62/38,Random forest,tuned,561,561,1,0.7369910269945658,1,correct
+62/38,Random forest,tuned,566,566,0,0.08435197359522534,0,correct
+62/38,Random forest,tuned,568,568,0,0.7155377753209529,1,false positive
+62/38,Random forest,tuned,569,569,1,0.6011070002459196,1,correct
+62/38,Random forest,tuned,570,570,0,0.7073908988708322,1,false positive
+62/38,Random forest,tuned,572,572,0,0.09423361702547206,0,correct
+62/38,Random forest,tuned,574,574,0,0.524957656188107,1,false positive
+62/38,Random forest,tuned,575,575,0,0.14749870798155346,0,correct
+62/38,Random forest,tuned,578,578,0,0.3639006190291852,0,correct
+62/38,Random forest,tuned,579,579,1,0.7815857671013953,1,correct
+62/38,Random forest,tuned,593,593,0,0.11509732043190848,0,correct
+62/38,Random forest,tuned,594,594,0,0.7062932148291554,1,false positive
+62/38,Random forest,tuned,595,595,1,0.6450170079820292,1,correct
+62/38,Random forest,tuned,596,596,0,0.12773598489144594,0,correct
+62/38,Random forest,tuned,600,600,0,0.06073842033797258,0,correct
+62/38,Random forest,tuned,603,603,1,0.6923814606449443,1,correct
+62/38,Random forest,tuned,606,606,1,0.7433908225232343,1,correct
+62/38,Random forest,tuned,610,610,0,0.2654069599113258,0,correct
+62/38,Random forest,tuned,616,616,0,0.4037656440039409,0,correct
+62/38,Random forest,tuned,617,617,0,0.015217692854541985,0,correct
+62/38,Random forest,tuned,622,622,0,0.8684203770621688,1,false positive
+62/38,Random forest,tuned,625,625,0,0.21762183020945877,0,correct
+62/38,Random forest,tuned,627,627,0,0.3594133883593417,0,correct
+62/38,Random forest,tuned,632,632,0,0.03287484286400133,0,correct
+62/38,Random forest,tuned,633,633,0,0.09877956593481202,0,correct
+62/38,Random forest,tuned,636,636,0,0.3003573872530156,0,correct
+62/38,Random forest,tuned,642,642,1,0.42307546147038744,0,false negative
+62/38,Random forest,tuned,643,643,0,0.15478536284056588,0,correct
+62/38,Random forest,tuned,646,646,1,0.5891352187958123,1,correct
+62/38,Random forest,tuned,650,650,0,0.03801037995365459,0,correct
+62/38,Random forest,tuned,654,654,0,0.23699519469710564,0,correct
+62/38,Random forest,tuned,658,658,0,0.6499623093256214,1,false positive
+62/38,Random forest,tuned,661,661,1,0.7516390263190026,1,correct
+62/38,Random forest,tuned,667,667,1,0.4260948641760273,0,false negative
+62/38,Random forest,tuned,669,669,0,0.6296878740542033,1,false positive
+62/38,Random forest,tuned,671,671,0,0.01431249163207926,0,correct
+62/38,Random forest,tuned,673,673,0,0.5589678604556596,1,false positive
+62/38,Random forest,tuned,675,675,1,0.8605167525745331,1,correct
+62/38,Random forest,tuned,679,679,0,0.13830056236598298,0,correct
+62/38,Random forest,tuned,681,681,1,0.562455648598979,1,correct
+62/38,Random forest,tuned,682,682,0,0.10422004023164319,0,correct
+62/38,Random forest,tuned,689,689,1,0.490324743686846,0,false negative
+62/38,Random forest,tuned,695,695,1,0.6362767924541193,1,correct
+62/38,Random forest,tuned,696,696,1,0.6721556148593827,1,correct
+62/38,Random forest,tuned,701,701,1,0.4258764870245598,0,false negative
+62/38,Random forest,tuned,703,703,0,0.4430723118227954,0,correct
+62/38,Random forest,tuned,705,705,0,0.11871349980970108,0,correct
+62/38,Random forest,tuned,706,706,1,0.5176121827165219,1,correct
+62/38,Random forest,tuned,707,707,0,0.3185213452082318,0,correct
+62/38,Random forest,tuned,708,708,1,0.7876761423755632,1,correct
+62/38,Random forest,tuned,709,709,1,0.2297540576630351,0,false negative
+62/38,Random forest,tuned,711,711,0,0.5185741114188614,1,false positive
+62/38,Random forest,tuned,713,713,0,0.11850117607411653,0,correct
+62/38,Random forest,tuned,714,714,0,0.2988969413591212,0,correct
+62/38,Random forest,tuned,719,719,1,0.1360193038425866,0,false negative
+62/38,Random forest,tuned,731,731,1,0.3552593120397201,0,false negative
+62/38,Random forest,tuned,732,732,1,0.6033400714581607,1,correct
+62/38,Random forest,tuned,733,733,0,0.1728313523866048,0,correct
+62/38,Random forest,tuned,736,736,0,0.17910388325030716,0,correct
+62/38,Random forest,tuned,740,740,1,0.6801806548418642,1,correct
+62/38,Random forest,tuned,744,744,0,0.8074978976300032,1,false positive
+62/38,Random forest,tuned,747,747,0,0.2571985607540605,0,correct
+62/38,Random forest,tuned,751,751,0,0.09493012622282802,0,correct
+62/38,Random forest,tuned,756,756,0,0.654521198273943,1,false positive
+62/38,Random forest,tuned,757,757,1,0.43613394000695643,0,false negative
+62/38,Random forest,tuned,763,763,0,0.37379427072695126,0,correct
+62/38,Random forest,tuned,764,764,0,0.304135088987919,0,correct
+62/38,Random forest,tuned,765,765,0,0.11122338662204727,0,correct
+62/38,Random forest,tuned,767,767,0,0.045144969393320425,0,correct
+62/38,Random forest,tuned,769,552,0,0.3236111745019974,0,correct
+62/38,Random forest,tuned,775,77,0,0.06368418034734609,0,correct
+62/38,XGBoost,tuned,0,0,1,0.7426583170890808,1,correct
+62/38,XGBoost,tuned,1,1,0,0.0642690509557724,0,correct
+62/38,XGBoost,tuned,4,4,1,0.6110473871231079,1,correct
+62/38,XGBoost,tuned,9,9,1,0.6604340076446533,1,correct
+62/38,XGBoost,tuned,10,10,0,0.4584888219833374,0,correct
+62/38,XGBoost,tuned,11,11,1,0.7880046963691711,1,correct
+62/38,XGBoost,tuned,14,14,1,0.5668617486953735,1,correct
+62/38,XGBoost,tuned,15,15,1,0.19234991073608398,0,false negative
+62/38,XGBoost,tuned,16,16,1,0.5091766715049744,1,correct
+62/38,XGBoost,tuned,17,17,1,0.39476194977760315,0,false negative
+62/38,XGBoost,tuned,19,19,1,0.2682226896286011,0,false negative
+62/38,XGBoost,tuned,22,22,1,0.9116040468215942,1,correct
+62/38,XGBoost,tuned,29,29,0,0.6570055484771729,1,false positive
+62/38,XGBoost,tuned,32,32,0,0.03789003565907478,0,correct
+62/38,XGBoost,tuned,34,34,0,0.47608330845832825,0,correct
+62/38,XGBoost,tuned,37,37,1,0.3231830894947052,0,false negative
+62/38,XGBoost,tuned,40,40,0,0.6148611307144165,1,false positive
+62/38,XGBoost,tuned,41,41,0,0.747053861618042,1,false positive
+62/38,XGBoost,tuned,43,43,1,0.9103002548217773,1,correct
+62/38,XGBoost,tuned,45,45,1,0.8215387463569641,1,correct
+62/38,XGBoost,tuned,49,49,0,0.1906590461730957,0,correct
+62/38,XGBoost,tuned,50,50,0,0.03333587944507599,0,correct
+62/38,XGBoost,tuned,54,54,0,0.8524394035339355,1,false positive
+62/38,XGBoost,tuned,55,55,0,0.028654107823967934,0,correct
+62/38,XGBoost,tuned,56,56,1,0.8713905811309814,1,correct
+62/38,XGBoost,tuned,57,57,0,0.23440031707286835,0,correct
+62/38,XGBoost,tuned,62,62,0,0.040712375193834305,0,correct
+62/38,XGBoost,tuned,64,64,1,0.6741968393325806,1,correct
+62/38,XGBoost,tuned,66,66,1,0.4530739486217499,0,false negative
+62/38,XGBoost,tuned,68,68,0,0.024739965796470642,0,correct
+62/38,XGBoost,tuned,70,70,1,0.0686149150133133,0,false negative
+62/38,XGBoost,tuned,71,71,0,0.28508085012435913,0,correct
+62/38,XGBoost,tuned,74,74,0,0.08626937121152878,0,correct
+62/38,XGBoost,tuned,76,76,0,0.13630890846252441,0,correct
+62/38,XGBoost,tuned,77,77,0,0.09164097160100937,0,correct
+62/38,XGBoost,tuned,78,78,1,0.28516536951065063,0,false negative
+62/38,XGBoost,tuned,80,80,0,0.05787872523069382,0,correct
+62/38,XGBoost,tuned,82,82,0,0.29096758365631104,0,correct
+62/38,XGBoost,tuned,85,85,0,0.21713024377822876,0,correct
+62/38,XGBoost,tuned,89,89,0,0.03763965144753456,0,correct
+62/38,XGBoost,tuned,93,93,1,0.09666085243225098,0,false negative
+62/38,XGBoost,tuned,94,94,0,0.07043188065290451,0,correct
+62/38,XGBoost,tuned,95,95,0,0.6243813037872314,1,false positive
+62/38,XGBoost,tuned,97,97,0,0.02524711936712265,0,correct
+62/38,XGBoost,tuned,99,99,1,0.48062798380851746,0,false negative
+62/38,XGBoost,tuned,104,104,0,0.0909920334815979,0,correct
+62/38,XGBoost,tuned,105,105,0,0.3421125113964081,0,correct
+62/38,XGBoost,tuned,106,106,0,0.04059690982103348,0,correct
+62/38,XGBoost,tuned,110,110,1,0.7579750418663025,1,correct
+62/38,XGBoost,tuned,115,115,1,0.5885491967201233,1,correct
+62/38,XGBoost,tuned,120,120,1,0.6062880158424377,1,correct
+62/38,XGBoost,tuned,121,121,0,0.27159667015075684,0,correct
+62/38,XGBoost,tuned,125,125,1,0.07786320894956589,0,false negative
+62/38,XGBoost,tuned,126,126,0,0.440485417842865,0,correct
+62/38,XGBoost,tuned,129,129,1,0.2271004468202591,0,false negative
+62/38,XGBoost,tuned,135,135,0,0.4225229322910309,0,correct
+62/38,XGBoost,tuned,136,136,0,0.06015223264694214,0,correct
+62/38,XGBoost,tuned,140,140,0,0.11693365126848221,0,correct
+62/38,XGBoost,tuned,143,143,1,0.46203431487083435,0,false negative
+62/38,XGBoost,tuned,144,144,0,0.7119662165641785,1,false positive
+62/38,XGBoost,tuned,152,152,1,0.9161702990531921,1,correct
+62/38,XGBoost,tuned,156,156,0,0.025575246661901474,0,correct
+62/38,XGBoost,tuned,161,161,0,0.22149644792079926,0,correct
+62/38,XGBoost,tuned,162,162,0,0.21687060594558716,0,correct
+62/38,XGBoost,tuned,165,165,1,0.37690311670303345,0,false negative
+62/38,XGBoost,tuned,166,166,0,0.6853397488594055,1,false positive
+62/38,XGBoost,tuned,167,167,0,0.6145365238189697,1,false positive
+62/38,XGBoost,tuned,168,168,0,0.31643617153167725,0,correct
+62/38,XGBoost,tuned,171,171,1,0.43209242820739746,0,false negative
+62/38,XGBoost,tuned,172,172,0,0.061172548681497574,0,correct
+62/38,XGBoost,tuned,173,173,0,0.05714544653892517,0,correct
+62/38,XGBoost,tuned,178,178,0,0.49831733107566833,0,correct
+62/38,XGBoost,tuned,179,179,1,0.6931025981903076,1,correct
+62/38,XGBoost,tuned,186,186,1,0.9072551131248474,1,correct
+62/38,XGBoost,tuned,187,187,1,0.4318080544471741,0,false negative
+62/38,XGBoost,tuned,190,190,0,0.038977090269327164,0,correct
+62/38,XGBoost,tuned,192,192,1,0.8898788094520569,1,correct
+62/38,XGBoost,tuned,193,193,1,0.8137025833129883,1,correct
+62/38,XGBoost,tuned,194,194,0,0.05268741771578789,0,correct
+62/38,XGBoost,tuned,195,195,1,0.8167363405227661,1,correct
+62/38,XGBoost,tuned,196,196,0,0.03050919808447361,0,correct
+62/38,XGBoost,tuned,197,197,1,0.03825315460562706,0,false negative
+62/38,XGBoost,tuned,198,198,1,0.17896082997322083,0,false negative
+62/38,XGBoost,tuned,202,202,0,0.09049937129020691,0,correct
+62/38,XGBoost,tuned,206,206,1,0.89597487449646,1,correct
+62/38,XGBoost,tuned,208,208,0,0.06022818759083748,0,correct
+62/38,XGBoost,tuned,212,212,0,0.8434087038040161,1,false positive
+62/38,XGBoost,tuned,214,214,1,0.6043172478675842,1,correct
+62/38,XGBoost,tuned,215,215,1,0.8670605421066284,1,correct
+62/38,XGBoost,tuned,216,216,1,0.2513763904571533,0,false negative
+62/38,XGBoost,tuned,220,220,1,0.8191391229629517,1,correct
+62/38,XGBoost,tuned,225,225,0,0.09523477405309677,0,correct
+62/38,XGBoost,tuned,227,227,1,0.8890606164932251,1,correct
+62/38,XGBoost,tuned,228,228,0,0.9210801720619202,1,false positive
+62/38,XGBoost,tuned,229,229,0,0.15064816176891327,0,correct
+62/38,XGBoost,tuned,231,231,1,0.4797353446483612,0,false negative
+62/38,XGBoost,tuned,232,232,0,0.05319863185286522,0,correct
+62/38,XGBoost,tuned,233,233,0,0.5064576268196106,1,false positive
+62/38,XGBoost,tuned,235,235,1,0.8493384718894958,1,correct
+62/38,XGBoost,tuned,240,240,0,0.07195977866649628,0,correct
+62/38,XGBoost,tuned,243,243,1,0.19765280187129974,0,false negative
+62/38,XGBoost,tuned,245,245,1,0.8824560642242432,1,correct
+62/38,XGBoost,tuned,246,246,0,0.8027708530426025,1,false positive
+62/38,XGBoost,tuned,253,253,0,0.09130099415779114,0,correct
+62/38,XGBoost,tuned,259,259,1,0.8698053359985352,1,correct
+62/38,XGBoost,tuned,260,260,0,0.8246263265609741,1,false positive
+62/38,XGBoost,tuned,263,263,0,0.3486364781856537,0,correct
+62/38,XGBoost,tuned,267,267,0,0.4917422831058502,0,correct
+62/38,XGBoost,tuned,269,269,1,0.2008521556854248,0,false negative
+62/38,XGBoost,tuned,270,270,1,0.5857972502708435,1,correct
+62/38,XGBoost,tuned,271,271,0,0.08082997798919678,0,correct
+62/38,XGBoost,tuned,273,273,0,0.07683715224266052,0,correct
+62/38,XGBoost,tuned,274,274,0,0.34901508688926697,0,correct
+62/38,XGBoost,tuned,276,276,1,0.11039277911186218,0,false negative
+62/38,XGBoost,tuned,281,281,0,0.6548159122467041,1,false positive
+62/38,XGBoost,tuned,286,286,0,0.9046294689178467,1,false positive
+62/38,XGBoost,tuned,289,289,0,0.16266624629497528,0,correct
+62/38,XGBoost,tuned,295,295,0,0.5990132689476013,1,false positive
+62/38,XGBoost,tuned,297,297,0,0.3843335211277008,0,correct
+62/38,XGBoost,tuned,299,299,0,0.115200936794281,0,correct
+62/38,XGBoost,tuned,302,302,0,0.1521596610546112,0,correct
+62/38,XGBoost,tuned,303,303,1,0.2848609685897827,0,false negative
+62/38,XGBoost,tuned,306,306,1,0.22063136100769043,0,false negative
+62/38,XGBoost,tuned,309,309,1,0.6318906545639038,1,correct
+62/38,XGBoost,tuned,313,313,0,0.08112781494855881,0,correct
+62/38,XGBoost,tuned,323,323,1,0.4479089081287384,0,false negative
+62/38,XGBoost,tuned,325,325,0,0.41150611639022827,0,correct
+62/38,XGBoost,tuned,329,329,0,0.22335219383239746,0,correct
+62/38,XGBoost,tuned,332,332,1,0.7803994417190552,1,correct
+62/38,XGBoost,tuned,333,333,0,0.0688670352101326,0,correct
+62/38,XGBoost,tuned,334,334,0,0.02643188089132309,0,correct
+62/38,XGBoost,tuned,336,336,0,0.6236907839775085,1,false positive
+62/38,XGBoost,tuned,337,337,1,0.5564671754837036,1,correct
+62/38,XGBoost,tuned,341,341,0,0.041260771453380585,0,correct
+62/38,XGBoost,tuned,345,345,0,0.571913480758667,1,false positive
+62/38,XGBoost,tuned,355,355,1,0.8354634642601013,1,correct
+62/38,XGBoost,tuned,356,356,1,0.5612454414367676,1,correct
+62/38,XGBoost,tuned,362,362,0,0.1851368546485901,0,correct
+62/38,XGBoost,tuned,363,363,1,0.5752500295639038,1,correct
+62/38,XGBoost,tuned,364,364,0,0.6400181651115417,1,false positive
+62/38,XGBoost,tuned,365,365,0,0.10050629079341888,0,correct
+62/38,XGBoost,tuned,366,366,1,0.3034529685974121,0,false negative
+62/38,XGBoost,tuned,367,367,0,0.02773083560168743,0,correct
+62/38,XGBoost,tuned,369,369,1,0.5082798004150391,1,correct
+62/38,XGBoost,tuned,371,371,0,0.10331650078296661,0,correct
+62/38,XGBoost,tuned,374,374,0,0.43342849612236023,0,correct
+62/38,XGBoost,tuned,377,377,0,0.04904140159487724,0,correct
+62/38,XGBoost,tuned,379,379,0,0.16959576308727264,0,correct
+62/38,XGBoost,tuned,382,382,0,0.05795866623520851,0,correct
+62/38,XGBoost,tuned,388,388,1,0.5708923935890198,1,correct
+62/38,XGBoost,tuned,398,398,0,0.036952752619981766,0,correct
+62/38,XGBoost,tuned,401,401,0,0.10381998866796494,0,correct
+62/38,XGBoost,tuned,402,402,1,0.478348046541214,0,false negative
+62/38,XGBoost,tuned,403,403,0,0.1995350420475006,0,correct
+62/38,XGBoost,tuned,406,406,1,0.39946314692497253,0,false negative
+62/38,XGBoost,tuned,408,408,1,0.7174056172370911,1,correct
+62/38,XGBoost,tuned,410,410,0,0.20540361106395721,0,correct
+62/38,XGBoost,tuned,411,411,0,0.23830552399158478,0,correct
+62/38,XGBoost,tuned,412,412,0,0.40924593806266785,0,correct
+62/38,XGBoost,tuned,417,417,1,0.6748067140579224,1,correct
+62/38,XGBoost,tuned,425,425,1,0.825020432472229,1,correct
+62/38,XGBoost,tuned,426,426,0,0.08541698753833771,0,correct
+62/38,XGBoost,tuned,427,427,1,0.6101288795471191,1,correct
+62/38,XGBoost,tuned,428,428,0,0.30458879470825195,0,correct
+62/38,XGBoost,tuned,431,431,0,0.11887206882238388,0,correct
+62/38,XGBoost,tuned,434,434,0,0.0345645472407341,0,correct
+62/38,XGBoost,tuned,435,435,1,0.28828832507133484,0,false negative
+62/38,XGBoost,tuned,437,437,0,0.4850677251815796,0,correct
+62/38,XGBoost,tuned,441,441,0,0.04469818249344826,0,correct
+62/38,XGBoost,tuned,443,443,1,0.6444521546363831,1,correct
+62/38,XGBoost,tuned,445,445,1,0.5972082614898682,1,correct
+62/38,XGBoost,tuned,446,446,0,0.030441274866461754,0,correct
+62/38,XGBoost,tuned,448,448,1,0.057420533150434494,0,false negative
+62/38,XGBoost,tuned,449,449,0,0.11942923069000244,0,correct
+62/38,XGBoost,tuned,450,450,0,0.025520700961351395,0,correct
+62/38,XGBoost,tuned,451,451,1,0.1976640522480011,0,false negative
+62/38,XGBoost,tuned,452,452,0,0.16172504425048828,0,correct
+62/38,XGBoost,tuned,455,455,1,0.8704898953437805,1,correct
+62/38,XGBoost,tuned,458,458,1,0.8515927195549011,1,correct
+62/38,XGBoost,tuned,461,461,0,0.02867181785404682,0,correct
+62/38,XGBoost,tuned,463,463,0,0.15923169255256653,0,correct
+62/38,XGBoost,tuned,464,464,0,0.14141052961349487,0,correct
+62/38,XGBoost,tuned,465,465,0,0.03582246974110603,0,correct
+62/38,XGBoost,tuned,467,467,0,0.05886024609208107,0,correct
+62/38,XGBoost,tuned,472,472,0,0.3112822473049164,0,correct
+62/38,XGBoost,tuned,475,475,0,0.20208165049552917,0,correct
+62/38,XGBoost,tuned,478,478,0,0.18714725971221924,0,correct
+62/38,XGBoost,tuned,481,481,0,0.36227911710739136,0,correct
+62/38,XGBoost,tuned,482,482,0,0.05943860113620758,0,correct
+62/38,XGBoost,tuned,483,483,0,0.16267433762550354,0,correct
+62/38,XGBoost,tuned,484,484,1,0.5522143244743347,1,correct
+62/38,XGBoost,tuned,485,485,1,0.4344059228897095,0,false negative
+62/38,XGBoost,tuned,489,489,0,0.674199640750885,1,false positive
+62/38,XGBoost,tuned,493,493,1,0.28238388895988464,0,false negative
+62/38,XGBoost,tuned,494,494,0,0.1164134219288826,0,correct
+62/38,XGBoost,tuned,495,495,0,0.5554907321929932,1,false positive
+62/38,XGBoost,tuned,496,496,0,0.0832303985953331,0,correct
+62/38,XGBoost,tuned,497,497,0,0.04234446585178375,0,correct
+62/38,XGBoost,tuned,499,499,0,0.6363109946250916,1,false positive
+62/38,XGBoost,tuned,502,502,1,0.7384710907936096,1,correct
+62/38,XGBoost,tuned,504,504,0,0.236879363656044,0,correct
+62/38,XGBoost,tuned,505,505,0,0.20642048120498657,0,correct
+62/38,XGBoost,tuned,508,508,0,0.06223301962018013,0,correct
+62/38,XGBoost,tuned,509,509,0,0.29837697744369507,0,correct
+62/38,XGBoost,tuned,516,516,1,0.7888900637626648,1,correct
+62/38,XGBoost,tuned,518,518,0,0.17591331899166107,0,correct
+62/38,XGBoost,tuned,519,519,0,0.12307172268629074,0,correct
+62/38,XGBoost,tuned,523,523,1,0.7603086829185486,1,correct
+62/38,XGBoost,tuned,524,524,0,0.5847737193107605,1,false positive
+62/38,XGBoost,tuned,526,526,0,0.0238103736191988,0,correct
+62/38,XGBoost,tuned,527,527,0,0.05839403718709946,0,correct
+62/38,XGBoost,tuned,533,533,0,0.11496032774448395,0,correct
+62/38,XGBoost,tuned,535,535,1,0.3935339152812958,0,false negative
+62/38,XGBoost,tuned,542,542,1,0.226618692278862,0,false negative
+62/38,XGBoost,tuned,544,544,0,0.14123573899269104,0,correct
+62/38,XGBoost,tuned,547,547,0,0.3481951653957367,0,correct
+62/38,XGBoost,tuned,549,549,0,0.5071181058883667,1,false positive
+62/38,XGBoost,tuned,552,552,0,0.3274303376674652,0,correct
+62/38,XGBoost,tuned,553,553,0,0.05327579006552696,0,correct
+62/38,XGBoost,tuned,555,555,0,0.2324078232049942,0,correct
+62/38,XGBoost,tuned,557,557,0,0.4618769884109497,0,correct
+62/38,XGBoost,tuned,558,558,0,0.48429548740386963,0,correct
+62/38,XGBoost,tuned,559,559,0,0.1924072951078415,0,correct
+62/38,XGBoost,tuned,561,561,1,0.7864919900894165,1,correct
+62/38,XGBoost,tuned,566,566,0,0.05616603046655655,0,correct
+62/38,XGBoost,tuned,568,568,0,0.7364354729652405,1,false positive
+62/38,XGBoost,tuned,569,569,1,0.6552398800849915,1,correct
+62/38,XGBoost,tuned,570,570,0,0.6846269369125366,1,false positive
+62/38,XGBoost,tuned,572,572,0,0.13126808404922485,0,correct
+62/38,XGBoost,tuned,574,574,0,0.48142337799072266,0,correct
+62/38,XGBoost,tuned,575,575,0,0.11968309432268143,0,correct
+62/38,XGBoost,tuned,578,578,0,0.4324367046356201,0,correct
+62/38,XGBoost,tuned,579,579,1,0.8405745625495911,1,correct
+62/38,XGBoost,tuned,593,593,0,0.06228695809841156,0,correct
+62/38,XGBoost,tuned,594,594,0,0.7259409427642822,1,false positive
+62/38,XGBoost,tuned,595,595,1,0.7654945850372314,1,correct
+62/38,XGBoost,tuned,596,596,0,0.09710513055324554,0,correct
+62/38,XGBoost,tuned,600,600,0,0.05852813273668289,0,correct
+62/38,XGBoost,tuned,603,603,1,0.7311157584190369,1,correct
+62/38,XGBoost,tuned,606,606,1,0.7946037650108337,1,correct
+62/38,XGBoost,tuned,610,610,0,0.22689896821975708,0,correct
+62/38,XGBoost,tuned,616,616,0,0.39199990034103394,0,correct
+62/38,XGBoost,tuned,617,617,0,0.0282242763787508,0,correct
+62/38,XGBoost,tuned,622,622,0,0.9026222229003906,1,false positive
+62/38,XGBoost,tuned,625,625,0,0.12937088310718536,0,correct
+62/38,XGBoost,tuned,627,627,0,0.4081365168094635,0,correct
+62/38,XGBoost,tuned,632,632,0,0.03973698616027832,0,correct
+62/38,XGBoost,tuned,633,633,0,0.09018287807703018,0,correct
+62/38,XGBoost,tuned,636,636,0,0.23884478211402893,0,correct
+62/38,XGBoost,tuned,642,642,1,0.3832186162471771,0,false negative
+62/38,XGBoost,tuned,643,643,0,0.11554612219333649,0,correct
+62/38,XGBoost,tuned,646,646,1,0.559333086013794,1,correct
+62/38,XGBoost,tuned,650,650,0,0.0528145469725132,0,correct
+62/38,XGBoost,tuned,654,654,0,0.2675997018814087,0,correct
+62/38,XGBoost,tuned,658,658,0,0.6192734837532043,1,false positive
+62/38,XGBoost,tuned,661,661,1,0.7928401827812195,1,correct
+62/38,XGBoost,tuned,667,667,1,0.4311211109161377,0,false negative
+62/38,XGBoost,tuned,669,669,0,0.7170313000679016,1,false positive
+62/38,XGBoost,tuned,671,671,0,0.023272564634680748,0,correct
+62/38,XGBoost,tuned,673,673,0,0.46588677167892456,0,correct
+62/38,XGBoost,tuned,675,675,1,0.8651020526885986,1,correct
+62/38,XGBoost,tuned,679,679,0,0.055473800748586655,0,correct
+62/38,XGBoost,tuned,681,681,1,0.7635342478752136,1,correct
+62/38,XGBoost,tuned,682,682,0,0.05755629390478134,0,correct
+62/38,XGBoost,tuned,689,689,1,0.42707669734954834,0,false negative
+62/38,XGBoost,tuned,695,695,1,0.5851927399635315,1,correct
+62/38,XGBoost,tuned,696,696,1,0.7014141082763672,1,correct
+62/38,XGBoost,tuned,701,701,1,0.28794845938682556,0,false negative
+62/38,XGBoost,tuned,703,703,0,0.40201079845428467,0,correct
+62/38,XGBoost,tuned,705,705,0,0.10549523681402206,0,correct
+62/38,XGBoost,tuned,706,706,1,0.6304941773414612,1,correct
+62/38,XGBoost,tuned,707,707,0,0.2624552845954895,0,correct
+62/38,XGBoost,tuned,708,708,1,0.8334522843360901,1,correct
+62/38,XGBoost,tuned,709,709,1,0.18395204842090607,0,false negative
+62/38,XGBoost,tuned,711,711,0,0.5007302761077881,1,false positive
+62/38,XGBoost,tuned,713,713,0,0.091579869389534,0,correct
+62/38,XGBoost,tuned,714,714,0,0.3439218997955322,0,correct
+62/38,XGBoost,tuned,719,719,1,0.12709856033325195,0,false negative
+62/38,XGBoost,tuned,731,731,1,0.4597456753253937,0,false negative
+62/38,XGBoost,tuned,732,732,1,0.6970990896224976,1,correct
+62/38,XGBoost,tuned,733,733,0,0.17914120852947235,0,correct
+62/38,XGBoost,tuned,736,736,0,0.15152189135551453,0,correct
+62/38,XGBoost,tuned,740,740,1,0.7276239991188049,1,correct
+62/38,XGBoost,tuned,744,744,0,0.8627432584762573,1,false positive
+62/38,XGBoost,tuned,747,747,0,0.1299956887960434,0,correct
+62/38,XGBoost,tuned,751,751,0,0.13070879876613617,0,correct
+62/38,XGBoost,tuned,756,756,0,0.6790784001350403,1,false positive
+62/38,XGBoost,tuned,757,757,1,0.40928781032562256,0,false negative
+62/38,XGBoost,tuned,763,763,0,0.4392164945602417,0,correct
+62/38,XGBoost,tuned,764,764,0,0.3251585364341736,0,correct
+62/38,XGBoost,tuned,765,765,0,0.12040404975414276,0,correct
+62/38,XGBoost,tuned,767,767,0,0.07245444506406784,0,correct
+62/38,XGBoost,tuned,769,552,0,0.3274303376674652,0,correct
+62/38,XGBoost,tuned,775,77,0,0.09164097160100937,0,correct
